@@ -1,7 +1,7 @@
 ============================
 Title : First Cabinet of Free India (1947)
 Tags  : #
-Descr : 
+Descr : First Cabinet of Free India (1947) & Interim Government (1946)
 ============================
 
 Jawaharlal Nehru   
@@ -35,4 +35,37 @@ Shyama Prasad Mukherjee
   - Industries & Supplies
 *V.N. Gadgil* 
   - Works, Mines & Power
+
+
+
+________________________
+
+*Interim Government (1946)
+
+C.H. Bhabha
+  - Work, mines, power
+
+Liaquat Ali Khan
+  - Finance
+
+Abdur Rab Nishtar
+  - Posts & Air
+
+Asaf Ali
+  - Railways & Transport
+
+C. Rajgopalachari
+  - Education & Arts
+
+John Mathai
+  - Industries & Supplies
+
+I.I. Chunadrigar
+  - Commerce
+
+Ghaznafar Ali Khan
+  - Health
+
+Joginder Nath Mandel
+  - Law
 

@@ -16,6 +16,8 @@ Art. 3
     - (c) ↓ area
     - (d) alter the boundaries
     - (e) alter the name of any State
+Art. 4
+  - Laws made under Art. 2 and 3 to provide for the amendment of the First and the Fourth Schedules and supplemental, incidental and consequential matters
 
 *PART II (5-11) - Citizenship*
 Art. 5
@@ -24,6 +26,8 @@ Art. 5
   - (c) Ordinary resident 5+years
 Art. 6
   - Migrated to India from Pakistan
+Art. 7
+  - Migrated from Pakistan
 Art. 8
   - Person of Indian origin residing outside India
 Art. 9
@@ -49,6 +53,7 @@ Art. 15
 Art. 16
   - Equal opportunity in public employment
     - (3) Nothing in this article
+
 Art. 17
   - Untouchability
 Art. 18
@@ -77,16 +82,33 @@ Art. 21
   - Protection of Life and personal liberty
 Art. 21A
   - Right to education
+Art. 22
+  - Protection against arrest and detention in certain cases
 Art. 23
   - Prohibition of traffic in human beings and forced labour
 Art. 24
   - Prohibition of employment of children under fourteen years
+
+Art. 25
+  - Freedom of conscience and free profession, practice and propagation of religion
+Art. 26
+  - Freedom to manage religious affairs
+Art. 27
+  - No zaziya like tax
+Art. 28
+  - Freedom as to attendance at religious instruction or religious worship in certain educational institutions
 Art. 29
   - Protection of interests of minorities
+
+Art. 30
+  - Right to minorities to establish and administer educational institutions
+Art. 31
+  - [Repealed]
 
 *Art. 32*
   - Remedies for enforcement of rights
   - Supreme Court oas protector of FR
+  - Soul of Constitution as per Ambedkar
   
 Art. 33
   - (a) Members of armed forces
@@ -221,14 +243,56 @@ Art. 77
 *Art. 78*
   - Duties of PM
 
+Art. 79
+  - Constitution of Parliament
+Art. 80
+  - Composition of the council of states
+Art. 81
+  - Composition of the House of the people
+Art. 82
+  - Readjustment after each census
+Art. 83
+  - Duration of Houses of Parliament
+
 Art. 84
   - Qualification of membership of Parliament
+Art. 85
+  - Sessions of Parliament, prorogation and dissolution
+Art. 86
+  - Right of President to address and send messages to Houses
+Art. 87
+  - Special address by the President
+Art. 88
+  - Right of ministers and Attorney General as respects Houses
+
 *Art. 89*
   - Chairman and deputy chairman (RS)
+Art. 90
+  - Vacation and resignation of and removal from the office of deputy chairman
+Art. 91
+  - Power of deputy chairman to act as chairman
+Art. 92
+  - Chairman or Deputy Chairman not to preside while a resolution for his removal from office is under consideration
+
 *Art. 93*
   - Speaker and deputy speaker (LS)
+Art. 94
+  - Vacation and resignation of Speaker and Deputy Speaker
+Art. 95
+  - Power of the Deputy Speaker or other person to perform the duties of speaker
+Art. 96
+  - Speaker or Deputy speaker not to preside when his removal from office is under consideration
+Art. 97
+  - Salaries and allowances of the Chairman and Deputy Chairman and the Speaker and Deputy Speaker
+
 Art. 98
   - Secretariat of Parliament
+Art. 99
+  - Oath or affirmation by members
+Art. 100
+  - Voting in Houses, power of Houses to act notwithstanding vacancies and quorum
+Art. 101
+  - Vacation of seats
 
 Art. 102
    (a) office of profit
@@ -236,6 +300,16 @@ Art. 102
    (c) undischarged insolvent
    (d) not citizen
    (e) disqualified by law
+
+Art. 103
+  - Decision on questions as to disqualifications of members
+
+Art. 104
+  - Penalty for sitting and voting before making oath or affirmation under Art. 99 or when not qualified or when disqualified
+Art. 105
+  - Powers, privileges, etc., of the Houses of Parliament and of the members and committees thereof
+Art. 106
+  - Salaries and allowances of members
 
 Art. 107
   - Passing of Bills
@@ -273,11 +347,62 @@ Art. 123
 *Art. 124*
   - Supreme Court
   - 124(2): appointment, consultation process, and tenure of Supreme Court judges
-  
+
+Art. 125
+  - Salaries, etc., of judges
+Art. 126
+  - Appointment of acting chief justice
+Art. 127
+  - Appointment of adhoc judges
+Art. 128
+  - Attendance of retired judges at sitting of the Supreme Court
+
+Art. 129
+  - Supreme Court to be a court of Record
+Art. 130
+  - Seat of Supreme Court
+Art. 131
+  - Original jurisdiction of the Supreme Court
+Art. 132
+  - Appellate jurisdiction of Supreme court in appeals from high courts in certain cases
+
+Art. 133
+  - Appellate jurisdiction of Supreme Court in appeals from high courts in regard to civil matters
+Art. 134 
+  - Appellate jurisdiction of Supreme Court in regard to criminal matters
+Art. 134A
+  - Certificate for appeal to the Supreme Court
+Art. 135
+  - Jurisdiction and powers of the federal court under existing law to be exercisable by the Supreme Court
+
+Art. 136
+  - Special leave to appeal by the Supreme court
+Art. 137
+  - Review of judgements or orders by the Supreme Court
+Art. 138
+  - Enlargement of the jurisdiction of the Supreme Court
+Art. 139
+  - Conferment on the Supreme Court of powers to issue certain writs
+Art. 140
+  - Ancillary powers of Supreme Court
+
 Art. 141
   - Law declared binding
+Art. 142
+  - Enforcement of decrees and orders of Supreme Court and orders as to discovery, etc.
 Art. 143
   - Consult Supreme Court
+Art. 144
+  - Civil and judicial authorities to act in aid of the Supreme Court
+
+Art. 145
+  - Rules of court, etc.
+Art. 146
+  - Officers and servants and the expenses of the Supreme Court
+Art. 147
+  - Interpretation
+
+
 Art. 148
   - CAG
 
