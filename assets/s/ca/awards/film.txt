@@ -9,28 +9,34 @@ GOTO:26th-IIFA-Awards-2026
 GOTO:98th-Oscar-2026
 GOTO:83rd-Golden-Globe-Award-2026
 GOTO:72nd-National-Film-Award-2026
+
 GOTO:71st-National-Film-Award-2025
 GOTO:79th-BAFTA-2026
 GOTO:78th-BAFTA-2025
 GOTO:78th-Cannes-Film-Award-2025
+
 GOTO:97th-Oscar-2025
 GOTO:68th-Grammy-Award-2026
 GOTO:67th-Grammy-Award-2025
 GOTO:70th-Filmfare-2025
+
 GOTO:69th-Filmfare-2024
 GOTO:76th-Emmy-Award-2024
 GOTO:55th-International-Film-Festival-Goa-2024
 GOTO:87th-Golden-Global-Award-2025
+
 GOTO:25th-IIFA-Award-2025
 GOTO:56th-IFFI-Award-2025
 GOTO:Dada-Saheb-Falke-2025
 GOTO:83rd-Venice-International-Film-Festival
+
 GOTO:70th-BFI-London-Film-Festival
 GOTO:19th-Asia-Pacific-Screen-Awards
 GOTO:63rd-Golden-Horse-Awards-(Taiwan)
 
+
 TAG:26th-IIFA-Awards-2026
-*26th IIFA Awards 2026*
+*26th IIFA Awards 2026* (Oct, 2026)
 
 Via social media handles, no live ceremony
 
@@ -53,8 +59,9 @@ Best Supporting Actress
   - Huma Qureshi
 
 
+GOTO:top
 TAG:98th-Oscar-2026
-*98th Academy (Oscar) Awards 2026*
+*98th Academy (Oscar) Awards 2026* (March, 2026)
 
 Best Film
   - One Battle After Another
@@ -77,7 +84,7 @@ Best Supporting Actress
 
 GOTO:top
 TAG:83rd-Golden-Globe-Award-2026
-*83rd-Golden-Globe-Award-2026*
+*83rd-Golden-Globe-Award-2026* (Jan, 2026)
 
 Best Film
   - Hamnet
@@ -93,7 +100,7 @@ Best Director
 
 GOTO:top
 TAG:72nd-National-Film-Award-2026
-*72nd National Film Award - 2026*
+*72nd National Film Award - 2026* (July, 2026)
 
 Location: Ekta Nagar (Kevadia), Guj (1st time outside Delhi)
 
@@ -146,7 +153,7 @@ Best film critic
 
 GOTO:top
 TAG:71st-National-Film-Award-2025
-*71st National Film Award - 2025*
+*71st National Film Award - 2025* (Aug, 2025)
 
 Best Film
   - 12th Fail (Hindi)
@@ -165,7 +172,7 @@ Best Director
 
 GOTO:top
 TAG:79th-BAFTA-2026
-*79th BAFTA - 2026*
+*79th BAFTA - 2026* (Feb, 2026)
 
 Best Film
   - One Battle After Another
@@ -237,8 +244,7 @@ Best Documentary
 
 GOTO:top
 TAG:68th-Grammy-Award-2026
-*68th-Grammy-Award-2026*
-[1 Feb 2026]
+*68th-Grammy-Award-2026* (Feb, 2026)
 
 Album of the Year
   - Bad Bunny 
