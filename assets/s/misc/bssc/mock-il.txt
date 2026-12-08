@@ -1,0 +1,163 @@
+============================
+Title : BSSC - Mocks IL
+Tags  : #
+Descr :
+============================
+
+[05.12.2026: Testbook, Test 21]
+
+*GS*
+
+103rd Amd.
+  - EWS
+
+Peacock Throne was made for
+  - Shahjahan
+
+Arthasastra of Kautilya
+  - 15 Adhikaranas and 180 Prakaranas
+
+Dravidian style architecture's origin
+  - Pallavas
+
+Int. Date Line
+  - 180 Degree Longiture
+
+Nepal border share
+  - not Bhutan
+
+'Inquilab Zindabad'
+  - Hasrat Mohani
+
+Blue mt. peak
+  - Mizoram
+
+'Searchlight' newspaper
+  - Murali Mohan Prasad
+
+India's 1st indigenously built atomic power plant
+  - Kalpakkam, TN
+
+Isreli currency
+  - New Sheqel
+
+Cyclone 'Mocha' (2023), name given by
+  - Yemen
+
+National Rural Health mission
+  - Launched: 2005
+
+Justice G. Rohini Commission
+  - Sub-categorisation of OBC
+
+1st female officer, operationally deployed at Siachen
+  - Shiva chouhan
+
+'Sea of Poppies'
+  - Amitav Ghosh
+
+NH 531 (earlier: 85)
+  - Chhapra and Gopalganj
+
+Shivaji crowned as Chhatrapati
+  - 1674
+
+73rd and 74th amd. passed
+  - December, 1992
+
+Gupta Ruler title "Kaviraja"
+  - Samudragupta
+
+Somnath Lahiri - relasied that Constituent Assembly was British-made and was working on the British plans as British liked it to be worked out
+
+Taj Mahal
+  - 1648
+  - Calligrapher: Amanat Khan Shirazi
+
+Kanchenjunga, aka
+  - "the five treasures of the great snow"
+
+As per Ashokan pillars, five major political centres
+  - Pataliputra, Taxila, Ujjain, Tosali and Suvarnagiri (Koppal dist, Kar.)
+
+
+
+
+
+
+*Science*
+
+Magnetic field stronger
+  - When field lines are crowded
+
+Organ produce bile fluids
+  - Liver
+
+pH of milk of magnesia
+  - 10
+
+Ethanol Chemical formula
+  - CH₃CH₂OH
+
+Seismic waves, most destructive
+  - Surface or Long Period waves (L)
+
+Teak forest
+  - MP
+
+Cell organelle involved in protein synthesis
+  - Ribosomes
+
+Typhoid fever caused by
+  - Salmonella Typhi
+
+Chemical substance - application
+  - Bleaching powder: Decolourisation
+  - Baking soda: Antacid
+  - Washing soda: Preparation of glass
+  - Sodium chloride: Production of H₂ and Cl₂
+
+Neutrons, discovered by
+  - J.Chadwick
+
+Cell ogranelles has its own genetic material and ribosomes
+  - Mitochondria
+
+Bacterial disease
+  - Cholra, TB, Anthrax
+
+  - Influenza: viral disease
+
+Lake, at India-China border
+  - Pangong Tso (salt water lake)
+
+
+
+*Maths*
+
+Q. A bag contains 6 black and 5 white balls. If 2 balls are drawn at random, what is the probability that the balls are of the same colour?
+
+  - 
+
+
+Q. Ram scored 36 marks out of 120 but later her teacher increased 6 marks for her. What will be the increase in her percentage?
+
+  - Shortcut:
+  - (6 ÷ 120) × 100
+  - 5%
+
+
+Q. A shopkeeper marks his goods in such a way that after allowing a discount of 22% he gains 20% he gains 20%. If the cost price of the article is ₹650, then its marked price is:
+
+  - Shortcut *formula*:
+  => MP / CP = (100 + Gain%) / (100 - Discount%)
+  => MP / 650 = (100 + 20) / (100 - 22)
+  => 120 / 78
+  => (20 / 13) × 650
+  => 20 × 50
+  => ₹1,000
+
+
+Q. A and B started a small business by investing a total amount of ₹15,000. At the end of the year they made a profit of ₹2,000. B received ₹ 600 as profit share. How much amount (in ₹) did B invest?
+
+  - 

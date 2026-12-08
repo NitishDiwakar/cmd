@@ -1,6 +1,6 @@
 ============================
 Title : SKC - Oct 2026
-Tags  : #nomail #noview
+Tags  : #ca
 Descr :
 ============================
 
@@ -47,7 +47,7 @@ Descr :
 13. 'Digital Mitra' skilled youth
 	- 270 hr training to youth
 
-14. Aushman Bharat Digital Mission - "Gest Performing Model Dist" (5+ Lakh pop.)
+14. Aushman Bharat Digital Mission - "Best Performing Model Dist" (5+ Lakh pop.)
 	- Begusarai
 
 16. Int. Whaling Commission - 70th meeting

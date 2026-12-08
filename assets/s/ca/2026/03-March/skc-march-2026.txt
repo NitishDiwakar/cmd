@@ -1,6 +1,6 @@
 ============================
 Title : SKC - March 2026
-Tags  : #nomail #noview
+Tags  : #ca
 Descr :
 ============================
 
@@ -405,6 +405,7 @@ Ramsar Sites in India
   - Patna Bird Sanctuary (97)
   - Chhari-Dhand (98)
   - Shekha Lake Bird Sanctuary, Aligharh, UP (99)
+  - JP Bird Sanctuary (Surha Tal), Balliya, UP (100th)
 
 International Water Week, 2026
   - New Delhi
