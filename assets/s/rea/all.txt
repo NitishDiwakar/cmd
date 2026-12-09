@@ -1,7 +1,7 @@
 ============================
 Title : Reasoning - Imp Topics
 Tags  : #
-Descr :
+Descr : Book: RS Aggarwal (maybe)
 ============================
 
 TAG:top

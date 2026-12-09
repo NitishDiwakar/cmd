@@ -9,14 +9,17 @@ GOTO:1-The-Harappan-Civilization
 GOTO:2-Early-States-and-Economies
 GOTO:3-Early-Societies
 GOTO:4-Cultural-Developments
+
 GOTO:5-Perceptions-of-Society
 GOTO:6-Changes-in-Religious-Beliefs-and-Devotional-Texts
 GOTO:7-Vijayanagara-Empire
 GOTO:8-Agrarian-Society-and-Mughal-Empire
+
 GOTO:9-The-Mughal-Courts
 GOTO:10-Exploring-Official-Archieves
 GOTO:11-1857-Revolt-and-its-Representations
 GOTO:12-Urbanization-Planning-and-Architecture
+
 GOTO:13-Civil-Disobedience-and-Beyond
 GOTO:14-Politics-Memories-Experiences
 GOTO:15-The-Beginning-of-a-New-Era

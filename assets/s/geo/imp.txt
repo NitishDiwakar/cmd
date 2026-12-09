@@ -1,7 +1,7 @@
 =================================
 Title       : Important Topics
 Tags        : #noview #nomail
-Description :
+Description : Important Topics - Geography
 =================================
 
 * Mountains 
@@ -16,4 +16,12 @@ Description :
 * National Park
 * Tiger Reserve
 
-*  
+* Wildlife Sanctuaries
+* Recent disaster
+* Sea-country
+* Minerals
+* Industry-region
+
+* Tribe-region
+* GI Tags
+
