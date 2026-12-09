@@ -4,6 +4,7 @@ Tags  : #ca #award #imp
 Descr :
 ============================
 
+
 Nobel Prize in Literature 2026
   - Anne Carson (Lifetime literary contribution)
 
@@ -23,6 +24,10 @@ Women's Prize for Fiction 2026
 Women's Prize for Non-Fiction 2026
   - Lyse Doucet (The Finest Hotel in Kabul)
 
+ National Science Award 2025
+  - Vigyan Shri: 
+    -> Chemistry: Pradeep Thalappil
+    -> Agricultural Science: Gyanendra Pratap Singh
 
 60th Jnanpith Award 2025
   - R. Vairamuthu (Tamil Lit.)
