@@ -1,0 +1,63 @@
+============================
+Title : Alphabet test
+Tags  : #
+Descr :
+============================
+
+
+Q1. In english alphabet, which letter will be 6th to the 
+left of the 17th letter from left end?
+
+Short trick: If we have to find the letter which is at xth 
+position to the left of a letter which is at yth position from the 
+left then the required letter is at (x – y)th position from the left 
+i.e. we will subtract.
+
+Thus, 6th to the left of 17th letter from left = 17 – 6 = 11th
+Now, 11th letter from left end is K
+
+
+Q2. In english alphabet, which letter will be 6th to the
+left of the 10th letter from right end?
+
+Short trick: If we have to find the letter which is at xth 
+position to the left of a letter which is at yth position from the 
+right, then the required letter is at (x + y)th position from the 
+right i.e. {27 – (x + y)}th position from the left.
+
+Thus, 6th to the left of 10th letter from right end = 10 + 6 = 
+16th from right
+Now, 16th letter from right = 27 – 16 = 11th from left
+K (Ans)
+
+
+Q3. In english alphabet, which letter will be 8th to 
+the right of 21st letter from right end?
+
+If we have to find the letter which is at xth 
+position to the right of the letter which is at yth position from 
+the right, then the required letter will be at (y – x)th position 
+from the right i.e. {27 – (y – x)}th position from the left.
+
+Thus, 8th to the right of 21st letter from right end = 21 – 8 
+= 13th from right
+Now, 13th letter from right = 27 – 13 = 14th from left
+N (Ans)
+
+
+Q4. In english alphabet, which letter will be exactly 
+between 8th and 18th letter from left end?
+
+(8+18) / 2
+13th letter
+M (Ans)
+
+
+Q5. In english alphabet, which letter will be exactly 
+between 4th letter from left and 5th letter from right?
+
+5th letter from right = 27 – 5 = 22nd from left
+So, mid letter = (4 + 22) / 2 = 13th from left
+M (Ans)
+
+
