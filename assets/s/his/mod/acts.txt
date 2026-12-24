@@ -5,7 +5,7 @@ Descr :
 ============================
 
 
-Regulating Act of 1773
+*Regulating Act of 1773*
   - 1st step by British to control EIC
   - Recognised political & administrative functions of Company
   - Laid foundation of central administration in India
@@ -19,7 +19,7 @@ Regulating Act of 1773
       * 1 Chief Justice + 3 Judges
 
 
-Amending (Judicature) Act, 1781
+*Amending (Judicature) Act, 1781*
   - Extended SC jurisdiction to all inhabitants of Calcutta
   - Excluded GG & council for official acts
 
@@ -34,7 +34,7 @@ Amending (Judicature) Act, 1781
   - GG given veto power
 
 
-Charter Act of 1793
+*Charter Act of 1793*
   - Company trade monopoly extended for 20 years
   - Salaries of Board & staff charged to Company
   - GG veto power affirmed
@@ -45,24 +45,24 @@ Charter Act of 1793
       * Commander-in-Chief
 
 
-Charter Act of 1813
+*Charter Act of 1813*
   - EIC monopoly ended (except Tea & China trade)
   - Crown sovereignty asserted
   - 1 lakh rupees allotted for education
   - Christian missionaries permitted
 
-Licensing Regulation 1823
+*Licensing Regulation 1823*
   - AKA: Gagging Act
   - John Adam (Governor GEneral)
 
 
-Charter Act of 1833
+*Charter Act of 1833*
   - Company commercial activities ended
   - Governor-General of Bengal became GG of India
   - Centralisation of legislative power
 
 
-Charter Act of 1853
+*Charter Act of 1853*
   - Separate legislative & executive functions of GG Council
   - Open competition system introduced (later implemented)
   - No fixed period for Company rule extension
