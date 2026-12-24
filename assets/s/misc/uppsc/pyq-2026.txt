@@ -36,6 +36,18 @@ Descr : PYQ - 2026
 
 75. World Bank report about poverty
 
+83. High-powered Demography Mission
+  - 2025
+  - Ch: Justice Prakash Prabhakar Naolaker
+  - LINK:https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265494&reg=3&lang=1
+
+110. Four Labour Codes in India
+
+129. Rashtriya Vayoshree Yojana
+
+146. GOBARdhan scheme
+
+
 *POLITY*
 
 4. Exceptions to fundamental rights to equality before law
@@ -74,6 +86,30 @@ Descr : PYQ - 2026
     -> N. Madhav Rao (replaced BL Mitter)
     -> T.T. Krishnamachari
 
+76. Nari Shakti Vandan Adhiniyam
+
+88. Ministry of Panchayati Raj
+  - Est: 2004
+
+116. Office bearer - Ground for removal
+
+119. Proclamation of Emergency under Art. 352
+
+120. Electoral reform committees
+  - Tarakunde Committee, 1974-75
+  - Dinesh Goswami Committee, 1990
+  - Vohra Committee, 1993
+  - Indrajit Gupta Committee, 1998
+
+123. State - No. of seats in RS
+  - Assam: 7
+  - TN: 18
+  - MH: 19
+  - JH: 6
+
+135. Report of the National Commission to Review the Working of the Constitution (2002)
+
+
 *Current Affairs*
 
 5. Prominent Leader who attended BRICS Summit - Related country
@@ -91,6 +127,47 @@ Descr : PYQ - 2026
   - Treaty of Amity and Cooperation (TAC) in South-east Asia
 
 63. National MPI by NITI Aayog
+
+94. Relief supply to Venezuela
+  - Operation Amistad
+
+98. Global Gender Gap Index, 2026
+  - by: WEF
+  - India rank: 131/145
+
+99. 6th World Nomad Games, 2026
+  - inaugurated: Bishkek, Kyrgyzstan
+
+103. ISRO Mission - Key Feature
+  - NISAR: 
+  - SPADEX: 
+  - CMS-03: 
+  - Blue Bird Block-2: 
+
+106. India AI Impact Summit, 2026
+
+112. G-20 South Africa Summit, 2025
+
+117. Yard 3037 (SHRUTI)
+  - Next generation offshore patrol vessel
+
+118. Region - location
+  - Baku: Azerbaijan
+  - Donbas: Ukraine
+  - Saxony: Germany
+  - Hamburg: Germany 
+
+136. United Nations Security Council
+  - temporary members: Bahrain, Colombia, Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, Pakistan, Panama, and Somalia
+
+141. Stand-up India Scheme (SUPI)
+
+145. NFHS-6
+  - TFR
+
+147. Int. UNESCO World Heritage site
+   - Cold winter desert of Turan: Kazakhstan, Turkmenistan and Uzbekistan
+
 
 *GEOGRAPHY*
 
@@ -141,6 +218,33 @@ Descr : PYQ - 2026
   - Brazil current
   - Labrador current
 
+93. Oceanic Deep - Location
+  - Marina Trench: North Pacific Ocean
+  - Puerto Rico Trench: Atlantic Ocean
+  - Tonga: South Pacific Ocean
+  - Sunda: Indian Ocean
+
+124. Cation Exchange Capacity (CEC) of soil
+
+127. Major insdustrial regions of the world
+  - Lancashire: 
+  - Lorraine industrial region: 
+  - Osaka industrial region: 
+  - Ural industrial region: 
+
+131. Passes (West to East)
+  - Zoji La 
+  - Shipki La 
+  - Nathu La
+  - Bomdi La
+
+132. City - river
+  - London: Thames 
+  - Paris: Seine
+  - Kyiv: Dnieper
+  - Wuhan: Yangtze
+
+
 *SCIENCE*
 
 11. Blood group - antibodies in plasma
@@ -159,6 +263,11 @@ Descr : PYQ - 2026
   - Inventor: Othmar Zeidler
   - Insecticidal property: Paul Muller
 
+82. Phenotypic ratio obtained by Mendel in a typical dihybrid cross
+  - 9:3:3:1 
+
+
+
 *HISTORY*
 
 28. Historical monuments
@@ -173,6 +282,31 @@ Descr : PYQ - 2026
 
 74. 'Sohagaura Copper Plate Inscription'
   - Prakrit (Gorakhpur)
+
+85. Maratha ruler Shahuji Maharaj
+
+96. Queen - Kingdom
+  - Prithvimahadevi: Toshala, Kaling
+  - Didda: Kashmir
+  - Vijayamahadevi: Chalukya
+  - Divabbarasi: Kadamba
+
+102. Muhammad Bin Tughlaq
+  - notable work: 
+  - inscription: Batihagarh inscription (Damoh dist, MP)
+
+108. European factories est. in India
+
+109. Towns of medieval India
+
+126. Name of Ashoka's Inscription - Name of Discoverer
+  - Girnar inscription: Colonel James Tod
+  - Nagarjun hill cave inscription: J.H. Harington
+  - Dhauli inscription: Markham Kittoe
+  - Bhabru inscription: Captain Burt (1840)
+
+140. Ellora caves
+
 
 *ENVIRONMENT*
 
@@ -190,6 +324,14 @@ Descr : PYQ - 2026
 
 69. New Ramsar Sites 
 
+86. Project Tiger
+
+97. CITES
+  - signed: 3 March 1973
+  - entered into force: 1 July 1975
+
+
+
 *ART & CULTURE*	
 
 52. World Heritage Irrigation Structure
@@ -197,6 +339,23 @@ Descr : PYQ - 2026
 
 56. Tripura Global Pineapple Festival, 2026
 
+*IR*
+
+77. SAARC Specialised Body - Nation
+  South Asian University: India
+  South Asian Regional Standards Organisation: Bangladesh
+  SAARC Development Fund: Bhutan
+  SSARC Arbitration Counil: Pakistan
+
+81. BRICS, New Delhi Declaration, 2026
+
+100. India Africa Forum Summit
+
+101. India-UK Comprehensive Economic and Trade Agreement (CETA)
+  - came into force: July 15, 2026
+  - zero duty aceess for nearly 99 percent of india's export to UK
+
 *State specific*
   - Trade related conferences
   - Women & youth rel. schemes
+

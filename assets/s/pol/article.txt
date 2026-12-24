@@ -54,6 +54,7 @@ Art. 3
 Art. 4
   - Laws made under Art. 2 and 3 to provide for the amendment of the First and the Fourth Schedules and supplemental, incidental and consequential matters
 
+____________________
 
 GOTO:top
 TAG:Part-II
@@ -75,6 +76,8 @@ Art. 10
 
 Art. 11
   - Parliament to regulate
+
+____________________
 
 GOTO:top
 *PART III (12-35) - FR*
@@ -159,6 +162,8 @@ Art. 34
 Art. 35
   - Legislation to give effect to the provisions of this Part
 
+____________________
+
 GOTO:top
 TAG:Part-IV
 *PART IV (36-51) - DPSP*
@@ -211,6 +216,8 @@ Art. 51
    (c) respect international law
    (d) settlement by arbitration
 
+____________________
+
 GOTO:top
 TAG:Part-IV-A
 *PART IV A (51A) - FD*
@@ -226,6 +233,8 @@ TAG:Part-IV-A
    (i) safeguard public property
    (j) strive towards excellence
    (k) provide education to child 6-14
+
+____________________
 
 GOTO:top
 TAG:Part-V
@@ -276,7 +285,7 @@ Art. 71
 Art. 72
   - Power to grant pardon
 Art. 73
-  - Extent of executive power
+  - Extent of Union government's executive power
 Art. 74
   - Council of ministers
 Art. 75
@@ -451,6 +460,8 @@ Art. 147
 Art. 148
   - CAG
 
+____________________
+
 GOTO:top
 TAG:Part-VI
 *PART VI (152-237) - The States*
@@ -460,6 +471,8 @@ Art. 154
   - Executive power of state
 Art. 155
   - Appointment of governor
+Art. 162
+  - Extent of executive power of state
 Art. 165
   - Advocate General
 Art. 167
@@ -500,6 +513,8 @@ TAG:Part-VII
 *PART VII (238) - The States in Part B of the 1st Schedule*
   - Repealled
 
+____________________
+
 GOTO:top
 TAG:Part-VIII
 *PART VIII (239-242) - The UT*
@@ -507,6 +522,8 @@ Art. 239
   - UT administration
 Art. 241
   - High courts for UT
+
+____________________
 
 GOTO:top
 TAG:Part-IX
@@ -529,6 +546,7 @@ TAG:Part-IX
    M Not apply to certain areas
    O Bar to court interference
 
+____________________
 
 GOTO:top
 TAG:Part-IX-A
@@ -559,6 +577,8 @@ GOTO:top
 TAG:Part-X
 *PART X (244-244a) - The Scheduled and Tribal Areas*
 
+____________________
+
 GOTO:top
 TAG:Part-XI
 *PART XI (245-263) - Relations Between The Union and The States*
@@ -572,6 +592,8 @@ Art. 262
   - Inter state water
 Art. 263
   - Inter state council
+
+____________________
 
 GOTO:top
 TAG:Part-XII
@@ -606,6 +628,8 @@ GOTO:top
 TAG:Part-XIV-A
 *PART XIV A (323a-323b) - Tribunals*
 
+____________________
+
 GOTO:top
 TAG:Part-XV
 *PART XV (324-329a) - Elections*
@@ -615,6 +639,8 @@ Art. 325
   - Not to discriminate
 Art. 326
   - Adult franchise
+
+____________________
 
 GOTO:top
 TAG:Part-XVI
@@ -638,6 +664,8 @@ Art. 341
 Art. 342
   - ST
 
+____________________
+
 GOTO:top
 TAG:Part-XVII
 *PART XVII (343-351) - Official Language*
@@ -645,6 +673,8 @@ Art. 343
   - Official Language of Union
 Art. 345
   - Of state
+
+____________________
 
 GOTO:top
 TAG:Part-XVIII
@@ -666,6 +696,8 @@ TAG:Part-XIX
 GOTO:top
 TAG:Part-XX
 *PART XX (368) - Amendments*
+
+____________________
 
 GOTO:top
 TAG:Part-XXI
