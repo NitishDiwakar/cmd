@@ -5,23 +5,26 @@ Description : Important Topics - Geography
 =================================
 
 * Mountains 
-* Rivers
+* Rivers - origin, mouth
 * Lakes
 * World Map - Countries
-* Weathers
 
+* Weathers
 * Volcanos
 * Wetlands
 * Ramsar Sites
+
 * National Park
 * Tiger Reserve
-
 * Wildlife Sanctuaries
 * Recent disaster
+
 * Sea-country
 * Minerals
 * Industry-region
-
 * Tribe-region
-* GI Tags
 
+* GI Tags
+* Ocean current
+* Koppen climate classification
+* Coal field - state

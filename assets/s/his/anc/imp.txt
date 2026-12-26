@@ -4,37 +4,25 @@ Tags  : #buddhism
 Descr :
 ============================
 
-Timeline
-
-Dynasties
+* Timeline
+* Dynasties
   - Mauryan
   - Gupta
+* King-Title
+* Battles
 
-King-Title
+* Officials - title - role
+* Places - anc. & modern name
+* Ruler - scholars
+* Travellers
 
-Battles
+* Book - writer
+* Buddhism
+* Jainism
+* Educational centres
 
-Officials - title - role
-
-Places - anc. & modern name
-
-Ruler - scholars
-
-Travellers
-
-Book - writer
-
-Buddhism
-
-Jainism
-
-Educational centres
-
-Excavation sites
-
-Mahajanapads
-
-Trade routes
-
-Ports
+* Excavation sites
+* Mahajanapads
+* Trade routes
+*Ports
 

@@ -4,33 +4,23 @@ Tags  : #buddhism
 Descr :
 ============================
 
-Timeline
-
-Dynasties
+* Timeline
+* Dynasties
   - Delhi Sultanate
   - Mughal
   - Vijayanagar
   - Maratha
+* King - title
+* Battle / Invasions
 
-King - title
+* Officials - title - role (Shivajis' court)
+* Place - anc. & modern name
+* Ruler - scholar
+* Book - writer
 
-Battle / Invasions
+* Educational centres
+* Ports
+* Trade routes
+* Bhakti movement
 
-Officials - title - role (Shivajis' court)
-
-Place - anc. & modern name
-
-Ruler - scholar
-
-Book - writer
-
-Educational centres
-
-Ports
-
-Trade routes
-
-Bhakti movement
-
-Sufi movement
-
+* Sufi movement

@@ -4,10 +4,9 @@ Tags  : #buddhism
 Descr :
 ============================
 
-Folk dance
+* Folk dance
+* GI Tag
+* Temple
+* UNESCO WHS
 
-GI Tag
-
-Temple
-
-WHS
+* UNESCO IHS

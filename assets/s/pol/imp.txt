@@ -4,25 +4,20 @@ Tags        : #noview #nomail
 Description :
 =================================
 
-Constitution
-  - Schedules
-  - Parts
-  - Amendments
-  - Articles
-  - Order of Precedence
+* Constitution
+   - Schedules
+   - Parts
+   - Amendments
+   - Articles
+   - Order of Precedence
+* Governor
+* Panchayat rel. Articles
+* Committees
 
-Governor
+* Recent Acts/Laws
+* LS/RS Seats-reservation
+* Constitutional bodies
+* Statutory bodies
 
-Panchayat rel. Articles
-
-Committees
-
-Recent Acts/Laws
-
-LS/RS Seats-reservation
-
-Constitutional bodies
-
-Statutory bodies
-
-
+* Articles added by Amd.
+* Case Laws
