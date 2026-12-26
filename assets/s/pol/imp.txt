@@ -4,20 +4,420 @@ Tags        : #noview #nomail
 Description :
 =================================
 
-* Constitution
-   - Schedules
-   - Parts
-   - Amendments
-   - Articles
-   - Order of Precedence
+*1. Constitutional Framework and Historical Background*
+* Historical background of the Indian Constitution
+* Regulating Act, 1773
+* Pitt's India Act, 1784
+* Charter Acts
+
+* Government of India Acts – 1858, 1909, 1919, 1935
+* Indian Independence Act, 1947
+* Constituent Assembly – formation and composition
+* Important committees of Constituent Assembly
+
+* Chairman and members of Drafting Committee
+* Important debates of Constituent Assembly
+* Sources of Indian Constitution
+* Making of the Constitution – timeline
+
+* Adoption and commencement
+* Objectives Resolution
+* Preamble – keywords and amendments
+* Nature and salient features of Indian Constitution
+
+* Basic Structure Doctrine
+* Constitutionalism
+* Parliamentary vs Presidential system
+* Federal vs Unitary features
+
+
+*2. Fundamental Rights, Duties and DPSP*
+* Fundamental Rights – Articles 12–35
+* Right to Equality
+* Right to Freedom
+* Right against Exploitation
+
+* Right to Freedom of Religion
+* Cultural and Educational Rights
+* Right to Constitutional Remedies
+* Writs – Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto
+
+* Reasonable restrictions
+* Rights available only to citizens vs all persons
+* Suspension of Fundamental Rights
+* Fundamental Rights during Emergency
+
+* Directive Principles of State Policy – Articles 36–51
+* Classification of DPSPs
+* Fundamental Duties – Article 51A
+* Amendments related to Fundamental Rights and DPSPs
+
+* Relationship between Fundamental Rights and DPSPs
+* Important Supreme Court judgments on Fundamental Rights
+
+
+*3. Union Executive*
+* President – election, qualification, tenure and powers
+* Impeachment of President
+* Veto powers of President
+* Ordinance-making power
+
+* Pardoning power
+* Vice-President – election and removal
+* Prime Minister – appointment and powers
+* Council of Ministers
+
+* Cabinet and Cabinet Committees
+* Collective and Individual Responsibility
+* Attorney General of India
+* Solicitor General of India
+
+* Cabinet Secretariat
+* Central Secretariat
+* Constitutional position of President and Governor
+* Comparison of President and Governor
+
+* Constitutional position of Prime Minister and Chief Minister
+
+
+*4. State Executive and Legislature*
 * Governor
-* Panchayat rel. Articles
-* Committees
+* Chief Minister – appointment, powers and functions
+* State Council of Ministers
+* Advocate General of State
 
-* Recent Acts/Laws
-* LS/RS Seats-reservation
-* Constitutional bodies
-* Statutory bodies
+* State Legislature – Vidhan Sabha and Vidhan Parishad
+* Composition and strength of State Legislatures
+* Creation and abolition of Legislative Councils
+* Speaker and Deputy Speaker
 
-* Articles added by Amd.
-* Case Laws
+* Chairman and Deputy Chairman
+* Legislative procedures
+* Ordinary Bill and Money Bill
+* State Budget
+
+* Governor's discretionary powers
+* Ordinance-making power of Governor
+* Governor's assent to Bills
+* Reservation of Bills for President's consideration
+
+* Chief Secretary of State
+* State Secretariat
+* Comparison of Union and State Executive
+
+
+*5. Parliament and Parliamentary Procedures*
+* Lok Sabha – composition, tenure and powers
+* Rajya Sabha – composition, tenure and powers
+* Speaker and Deputy Speaker
+* Chairman and Deputy Chairman of Rajya Sabha
+
+* Parliamentary sessions
+* Summoning, prorogation and dissolution
+* Quorum
+* Question Hour
+
+* Zero Hour
+* Calling Attention Motion
+* Adjournment Motion
+* No-Confidence Motion
+
+* Censure Motion
+* Confidence Motion
+* Privilege Motion
+* Cut Motions
+
+* Types of Parliamentary Bills
+* Money Bill – Article 110
+* Financial Bill
+* Ordinary Bill
+
+* Constitutional Amendment Bill
+* Joint Sitting – Article 108
+* Parliamentary Committees
+* Public Accounts Committee
+
+* Estimates Committee
+* Committee on Public Undertakings
+* Department-related Standing Committees
+* Anti-Defection Law – Tenth Schedule
+
+* Parliamentary privileges – Article 105
+* Budgetary procedure
+* Vote on Account
+* Guillotine
+
+* Supplementary Grants
+* Parliamentary forums
+* Leader of Opposition
+* Parliamentary Secretary
+
+
+*6. Judiciary and Judicial System*
+* Supreme Court – composition, appointment and jurisdiction
+* Chief Justice of India
+* Appointment and removal of judges
+* High Courts – composition and jurisdiction
+
+* Subordinate judiciary
+* District Courts
+* Judicial review
+* Judicial activism
+
+* Judicial overreach
+* Public Interest Litigation (PIL)
+* Judicial independence
+* Collegium System
+
+* National Judicial Appointments Commission (NJAC)
+* Tribunals – constitutional provisions
+* Administrative Tribunals
+* Lok Adalat
+
+* Gram Nyayalaya
+* National Legal Services Authority (NALSA)
+* Original, Appellate and Advisory Jurisdiction
+* Curative Petition
+
+* Review Petition
+* Contempt of Court
+* Important Supreme Court and High Court judgments
+
+
+*7. Federalism and Centre-State Relations*
+* Federal features of Indian Constitution
+* Legislative relations – Articles 245–255
+* Administrative relations – Articles 256–263
+* Financial relations – Articles 268–293
+
+* Union List, State List and Concurrent List
+* Residuary powers
+* Inter-State Council
+* Zonal Councils
+
+* Finance Commission
+* GST Council
+* Inter-State water disputes
+* Interstate trade and commerce
+
+* Cooperative federalism
+* Competitive federalism
+* Asymmetric federalism
+* Special provisions for certain states
+
+* Article 370
+* Article 371 and its sub-clauses
+* Special provisions for Bihar and other states
+* Seventh Schedule
+
+
+*8. Constitutional and Statutory Bodies*
+
+*Constitutional Bodies*
+* Election Commission of India
+* UPSC
+* State Public Service Commissions
+* Finance Commission
+
+* CAG
+* Attorney General
+* Advocate General
+* National Commission for SCs
+
+* National Commission for STs
+* National Commission for Backward Classes
+* Special Officer for Linguistic Minorities
+* GST Council
+
+*Statutory and Other Important Bodies*
+* NITI Aayog
+* NHRC
+* SHRC
+* Central Information Commission
+
+* State Information Commission
+* Central Vigilance Commission
+* Central Bureau of Investigation
+* Lokpal and Lokayukta
+
+* National Commission for Women
+* National Commission for Minorities
+* National Green Tribunal
+* Competition Commission of India
+
+* SEBI
+* TRAI
+* IRDAI
+* PFRDA
+
+* National Consumer Disputes Redressal Commission
+
+*For every body, prepare:*
+* Establishment year
+* Constitutional Article or establishing Act
+* Composition
+* Appointment authority
+
+* Tenure
+* Removal procedure
+* Powers and functions
+* Recent chairperson, wherever relevant
+
+
+*9. Elections and Political System*
+* Election Commission – powers and functions
+* Electoral system in India
+* First-Past-the-Post System
+* Proportional Representation
+
+* Single Transferable Vote
+* Presidential and Vice-Presidential elections
+* Election of MPs and MLAs
+* Delimitation Commission
+
+* Electoral rolls
+* Model Code of Conduct
+* Election symbols
+* NOTA
+
+* EVM and VVPAT
+* Political parties – recognition and registration
+* National and State parties
+* Anti-Defection Law
+
+* Representation of the People Act, 1950
+* Representation of the People Act, 1951
+* Election petitions
+* Disqualification of legislators
+
+* Office of Profit
+* Electoral Bonds and related Supreme Court judgment
+* Reservation of seats for SCs and STs
+* Women's reservation in Parliament and State Legislatures
+
+* Delimitation and census-related provisions
+
+
+*10. Local Self-Government*
+
+*Panchayati Raj*
+* 73rd Constitutional Amendment
+* Part IX – Articles 243–243O
+* Eleventh Schedule
+* Gram Sabha
+
+* Three-tier Panchayati Raj
+* Panchayat elections
+* State Election Commission
+* State Finance Commission
+
+* Reservation in Panchayats
+* PESA Act, 1996
+* Panchayat Extension to Scheduled Areas
+* Balwant Rai Mehta Committee
+
+* Ashok Mehta Committee
+* G.V.K. Rao Committee
+* L.M. Singhvi Committee
+
+*Urban Local Government*
+* 74th Constitutional Amendment
+* Part IX-A
+* Twelfth Schedule
+* Municipal Corporation
+
+* Municipality
+* Nagar Panchayat
+* Ward Committees
+* Metropolitan Planning Committee
+
+* District Planning Committee
+* Urban local body elections
+* Municipal finance
+* Smart Cities Mission and urban governance
+
+
+*11. Emergency Provisions, Citizenship and Special Provisions*
+* National Emergency – Article 352
+* President's Rule – Article 356
+* Financial Emergency – Article 360
+* Effects of different emergencies
+
+* Emergency proclamations and parliamentary approval
+* Articles 358 and 359
+* Constitutional safeguards
+* Citizenship – Articles 5–11
+
+* Citizenship Act, 1955
+* Acquisition and termination of citizenship
+* Citizenship Amendment Act, 2019
+* OCI and NRI
+
+* Scheduled Areas and Tribal Areas
+* Fifth Schedule
+* Sixth Schedule
+* Article 244
+
+* Article 338 and related provisions
+* Special provisions for states under Article 371
+
+
+*12. Important Constitutional Doctrines and Terminology*
+* Basic Structure Doctrine
+* Doctrine of Severability
+* Doctrine of Eclipse
+* Doctrine of Waiver
+
+* Doctrine of Pith and Substance
+* Doctrine of Colourable Legislation
+* Doctrine of Territorial Nexus
+* Doctrine of Repugnancy
+
+* Doctrine of Pleasure
+* Rule of Law
+* Separation of Powers
+* Checks and Balances
+
+* Collective Responsibility
+* Parliamentary Sovereignty vs Constitutional Supremacy
+* Judicial Review
+* Constitutional Morality
+
+* Due Process of Law
+* Procedure Established by Law
+* Quasi-federalism
+
+
+*13. Bihar Polity – Special Focus for BPSC*
+* Bihar Legislative Assembly – composition and seats
+* Bihar Legislative Council – composition and seats
+* Lok Sabha seats in Bihar
+* Rajya Sabha seats from Bihar
+
+* SC/ST reserved constituencies in Bihar
+* Panchayati Raj system in Bihar
+* Bihar Panchayati Raj Act, 2006
+* Bihar Municipal Act, 2007
+
+* Reservation in Bihar Panchayats and urban local bodies
+* Bihar State Election Commission
+* Bihar Public Service Commission
+* Bihar Finance Commission
+
+* Bihar State Information Commission
+* Bihar Human Rights Commission
+* Bihar Lokayukta
+* Bihar State Vigilance Investigation Bureau
+
+* Bihar Legislative procedures
+* Bihar Budget procedure
+* Governor and Chief Minister of Bihar – constitutional powers
+* Chief Secretary and State administration
+
+* District administration – DM, SDM, BDO, CO
+* Role of District Magistrate
+* Police administration in Bihar
+* Important Bihar government Acts
+
+* Bihar's special administrative and governance initiatives
+* Historical development of Bihar's legislative institutions

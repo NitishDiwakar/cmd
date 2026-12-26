@@ -1,5 +1,422 @@
 ============================
 Title : Imp topics - Physics
-Tags  : #buddhism 
+Tags  : #
 Descr :
 ============================
+
+*1. Units, Measurements and Basic Concepts*
+* Physical quantities – fundamental and derived
+* SI units – all seven fundamental units
+* Derived units
+* CGS, MKS and FPS systems
+
+* Dimensions and dimensional formulae
+* Dimensional analysis
+* Scalar and vector quantities
+* Distance and displacement
+
+* Speed and velocity
+* Acceleration
+* Uniform and non-uniform motion
+* Measurement of physical quantities
+
+* Accuracy and precision
+* Significant figures
+* Errors in measurement
+* Least count
+
+* Vernier calipers
+* Screw gauge
+* Important physical constants
+* Orders of magnitude
+
+
+*2. Mechanics – Motion, Force and Laws*
+* Newton's laws of motion
+* Inertia and momentum
+* Impulse
+* Conservation of linear momentum
+
+* Friction – types and applications
+* Circular motion
+* Centripetal and centrifugal forces
+* Projectile motion
+
+* Relative motion
+* Equations of motion
+* Free fall
+* Acceleration due to gravity
+
+* Gravitation
+* Universal law of gravitation
+* Mass and weight
+* Escape velocity
+
+* Orbital velocity
+* Satellites – natural and artificial
+* Kepler's laws of planetary motion
+* Centre of mass
+
+* Torque and moment of force
+* Equilibrium of bodies
+* Rotational motion
+* Angular velocity and angular momentum
+
+
+*3. Work, Energy and Power*
+* Work – positive, negative and zero
+* Energy and its forms
+* Kinetic energy
+* Potential energy
+
+* Mechanical energy
+* Conservation of energy
+* Power and its units
+* Commercial unit of energy – kWh
+
+* Work-energy theorem
+* Efficiency
+* Renewable and non-renewable energy
+* Energy transformations
+
+* Hydro, thermal, nuclear and solar energy
+
+
+*4. Properties of Matter and Fluid Mechanics*
+* Elasticity
+* Stress and strain
+* Hooke's Law
+* Young's modulus
+
+* Bulk modulus
+* Pressure and its units
+* Atmospheric pressure
+* Pascal's Law
+
+* Archimedes' Principle
+* Buoyancy and flotation
+* Density and relative density
+* Surface tension
+
+* Capillarity
+* Viscosity
+* Streamline and turbulent flow
+* Bernoulli's Principle
+
+* Venturimeter
+* Hydraulic lift and hydraulic brakes
+* Barometer and manometer
+
+
+*5. Heat and Thermodynamics*
+* Temperature and heat
+* Temperature scales – Celsius, Fahrenheit and Kelvin
+* Thermal expansion of solids, liquids and gases
+* Specific heat capacity
+
+* Heat capacity
+* Latent heat
+* Change of state
+* Evaporation and boiling
+
+* Modes of heat transfer – conduction, convection and radiation
+* Thermal conductivity
+* Newton's Law of Cooling
+* Anomalous expansion of water
+
+* Greenhouse effect
+* Thermodynamics – basic laws
+* Internal energy
+* First and Second Laws of Thermodynamics
+
+* Heat engines
+* Refrigerator and heat pump
+* Specific heat of gases
+
+
+*6. Waves and Sound*
+* Wave motion
+* Transverse and longitudinal waves
+* Mechanical and electromagnetic waves
+* Wavelength, frequency and amplitude
+
+* Wave velocity
+* Sound waves
+* Speed of sound in different media
+* Factors affecting speed of sound
+
+* Reflection of sound
+* Echo and reverberation
+* SONAR
+* Ultrasonic and infrasonic waves
+
+* Human audible frequency range
+* Pitch, loudness and quality
+* Doppler Effect
+* Resonance
+
+* Beats
+* Musical instruments and sound production
+
+
+*7. Light and Optics*
+* Nature of light
+* Reflection of light
+* Laws of reflection
+* Plane and spherical mirrors
+
+* Concave and convex mirrors
+* Image formation by mirrors
+* Refraction of light
+* Laws of refraction
+
+* Refractive index
+* Total internal reflection
+* Optical fibre
+* Dispersion of light
+
+* Spectrum of white light
+* Rainbow formation
+* Scattering of light
+
+* Tyndall effect
+* Human eye – structure and functioning
+* Defects of vision – Myopia, Hypermetropia, Presbyopia and Astigmatism
+* Correction of vision defects
+
+* Lenses – convex and concave
+* Lens formula and magnification
+* Power of lens
+* Microscope and telescope
+
+* Periscope
+* Camera and optical instruments
+
+
+*8. Electricity and Magnetism*
+
+*A. Electricity*
+* Electric charge
+* Conductors and insulators
+* Coulomb's Law
+* Electric field and potential
+
+* Electric current
+* Potential difference
+* Resistance and resistivity
+* Ohm's Law
+
+* Series and parallel circuits
+* Electric power
+* Electrical energy
+* Joule's Law of Heating
+
+* Electric fuse and MCB
+* Earthing
+* AC and DC
+* Domestic electric circuits
+
+* Short circuit and overloading
+* Electric cell and battery
+
+*B. Magnetism*
+* Magnets and magnetic properties
+* Magnetic field and field lines
+* Earth's magnetic field
+* Magnetic poles
+
+* Electromagnets
+* Magnetic effect of electric current
+* Right-hand thumb rule
+* Fleming's left-hand rule
+
+* Fleming's right-hand rule
+* Electric motor
+* Electric generator
+* Electromagnetic induction
+
+* Transformer
+* AC generator
+* Electromagnetic waves
+* Electromagnetic spectrum
+
+
+*9. Modern Physics and Nuclear Physics*
+* Structure of atom
+* Discovery of electron, proton and neutron
+* Atomic models – Thomson, Rutherford and Bohr
+* Atomic spectra
+
+* Quantum theory – basic concepts
+* Photoelectric effect
+* Wave-particle duality
+* X-rays and their applications
+
+* Radioactivity
+* Alpha, Beta and Gamma radiation
+* Half-life and radioactive decay
+* Nuclear fission
+
+* Nuclear fusion
+* Chain reaction
+* Nuclear reactors
+* Nuclear energy
+
+* Nuclear power plants in India
+* Isotopes and their applications
+* Mass-energy equivalence
+* Semiconductor physics
+
+* Conductors, insulators and semiconductors
+* P-type and N-type semiconductors
+* Diodes and transistors
+* LED and solar cells
+
+* Lasers
+* Fibre optics
+
+
+*10. Astronomy and Space Science*
+* Solar system – planets and their characteristics
+* Sun – structure and energy production
+* Moon – phases and eclipses
+* Solar and lunar eclipses
+
+* Stars and constellations
+* Galaxies
+* Milky Way
+* Black holes
+
+* Neutron stars
+* White dwarfs and red giants
+* Supernova
+* Nebulae
+
+* Comets, asteroids and meteors
+* Artificial satellites
+* Geostationary and polar satellites
+* Escape velocity
+
+* Space exploration
+* ISRO – important missions
+* Chandrayaan missions
+* Mangalyaan
+
+* Aditya-L1
+* Gaganyaan
+* Navigation satellites – NavIC
+* Space telescopes
+
+* Important space agencies
+
+
+*11. Important Scientific Discoveries, Laws and Instruments*
+
+*A. Scientists and Discoveries*
+* Galileo Galilei – Laws of motion and astronomy
+* Isaac Newton – Laws of motion and gravitation
+* Archimedes – Principle of buoyancy
+* Albert Einstein – Relativity
+
+* James Clerk Maxwell – Electromagnetic theory
+* Michael Faraday – Electromagnetic induction
+* Heinrich Hertz – Electromagnetic waves
+* Georg Ohm – Ohm's Law
+
+* André-Marie Ampère – Electrodynamics
+* Charles-Augustin de Coulomb – Coulomb's Law
+* Alessandro Volta – Electric battery
+* Thomas Edison – Practical electric bulb
+
+* Nikola Tesla – AC electrical systems
+* James Joule – Heat and energy
+* Lord Kelvin – Thermodynamic temperature scale
+* Max Planck – Quantum theory
+
+* Niels Bohr – Atomic model
+* Ernest Rutherford – Nuclear model
+* J.J. Thomson – Electron
+* Wilhelm Röntgen – X-rays
+
+* Henri Becquerel – Radioactivity
+* Marie Curie – Radioactivity research
+* C.V. Raman – Raman Effect
+* S.N. Bose – Bose-Einstein statistics
+
+* Homi J. Bhabha – Nuclear physics in India
+* Vikram Sarabhai – Indian space programme
+
+
+*B. Important Laws and Principles*
+* Newton's laws
+* Kepler's laws
+* Ohm's Law
+* Coulomb's Law
+
+* Archimedes' Principle
+* Pascal's Law
+* Bernoulli's Principle
+* Hooke's Law
+
+* Boyle's Law
+* Charles's Law
+* Laws of reflection and refraction
+* Laws of thermodynamics
+
+* Faraday's laws of electromagnetic induction
+* Lenz's Law
+* Fleming's rules
+* Snell's Law
+
+* Joule's Law
+* Doppler Effect
+
+
+*C. Scientific Instruments*
+
+| Instrument    | Measurement / Use                |
+| ------------- | -------------------------------- |
+| Barometer     | Atmospheric pressure             |
+| Manometer     | Gas pressure                     |
+| Hygrometer    | Humidity                         |
+| Hydrometer    | Relative density of liquids      |
+| Lactometer    | Density of milk                  |
+| Anemometer    | Wind speed                       |
+| Altimeter     | Altitude                         |
+| Ammeter       | Electric current                 |
+| Voltmeter     | Potential difference             |
+| Galvanometer  | Small electric current           |
+| Ohmmeter      | Electrical resistance            |
+| Potentiometer | Potential difference / EMF       |
+| Seismograph   | Earthquake vibrations            |
+| Calorimeter   | Heat measurement                 |
+| Pyrometer     | High temperature                 |
+| Radar         | Detection and ranging            |
+| SONAR         | Underwater detection and ranging |
+| Spectrometer  | Spectrum analysis                |
+| Speedometer   | Speed                            |
+| Odometer      | Distance travelled               |
+
+
+*12. Bihar – Physics, Energy and Science Infrastructure*
+* Thermal power plants in Bihar
+* Hydroelectric projects associated with Bihar
+* Barauni Thermal Power Station
+* Renewable energy projects
+
+* Solar energy initiatives in Bihar
+* Bihar's energy generation and consumption
+* Major dams and their power generation
+* Electricity distribution infrastructure
+
+* Nuclear energy awareness
+* Important scientific and research institutions in Bihar
+* IIT Patna
+* NIT Patna
+
+* Aryabhatta Knowledge University
+* Bihar engineering and technical institutions
+* Science and technology initiatives of Bihar
+* Important science museums and planetariums
+
+* Patna Planetarium – history and significance

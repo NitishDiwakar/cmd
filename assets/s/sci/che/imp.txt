@@ -4,3 +4,355 @@ Tags  : #buddhism
 Descr :
 ============================
 
+*1. Basic Concepts of Chemistry*
+* Matter – solid, liquid and gas
+* Physical and chemical changes
+* Elements, compounds and mixtures
+* Pure substances and mixtures
+
+* Atomic theory – Dalton
+* Laws of chemical combination
+* Law of conservation of mass
+* Law of constant proportions
+
+* Law of multiple proportions
+* Atomic structure
+* Protons, neutrons and electrons
+* Atomic number and mass number
+
+* Isotopes, Isobars and Isotones
+* Electronic configuration
+* Valency and oxidation number
+* Mole concept
+
+* Avogadro's number
+* Atomic mass and molecular mass
+* Empirical and molecular formula
+* Chemical equations and balancing
+
+* Stoichiometry
+
+
+*2. Periodic Table and Periodic Properties*
+* Development of periodic table
+* Dobereiner's Triads
+* Newlands' Law of Octaves
+* Mendeleev's Periodic Table
+
+* Modern Periodic Law
+* Modern periodic table – groups and periods
+* Classification of elements
+* Metals, non-metals and metalloids
+
+* Alkali metals
+* Alkaline earth metals
+* Transition elements
+* Inner transition elements
+
+* Halogens
+* Noble gases
+* Lanthanides and Actinides
+* Atomic radius
+
+* Ionic radius
+* Ionisation energy
+* Electron affinity
+* Electronegativity
+
+* Metallic and non-metallic character
+* Periodic trends
+
+
+*3. Chemical Bonding and Molecular Structure*
+* Ionic bond
+* Covalent bond
+* Coordinate bond
+* Metallic bond
+
+* Hydrogen bonding
+* Electrovalent and covalent compounds
+* Lewis dot structures
+* Octet rule
+
+* Duplet rule
+* Valence Shell Electron Pair Repulsion (VSEPR) theory
+* Hybridisation – sp, sp², sp³
+* Molecular shapes
+
+* Bond polarity
+* Dipole moment
+* Sigma and Pi bonds
+* Intermolecular forces
+
+
+*4. Acids, Bases and Salts*
+* Properties of acids and bases
+* Strong and weak acids
+* Strong and weak bases
+* Organic and inorganic acids
+
+* pH scale
+* Indicators – Litmus, Phenolphthalein, Methyl Orange
+* Neutralisation reaction
+* Arrhenius theory
+
+* Bronsted-Lowry theory
+* Lewis acid-base theory
+* Common salts and their uses
+* Baking soda
+
+* Washing soda
+* Bleaching powder
+* Plaster of Paris
+* Quicklime and slaked lime
+
+* Gypsum
+* Common salt
+* Alum
+* Water of crystallisation
+
+* Acid rain
+* Buffer solutions
+
+
+*5. Metals, Non-Metals and Metallurgy*
+* Physical and chemical properties of metals
+* Physical and chemical properties of non-metals
+* Metalloids
+* Reactivity series
+
+* Chemical reactions of metals
+* Reaction with water, acids and oxygen
+* Corrosion and rusting
+* Prevention of corrosion
+
+* Alloys – composition and uses
+* Brass, Bronze, Steel and Stainless Steel
+* Amalgams
+* Extraction of metals
+
+* Mineral and ore
+* Concentration of ores
+* Roasting and Calcination
+* Reduction and refining
+
+* Electrolysis
+* Important metals – Iron, Copper, Aluminium, Zinc, Lead, Tin, Silver and Gold
+* Rare earth elements
+* Strategic and critical minerals
+
+
+*6. Organic Chemistry*
+* Introduction to organic compounds
+* Classification of organic compounds
+* Catenation
+* Tetravalency of carbon
+
+* Saturated and unsaturated hydrocarbons
+* Alkanes, Alkenes and Alkynes
+* Functional groups
+* Homologous series
+
+* IUPAC nomenclature
+* Isomerism
+* Structural and geometrical isomerism
+* Important organic reactions
+
+* Substitution, Addition and Elimination reactions
+* Combustion
+* Oxidation and Reduction
+* Alcohols
+
+* Aldehydes and Ketones
+* Carboxylic acids
+* Esters
+* Ethers
+
+* Amines
+* Benzene and aromatic compounds
+* Ethanol and Ethanoic acid
+* Methane, Ethene and Ethyne
+
+* Soaps and detergents
+* Polymers
+* Natural and synthetic polymers
+
+
+*7. Everyday Chemistry and Important Compounds*
+* Common chemical names and formulae
+* Chemical composition of household substances
+* Chemicals used in food preservation
+* Food additives and preservatives
+
+* Artificial sweeteners
+* Fertilisers – Urea, NPK, Ammonium Sulphate
+* Pesticides and insecticides
+* Disinfectants and antiseptics
+
+* Detergents and soaps
+* Cosmetics and their chemical components
+* Medicines and common chemical compounds
+* Fire extinguishers and their chemicals
+
+* Photography chemicals
+* Chemicals used in water purification
+* Toothpaste ingredients
+* Glass and its composition
+
+* Cement and its composition
+* Ceramics and porcelain
+* Dyes and pigments
+* Explosives – basic chemical composition and uses
+
+* Inks and their composition
+
+
+*8. States of Matter, Solutions and Gas Laws*
+* Properties of solids, liquids and gases
+* Intermolecular forces
+* Diffusion and effusion
+* Evaporation and boiling
+
+* Sublimation
+* Gas laws
+* Boyle's Law
+* Charles's Law
+
+* Gay-Lussac's Law
+* Avogadro's Law
+* Ideal Gas Equation
+* Dalton's Law of Partial Pressure
+
+* Real and ideal gases
+* Solutions and their types
+* Solubility
+* Concentration of solutions
+
+* Molarity and Molality
+* Normality
+* Suspension and colloid
+* Tyndall effect
+
+* Osmosis and Osmotic pressure
+
+
+*9. Chemical Reactions and Physical Chemistry*
+* Types of chemical reactions
+* Combination and decomposition reactions
+* Displacement and double displacement
+* Precipitation reactions
+
+* Redox reactions
+* Oxidation and reduction
+* Exothermic and endothermic reactions
+* Reversible and irreversible reactions
+
+* Chemical equilibrium
+* Le Chatelier's Principle
+* Chemical kinetics
+* Rate of reaction
+
+* Catalysts and their types
+* Enzymes as biological catalysts
+* Thermodynamics
+* Enthalpy and entropy
+
+* Electrochemistry
+* Electrochemical cells
+* Electrolysis
+* Batteries and fuel cells
+
+* Conductors and electrolytes
+
+
+*10. Environmental Chemistry*
+* Air pollution and pollutants
+* Water pollution
+* Soil pollution
+* Greenhouse gases
+
+* Global warming
+* Ozone depletion
+* Acid rain
+* Smog – classical and photochemical
+
+* Carbon monoxide and carbon dioxide
+* Sulphur dioxide and nitrogen oxides
+* Particulate matter – PM2.5 and PM10
+* BOD and COD
+
+* Water hardness
+* Temporary and permanent hardness
+* Water purification methods
+* Chlorination
+
+* Reverse Osmosis
+* Eutrophication
+* Biodegradable and non-biodegradable substances
+* Green chemistry
+
+* Environmental impact of plastics
+* Microplastics
+
+
+*11. Important Chemical Discoveries and Scientists*
+
+[Prepare scientist – discovery – year – contribution.]
+
+* Antoine Lavoisier – Law of Conservation of Mass
+* John Dalton – Atomic Theory
+* J.J. Thomson – Electron
+* Ernest Rutherford – Nuclear Model
+
+* Niels Bohr – Atomic Model
+* James Chadwick – Neutron
+* Dmitri Mendeleev – Periodic Table
+* Henry Moseley – Atomic Number
+
+* Amedeo Avogadro – Molecular Hypothesis
+* Robert Boyle – Boyle's Law
+* Jacques Charles – Charles's Law
+* Michael Faraday – Electrolysis
+
+* Svante Arrhenius – Ionisation Theory
+* Gilbert N. Lewis – Lewis Theory
+* Linus Pauling – Chemical Bonding
+* Marie Curie – Radioactivity research
+
+* Fritz Haber – Ammonia synthesis
+* Carl Bosch – Industrial ammonia production
+* Alfred Nobel – Dynamite
+* Hermann Staudinger – Polymer Chemistry
+
+
+* Nobel Prize in Chemistry – important Indian and international recipients
+* Important chemical inventions
+* Recent discoveries in chemistry
+* Important elements discovered by Indian scientists
+
+
+*12. Bihar – Chemistry, Minerals and Industries*
+* Major mineral resources of Bihar
+* Limestone deposits
+* Pyrite deposits
+* Quartz and feldspar
+
+* Important mineral-producing districts
+* Bihar's cement industry
+* Sugar industries and their chemical processes
+* Fertiliser-related industries
+
+* Oil and gas exploration in Bihar
+* Major industrial areas
+* Barauni Refinery – location and products
+* Fertiliser production at Barauni
+
+* Food processing industries
+* Agricultural chemicals and fertilisers
+* Water quality and groundwater contamination
+* Arsenic contamination in groundwater
+
+* Fluoride contamination
+* Water treatment and purification
+* Industrial pollution in Bihar
+

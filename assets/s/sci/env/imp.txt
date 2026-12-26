@@ -1,173 +1,464 @@
 ============================
-Title : Important Topics - Sc. Tech
+Title : Important Topics - Environment
 Tags  : #nomail #noview
 Descr : 
 ============================
 
 
-*1. Space Technology and ISRO*
-* Important recent ISRO missions and their objectives
-* Chandrayaan, Aditya-L1, Gaganyaan and Mangalyaan
-* SpaDeX and space docking technology
-* PSLV, GSLV, LVM3 and SSLV – basic differences
+*1. Ecology and Ecosystem*
+* Ecology – meaning, scope and branches
+* Ecosystem – structure and functions
+* Biotic and abiotic components
+* Producers, consumers and decomposers
 
-* Indian navigation system – NavIC
-* Indian communication, weather and remote-sensing satellites
-* India's firsts and important space achievements
-* NASA, ESA, JAXA and other agencies – major missions
+* Food chain and food web
+* Trophic levels
+* Ecological pyramids
+* Energy flow in ecosystem
 
-* Space stations, lunar missions and Mars missions
-* Important launch centres and space research centres
+* Ten Percent Law
+* Ecological efficiency
+* Ecological succession
+* Primary and secondary succession
 
+* Ecotone and edge effect
+* Ecological niche
+* Habitat and biome
+* Population ecology
 
-*2. Indian Defence Technology*
-* Agni, Prithvi, Akash, BrahMos and Astra
-* Akashteer and other air-defence systems
-* Pinaka multi-barrel rocket launcher
-* Anti-tank guided missiles
+* Population growth curves
+* Carrying capacity
+* Population interactions – mutualism, parasitism, predation, competition and commensalism
+* Keystone species
 
-* Ballistic Missile Defence
-* Tejas fighter aircraft
-* INS Vikrant and indigenous submarines
-* Arjun tank
-
-* Drones and anti-drone systems
-* DRDO-developed technologies
-* Indigenous defence manufacturing and important firsts
-
-
-*3. Information Technology and Digital Technology*
-* Artificial Intelligence and Generative AI
-* Machine Learning – basic meaning and applications
-* Quantum computing – basic concept
-* Supercomputers – PARAM series
-
-* Semiconductor chips and fabrication
-* 5G and 6G
-* Internet of Things (IoT)
-* Blockchain and cryptocurrency – basic distinction
-
-* Cloud computing
-* Cybersecurity, ransomware and phishing
-* Quantum communication
-* India's digital public infrastructure
+* Indicator species
+* Flagship and umbrella species
+* Ecological balance
+* Ecological resilience
 
 
-*4. Biotechnology and Genetic Engineering*
-* DNA fingerprinting
-* Genome sequencing
-* Human Genome Project
-* CRISPR-Cas9 gene editing
+*2. Biodiversity and Conservation*
+* Biodiversity – genetic, species and ecosystem diversity
+* Biodiversity hotspots
+* Endemic species
+* Endangered and threatened species
 
-* Genetically Modified crops – Bt cotton, GM mustard
-* Stem cell technology
-* Cloning
-* Gene therapy
+* Extinct and critically endangered species
+* IUCN Red List categories
+* Red Data Book
+* Megadiverse countries
 
-* mRNA vaccines
-* DNA vaccines
-* CAR-T cell therapy
-* DNA and RNA-based diagnostic technologies
+* Biodiversity-rich regions of India
+* Biodiversity of Himalayas and Western Ghats
+* Biodiversity of Eastern Ghats
+* Biodiversity of Northeast India
 
-* Biofertilisers and biopesticides
-* India's Genome India Project
+* Biodiversity of Andaman and Nicobar Islands
+* Biodiversity of Sundarbans
+* In-situ conservation
+* Ex-situ conservation
 
+* Gene banks and seed banks
+* Botanical gardens
+* Zoological parks
+* National Biodiversity Authority
 
-*5. Medical Science and Recent Discoveries*
-* Important vaccines developed in India
-* New indigenous medicines and diagnostic kits
-* New disease detection technologies
-* RT-PCR and rapid antigen tests
-
-* MRI, CT, PET and their applications
-* Robotic surgery
-* Organ transplantation developments
-* Artificial intelligence in medical diagnosis
-
-* Antimicrobial resistance
-* Important medical discoveries and Nobel-recognised research
+* Biodiversity Management Committees
+* People's Biodiversity Register
+* Access and Benefit Sharing
+* Biodiversity Act, 2002 and subsequent amendments
 
 
-*6. Nuclear Science and Technology*
-* Nuclear fission and fusion – applications
-* India's three-stage nuclear power programme
-* Fast Breeder Reactor
-* Prototype Fast Breeder Reactor (PFBR)
+*3. Wildlife and Species Conservation*
+* Project Tiger
+* Project Elephant
+* Project Snow Leopard
+* Project Dolphin
 
-* Thorium-based nuclear technology
-* Nuclear power stations in India
-* Nuclear-powered submarines
-* BARC, NPCIL, DAE and AERB
+* Project Lion
+* Project Crocodile
+* Project Cheetah
+* Vulture conservation programme
 
-* Nuclear applications in medicine and agriculture
-* Important nuclear agreements and developments
+* Sea turtle conservation
+* Rhino conservation
+* Great Indian Bustard conservation
+* Gangetic Dolphin conservation
+
+* Important wildlife corridors
+* Human-wildlife conflict
+* Wildlife Protection Act, 1972
+* Wildlife Protection Amendment Act, 2022
+
+* Schedules of Wildlife Protection Act
+* Central Zoo Authority
+* National Tiger Conservation Authority
+* Wildlife Crime Control Bureau
+
+* National Board for Wildlife
+* Wildlife Institute of India
+* Conservation breeding programmes
+* Species recovery programmes
+
+4. Climate Change and Global Warming
+* Climate change – causes and consequences
+* Global warming
+* Greenhouse effect
+* Greenhouse gases
+
+* Carbon dioxide, methane, nitrous oxide and fluorinated gases
+* Global warming potential (GWP)
+* Carbon footprint
+* Carbon neutrality
+
+* Net zero emissions
+* Carbon sink and carbon source
+* Carbon sequestration
+* Blue carbon
+
+* Climate feedback mechanisms
+* Melting glaciers and polar ice
+* Sea-level rise
+* Ocean acidification
+
+* Coral bleaching
+* Climate vulnerability
+* Climate adaptation and mitigation
+* Climate resilience
+
+* Climate finance
+* Loss and Damage Fund
+* Climate justice
+* Common But Differentiated Responsibilities (CBDR)
+
+* Just Energy Transition
 
 
-*7. Energy and Battery Technology*
-* Green hydrogen
-* Fuel cell technology
-* Lithium-ion batteries
-* Sodium-ion batteries
+*5. Pollution and Environmental Degradation*
 
-* Solid-state batteries
-* Solar photovoltaic technology
-* Perovskite solar cells
-* Offshore wind energy
+*A. Air Pollution*
+* Sources and types of air pollution
+* Primary and secondary pollutants
+* Particulate matter – PM2.5 and PM10
+* Smog – classical and photochemical
 
-* Ethanol blending and biofuels
-* Compressed biogas
-* Carbon capture technology
-* Nuclear fusion developments
+* Acid rain
+* Ground-level ozone
+* Indoor air pollution
+* Air Quality Index (AQI)
 
-* Battery storage and recycling
+* National Clean Air Programme
+* Air pollution control technologies
+
+*B. Water Pollution*
+* Sources of water pollution
+* Industrial and agricultural pollution
+* Eutrophication
+* Biochemical Oxygen Demand (BOD)
+
+* Chemical Oxygen Demand (COD)
+* Water quality parameters
+* Groundwater contamination
+* Arsenic and fluoride contamination
+
+* Sewage treatment
+* Namami Gange Programme
+
+*C. Other Pollution*
+* Soil pollution
+* Marine pollution
+* Plastic pollution
+* Microplastics
+
+* Noise pollution
+* Thermal pollution
+* Radioactive pollution
+* Light pollution
+
+* E-waste
+* Biomedical waste
+* Hazardous waste
+* Solid waste management
+
+* Construction and demolition waste
+* Waste segregation and recycling
 
 
-*8. Important Scientific Developments and Applications*
-* Nanotechnology and its applications
-* Graphene and carbon nanotubes
-* 3D printing
-* Robotics and automation
+*6. Environmental Laws, Acts and Rules*
+* Indian Forest Act, 1927
+* Wildlife Protection Act, 1972
+* Water (Prevention and Control of Pollution) Act, 1974
+* Forest (Conservation) Act, 1980
 
-* Drone technology
-* LiDAR technology
-* Quantum dots
-* Semiconductor materials
+* Air (Prevention and Control of Pollution) Act, 1981
+* Environment (Protection) Act, 1986
+* Public Liability Insurance Act, 1991
+* Biological Diversity Act, 2002
 
-* Fibre-optic communication
-* 3D bioprinting
-* Deep-sea exploration technology
-* Underwater vehicles and Samudrayaan
+* Forest Rights Act, 2006
+* National Green Tribunal Act, 2010
+* Compensatory Afforestation Fund Act, 2016
+* Energy Conservation Act, 2001 and amendments
 
-* Weather forecasting and Doppler radar
-* Earth observation and remote sensing applications
+* Environment Impact Assessment (EIA) Notification, 2006
+* Coastal Regulation Zone (CRZ) notifications
+* Wetlands (Conservation and Management) Rules
+* Solid Waste Management Rules
+
+* Plastic Waste Management Rules
+* E-Waste Management Rules
+* Battery Waste Management Rules
+* Hazardous and Other Wastes Rules
+
+* Bio-Medical Waste Management Rules
+* Noise Pollution Rules
 
 
-*9. Scientific Institutions and Important Programmes*
+*7. International Environmental Conventions and Organisations*
 
-*Institutions*
-* ISRO
-* DRDO
-* CSIR
-* BARC
+*A. Important Conventions and Protocols*
+* Ramsar Convention, 1971
+* Stockholm Conference, 1972
+* CITES, 1973
+* Bonn Convention (CMS), 1979
 
-* ICMR
-* ICAR
-* DBT
-* DST
+* Vienna Convention, 1985
+* Montreal Protocol, 1987
+* Basel Convention, 1989
+* Rio Earth Summit, 1992
 
-* MeitY
-* IN-SPACe
-* Anusandhan National Research Foundation
+* UNFCCC, 1992
+* Convention on Biological Diversity (CBD), 1992
+* UNCCD, 1994
+* Kyoto Protocol, 1997
 
-*Major Indian programmes and missions*
-* IndiaAI Mission
-* National Quantum Mission
-* National Supercomputing Mission
-* Genome India Project
+* Cartagena Protocol, 2000
+* Nagoya Protocol, 2010
+* Minamata Convention, 2013
+* Paris Agreement, 2015
 
+* Kigali Amendment, 2016
+* Kunming-Montreal Global Biodiversity Framework, 2022
+* High Seas Treaty / BBNJ Agreement
+
+*B. Environmental Organisations*
+* UNEP
+* UNFCCC Secretariat
+* IPCC
+* IUCN
+
+* WWF
+* UNESCO
+* FAO
+* UNDP
+
+* GEF
+* Green Climate Fund
+* World Bank environmental initiatives
+* International Solar Alliance
+
+* Coalition for Disaster Resilient Infrastructure
+* International Big Cat Alliance
+
+[For each convention, prepare: year, place, objective, headquarters/secretariat, important protocols and India's membership or commitments.]
+
+
+*8. Indian Environmental Policies and Institutions*
+
+*A. Policies and Missions*
+* National Forest Policy
+* National Environment Policy
+* National Action Plan on Climate Change (NAPCC)
+* National Mission for Green India
+
+* National Solar Mission
+* National Water Mission
+* National Mission on Sustainable Habitat
+* National Mission for Sustaining Himalayan Ecosystem
+
+* National Mission for Sustainable Agriculture
+* National Mission on Strategic Knowledge for Climate Change
+* National Clean Air Programme
+* Green India Mission
+
+* Mission LiFE
 * National Green Hydrogen Mission
-* India Semiconductor Mission
-* Deep Ocean Mission
-* Mission Mausam
+* Amrit Dharohar Scheme
+* MISHTI – Mangrove Initiative for Shoreline Habitats and Tangible Incomes
 
-* National Mission on Interdisciplinary Cyber-Physical Systems
+* Nagar Van Yojana
+
+*B. Institutions*
+* Ministry of Environment, Forest and Climate Change
+* Central Pollution Control Board
+* State Pollution Control Boards
+* National Green Tribunal
+
+* Forest Survey of India
+* Botanical Survey of India
+* Zoological Survey of India
+* Wildlife Institute of India
+
+* National Biodiversity Authority
+* National Tiger Conservation Authority
+* Central Zoo Authority
+* National Board for Wildlife
+
+* National CAMPA Authority
+* National Centre for Sustainable Coastal Management
+
+
+*9. Forests, Wetlands and Marine Ecosystems*
+* Types of forests in India
+* Tropical evergreen forests
+* Tropical deciduous forests
+* Thorn forests
+
+* Montane forests
+* Mangrove forests
+* Social forestry
+* Agroforestry
+
+* Joint Forest Management
+* Forest cover and tree cover
+* Forest Survey of India reports
+* Wetlands – characteristics and importance
+
+* Ramsar sites
+* Montreux Record
+* Wetland conservation
+* Mangrove ecosystems
+
+* Coral reefs
+* Seagrass ecosystems
+* Estuaries and lagoons
+* Salt marshes
+
+* Marine protected areas
+* Blue carbon ecosystems
+* Important marine biodiversity regions
+
+
+*10. Sustainable Development and Environmental Economics*
+* Sustainable development
+* Brundtland Commission
+* Sustainable Development Goals (SDGs)
+* Circular economy
+
+* Green economy
+* Blue economy
+* Bioeconomy
+* Carbon trading
+
+* Carbon credits
+* Carbon markets
+* Green bonds
+* Green finance
+
+* Environmental accounting
+* Polluter Pays Principle
+* Precautionary Principle
+* Public Trust Doctrine
+
+* Intergenerational equity
+* Extended Producer Responsibility (EPR)
+* Environmental subsidies
+* Renewable energy transition
+
+* Energy efficiency
+* Sustainable agriculture
+* Sustainable consumption and production
+* ESG – Environmental, Social and Governance
+
+
+*11. Environmental Reports, Indices and Rankings*
+
+[Maintain a separate table with report – publishing organisation – frequency – India ranking – important findings.]
+
+* State of the Environment Report
+* India State of Forest Report
+* Forest Survey of India Report
+* India State of Forest Report – forest cover assessment
+
+* Global Environment Outlook
+* Emissions Gap Report
+* Adaptation Gap Report
+* Global Climate Risk Index
+
+* Climate Change Performance Index
+* Environmental Performance Index
+* Living Planet Report
+* Global Biodiversity Outlook
+
+* Global Wetland Outlook
+* World Air Quality Report
+* Global Resources Outlook
+* UNEP Adaptation reports
+
+* IPCC Assessment Reports
+* State of World's Forests
+* World Wildlife Crime Report
+* SDG Report
+
+* Global Carbon Budget
+* Lancet Countdown on Health and Climate Change
+
+
+*12. Bihar – Environment and Biodiversity*
+
+*A. Protected Areas and Biodiversity*
+* Valmiki Tiger Reserve
+* Valmiki National Park
+* Vikramshila Gangetic Dolphin Sanctuary
+* Kaimur Wildlife Sanctuary
+
+* Bhimbandh Wildlife Sanctuary
+* Gautam Buddha Wildlife Sanctuary
+* Udaypur Wildlife Sanctuary
+* Kanwar Lake Bird Sanctuary
+
+* Nagi Dam Bird Sanctuary
+* Nakti Dam Bird Sanctuary
+* Kusheshwar Asthan Bird Sanctuary
+* Important wetlands of Bihar
+
+* Bihar's Ramsar sites
+* Important migratory birds
+* Gangetic Dolphin – state aquatic animal
+* Gharial conservation
+
+* Important endangered species of Bihar
+
+*B. Environmental Issues*
+* Floods and riverbank erosion
+* Drought and desertification
+* Groundwater depletion
+* Arsenic contamination
+
+* Fluoride contamination
+* Air pollution in urban centres
+* Solid waste management
+* River pollution
+
+* Forest degradation
+* Human-wildlife conflict
+* Climate vulnerability of Bihar
+* Heatwaves and cold waves
+
+* Wetland degradation
+
+*C. Bihar Environmental Initiatives*
+* Jal-Jeevan-Hariyali Mission
+* Bihar's climate action initiatives
+* Green cover expansion
+* Tree plantation programmes
+
+* River conservation initiatives
+* Wetland conservation
+* Organic farming initiatives
+* Renewable energy programmes
+
+* Bihar State Pollution Control Board
+* Bihar State Biodiversity Board
+* Bihar's State Action Plan on Climate Change
+

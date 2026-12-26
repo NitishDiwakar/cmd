@@ -4,3 +4,390 @@ Tags  : #buddhism
 Descr :
 ============================
 
+*1. Cell Biology*
+* Cell – discovery and cell theory
+* Prokaryotic and Eukaryotic cells
+* Plant cell vs Animal cell
+* Cell organelles – structure and functions
+
+* Nucleus, mitochondria and chloroplast
+* Ribosomes, lysosomes, Golgi bodies and ER
+* Plasma membrane
+* Cell wall
+
+* Chromosomes and chromatin
+* DNA and RNA
+* Cell division – Mitosis and Meiosis
+* Cell cycle
+
+* Stem cells
+* Apoptosis
+* Cellular respiration
+* ATP and energy production
+
+
+*2. Human Anatomy and Physiology*
+* Human body systems
+* Digestive system – organs, enzymes and functions
+* Respiratory system
+* Circulatory system
+
+* Heart – structure and functioning
+* Blood – components and functions
+* Blood groups – ABO and Rh factor
+* Blood clotting
+
+* Lymphatic system
+* Excretory system
+* Kidney and nephron
+* Nervous system
+
+* Brain – parts and functions
+* Spinal cord
+* Neurons and nerve impulses
+* Endocrine system
+
+* Hormones and their functions
+* Sense organs – eyes, ears, nose, tongue and skin
+* Muscular system
+* Skeletal system
+
+* Bones and joints
+* Important glands and their secretions
+* Homeostasis
+* Thermoregulation
+
+
+*3. Human Reproduction and Development*
+* Male reproductive system
+* Female reproductive system
+* Gametogenesis
+* Menstrual cycle
+
+* Fertilisation
+* Embryonic development
+* Placenta and its functions
+* Pregnancy and childbirth
+
+* Reproductive health
+* Contraceptive methods
+* Sexually transmitted infections
+* Infertility and assisted reproductive technologies
+
+* IVF and test-tube babies
+* Twins – identical and fraternal
+* Sex determination in humans
+* Amniocentesis
+
+
+*4. Genetics and Evolution*
+* Mendel's experiments
+* Laws of inheritance
+* Monohybrid and Dihybrid crosses
+* Dominant and recessive traits
+
+* Genotype and phenotype
+* Incomplete dominance
+* Codominance
+* Multiple alleles
+
+* ABO blood group inheritance
+* Sex-linked inheritance
+* Genetic disorders
+* Chromosomal abnormalities
+
+* Mutation
+* DNA replication
+* Transcription and translation
+* Genetic code
+
+* Human Genome Project
+* Evolution theories – Lamarck and Darwin
+* Natural selection
+* Neo-Darwinism
+
+* Evidences of evolution
+* Human evolution
+* Fossils and geological evidence
+* Speciation
+
+
+*5. Diseases, Immunity and Health*
+
+*A. Diseases*
+* Communicable and non-communicable diseases
+* Bacterial diseases
+* Viral diseases
+* Fungal diseases
+
+* Protozoan diseases
+* Helminthic diseases
+* Vector-borne diseases
+* Water-borne diseases
+
+* Air-borne diseases
+* Zoonotic diseases
+* Lifestyle diseases
+* Deficiency diseases
+
+* Genetic diseases
+* Autoimmune diseases
+* Cancer – types and causes
+
+*B. Important diseases and pathogens*
+* Tuberculosis
+* Malaria
+* Dengue
+* Chikungunya
+
+* Kala-azar
+* Filariasis
+* Typhoid
+* Cholera
+
+* Leprosy
+* Polio
+* Rabies
+* AIDS
+
+* Hepatitis
+* Japanese Encephalitis
+* COVID-19
+* Diabetes
+
+* Hypertension
+* Scurvy
+* Rickets
+* Beriberi
+
+* Night blindness
+* Anaemia
+* Goitre
+
+*C. Immunity and Prevention*
+* Innate and acquired immunity
+* Active and passive immunity
+* Antigens and antibodies
+* Vaccines and vaccination
+
+* Immunisation programmes
+* Antibiotics and antimicrobial resistance
+* Antiviral drugs
+* Blood transfusion
+
+* Organ transplantation
+* WHO and important health initiatives
+
+
+*6. Nutrition, Vitamins and Minerals*
+* Carbohydrates – types and functions
+* Proteins – amino acids and functions
+* Fats – saturated and unsaturated
+* Vitamins – A, B-complex, C, D, E and K
+
+* Vitamin deficiency diseases
+* Minerals – calcium, iron, iodine, zinc, phosphorus, etc.
+* Macro and micronutrients
+* Balanced diet
+
+* Malnutrition
+* Kwashiorkor and Marasmus
+* BMI
+* Dietary fibre
+
+* Metabolism
+* Enzymes – types and functions
+* Essential amino acids
+* Essential fatty acids
+
+* Food preservation
+* Food adulteration
+* Probiotics and prebiotics
+
+
+*7. Plant Biology and Botany*
+* Plant classification
+* Algae, Bryophytes and Pteridophytes
+* Gymnosperms and Angiosperms
+* Monocotyledons and Dicotyledons
+
+* Plant tissues
+* Meristematic and permanent tissues
+* Root, stem, leaf and flower
+* Types of roots and modifications
+
+* Inflorescence
+* Pollination – self and cross
+* Fertilisation in plants
+* Seed and fruit formation
+
+* Germination
+* Photosynthesis
+* Factors affecting photosynthesis
+* Respiration in plants
+
+* Transpiration
+* Plant hormones – Auxin, Gibberellin, Cytokinin, ABA and Ethylene
+* Tropic and nastic movements
+* Nitrogen fixation
+
+* Plant diseases
+* Important medicinal plants
+* Economic importance of plants
+
+
+*8. Ecology and Environment*
+* Ecosystem – structure and functions
+* Biotic and abiotic components
+* Food chain and food web
+* Ecological pyramids
+
+* Energy flow
+* Ecological succession
+* Biogeochemical cycles
+* Carbon cycle
+
+* Nitrogen cycle
+* Oxygen cycle
+* Water cycle
+* Habitat and niche
+
+* Population and community
+* Biodiversity
+* Biodiversity hotspots
+* Endemic and endangered species
+
+* Extinct and threatened species
+* IUCN Red List categories
+* In-situ and Ex-situ conservation
+* National parks and wildlife sanctuaries
+
+* Biosphere reserves
+* Wildlife conservation
+* Invasive alien species
+* Keystone species
+
+* Indicator species
+* Ecological balance
+
+
+*9. Microbiology and Biotechnology*
+* Bacteria – structure and classification
+* Viruses – structure and replication
+* Fungi and Protozoa
+* Microorganisms in human welfare
+
+* Fermentation
+* Antibiotics – discovery and uses
+* Penicillin and Alexander Fleming
+* Vaccines and their development
+
+* Genetic engineering
+* Recombinant DNA technology
+* PCR
+* DNA fingerprinting
+
+* Cloning
+* CRISPR-Cas9
+* Genetically Modified Organisms
+* Bt Cotton
+
+* Golden Rice
+* Stem cell technology
+* Gene therapy
+* Human Genome Project
+
+* Bioinformatics
+* Biosensors
+* Bioremediation
+* Tissue culture
+
+* Biofertilisers and biopesticides
+
+
+*10. Classification, Animal Kingdom and Important Species*
+* Five-kingdom classification
+* Three-domain system
+* Taxonomy and nomenclature
+* Binomial nomenclature
+
+* Taxonomic hierarchy
+* Invertebrates and vertebrates
+* Major animal phyla and characteristics
+* Pisces, Amphibia, Reptilia, Aves and Mammalia
+
+* Cold-blooded and warm-blooded animals
+* Oviparous and viviparous animals
+* Parasitic animals
+* Important insects and their life cycles
+
+* Metamorphosis
+* Silkworm and honeybee
+* Economic importance of animals
+* Important animal adaptations
+
+
+*11. Scientific Discoveries and Important Biological Personalities*
+[Prepare scientist – discovery – year – contribution.]
+
+* Robert Hooke – Cell
+* Antonie van Leeuwenhoek – Microorganisms
+* Robert Brown – Nucleus
+* Schleiden and Schwann – Cell theory
+
+* Rudolf Virchow – Cell division principle
+* Gregor Mendel – Genetics
+* Charles Darwin – Natural selection
+* Louis Pasteur – Germ theory and pasteurisation
+
+* Alexander Fleming – Penicillin
+* Edward Jenner – Smallpox vaccination
+* James Watson and Francis Crick – DNA structure
+* Rosalind Franklin – DNA research
+
+* Frederick Sanger – DNA sequencing
+* Kary Mullis – PCR
+* Hargobind Khorana – Genetic code
+* Norman Borlaug – Green Revolution
+
+* M.S. Swaminathan – Indian Green Revolution
+* Verghese Kurien – White Revolution
+
+* Important Nobel Prize winners in Physiology or Medicine
+* Important Indian biologists
+* Important biological discoveries in recent years
+* Recent medical and biotechnology developments
+
+*12. Bihar – Biology, Agriculture and Public Health*
+* Major crops of Bihar
+* Agricultural biodiversity
+* Major horticultural crops
+* Medicinal plants of Bihar
+
+* Important local plant species
+* Major livestock breeds
+* Fisheries and aquaculture
+* Important fish species
+
+* Dairy development
+* Makhana cultivation
+* Litchi and mango production
+* Agricultural research institutions in Bihar
+
+* ICAR research centres in Bihar
+* Important agricultural universities
+* Soil microorganisms and biofertilisers
+* Major diseases prevalent in Bihar
+
+* Kala-azar – transmission and prevention
+* Japanese Encephalitis
+* Malaria and dengue
+* Anaemia and malnutrition
+
+* Public health programmes in Bihar
+* State nutrition initiatives
+* Biodiversity of Bihar
+* Valmiki Tiger Reserve biodiversity
+
+* Gangetic dolphin conservation
+* Vikramshila Gangetic Dolphin Sanctuary
