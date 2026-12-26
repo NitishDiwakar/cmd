@@ -4,26 +4,486 @@ Tags        : #noview #nomail
 Description :
 =================================
 
-* Awards
-  - Film
-  - Literature
-* Sports
-* Reports
-* Space
+*1. Awards and Honours*
 
-* Technological process
-* Infrastructure
-* AI
-* EV
+*Film awards*
+* National Film Awards
+* Dadasaheb Phalke Award
+* International film festivals and awards
+* Oscar, BAFTA, Golden Globe, Cannes, Berlin, Venice
 
-* Global Summits
-* Grouping of countries
-* Defence system
-* NITI Aayog initiative for state
+* Indian films and personalities receiving international recognition
 
-* New industrial corridors
-* Project - river
-* Padma award - field
-* Digital portal - state
+*Literature awards*
+* Jnanpith Award
+* Sahitya Akademi Award
+* Sahitya Akademi Yuva Puraskar and Bal Sahitya Puraskar
+* Booker Prize, International Booker Prize
 
-* Agri product exported
+* Pulitzer Prize, Nobel Prize in Literature
+* Saraswati Samman, Vyas Samman
+* Other awards
+* Nobel Prize – all categories
+
+* Ramon Magsaysay Award
+* Abel Prize, Fields Medal, Turing Award
+* Right Livelihood Award
+* UNESCO awards
+
+* Gandhi Peace Prize
+* National Sports Awards
+* International awards received by Indians
+* Padma Awards
+
+* Padma Vibhushan, Padma Bhushan, Padma Shri
+* Awardee and field/category
+* State/country and notable contribution
+* Bihar awardees and personalities
+
+
+*2. Sports*
+* Major international tournaments and winners
+* Olympics, Paralympics, Asian Games, Commonwealth Games
+* World Cups and World Championships
+* Cricket, football, hockey, badminton, tennis, chess, athletics, shooting, wrestling, boxing, etc.
+
+* Important trophies and their associated sports
+* Sports personalities and records
+* Indian medal winners and achievements
+* First Indian/first woman/youngest player records
+
+* Grand Slam winners
+* Chess – World Championship, Olympiad, major titles
+* Important sports venues and host countries
+* Sports governing bodies and headquarters
+
+* National Sports Awards and awardees
+* New sports introduced in major events
+* Bihar sportspersons and sporting achievements
+
+
+*3. Reports, Indices and Rankings*
+* UN reports and indices
+* World Bank reports
+* IMF reports
+* World Economic Forum reports
+
+* WHO reports
+* UNESCO reports
+* FAO reports
+* UNDP reports
+
+* ILO reports
+* OECD reports
+* Transparency International reports
+* SIPRI reports
+
+* WIPO reports
+* NITI Aayog reports
+* RBI reports
+* NCRB reports
+
+* Ministry-wise annual reports
+* State-level reports and rankings
+
+*Important indices to track:*
+* Human Development Index
+* Global Hunger Index
+* Global Innovation Index
+* Global Gender Gap Index
+
+* Corruption Perceptions Index
+* World Happiness Report
+* Global Peace Index
+* Environmental Performance Index
+
+* SDG Index
+* Ease of Doing Business-related rankings and successor assessments
+* Global Competitiveness-related reports
+* Logistics Performance Index
+
+* Global Firepower Index
+* World Air Quality Report
+
+[For every report, maintain: Publisher | Frequency | India rank | Top country/state | Key findings.]
+
+
+*4. Space and Astronomy*
+* ISRO missions and launches
+* NASA, ESA, JAXA, CNSA and other space agencies
+* Chandrayaan, Gaganyaan, Aditya-L1, Mangalyaan-related developments
+* Satellites launched by India and other countries
+
+* Launch vehicles and their capabilities
+* Space stations and human spaceflight
+* Lunar and Mars missions
+* Solar and planetary exploration
+
+* Asteroids, comets and other celestial discoveries
+* Black holes, exoplanets and gravitational waves
+* Space telescopes and observatories
+* Navigation systems – GPS, NavIC, Galileo, GLONASS, BeiDou
+
+* Private space companies and commercial launches
+* Space debris and space security
+* Important astronomical events
+
+
+*5. Science, Technology and Technological Processes*
+* New scientific discoveries and inventions
+* Biotechnology and genetic engineering
+* Genome sequencing and gene editing
+* Nanotechnology
+
+* Quantum computing and quantum communication
+* Semiconductors and chip manufacturing
+* 3D printing and advanced manufacturing
+* Robotics and automation
+
+* Drones and anti-drone technology
+* Blockchain and distributed ledger technology
+* Cybersecurity and encryption
+* 5G, 6G and satellite internet
+
+* Green hydrogen and fuel-cell technology
+* Carbon capture, utilisation and storage
+* Nuclear technology and fusion energy
+* New materials and superconductors
+
+* Medical technology, vaccines and diagnostic processes
+* Agricultural technology
+* Indigenous technologies developed in India
+
+
+*6. Artificial Intelligence*
+* Generative AI and large language models
+* Machine learning and deep learning
+* AI applications in governance
+* AI in agriculture, education and healthcare
+
+* AI in defence and surveillance
+* AI in financial services
+* National AI Mission and IndiaAI initiatives
+* AI computing infrastructure and GPU developments
+
+* AI ethics, bias and accountability
+* Deepfakes and misinformation
+* AI regulation and international agreements
+* Important AI platforms and models
+
+* AI-related developments in Bihar
+
+
+*7. Electric Vehicles and New Energy*
+* Electric cars, buses, two-wheelers and three-wheelers
+* EV battery technology
+* Lithium-ion, sodium-ion and solid-state batteries
+* Battery swapping and charging infrastructure
+
+* FAME and other EV-related schemes
+* PM E-DRIVE
+* National Electric Mobility Mission
+* Green hydrogen
+
+* Biofuels – ethanol, biodiesel, compressed biogas
+* Solar, wind, hydro and nuclear energy developments
+* Battery recycling and critical minerals
+* Renewable energy targets and projects
+
+* New energy storage technologies
+
+
+*8. Global Summits and International Conferences*
+* G20
+* G7
+* BRICS
+* SCO
+
+* ASEAN
+* QUAD
+* BIMSTEC
+* SAARC
+
+* UN General Assembly
+* UN Climate Change Conference (COP)
+* World Economic Forum
+* WTO Ministerial Conference
+
+* WHO and UNESCO conferences
+* International Solar Alliance
+* Global Biofuel Alliance
+* Voice of Global South Summit
+
+* Major bilateral and multilateral summits hosted by India
+
+[Track: Host country | Venue | Theme | Participating countries | Major declarations | New initiatives.]
+
+*9. Groupings of Countries and International Organisations*
+* G7, G20, G77
+* BRICS and expansion
+* ASEAN
+* SAARC
+
+* BIMSTEC
+* SCO
+* QUAD
+* AUKUS
+
+* NATO
+* European Union
+* African Union
+* OPEC and OPEC+
+
+* OECD
+* Commonwealth
+* Arctic Council
+* I2U2
+
+* IBSA
+* International Solar Alliance
+* International Big Cat Alliance
+* Coalition for Disaster Resilient Infrastructure
+
+[Member countries, headquarters, formation year, purpose and latest membership changes.]
+
+
+*10. Defence and Security*
+* New missiles and missile systems
+* Ballistic and cruise missiles
+* Hypersonic technology
+* Air defence systems
+
+* Fighter aircraft and helicopters
+* Aircraft carriers, submarines and warships
+* Indigenous defence equipment
+* Defence research and DRDO developments
+
+* Anti-satellite and space defence capabilities
+* Cyber warfare and electronic warfare
+* Military exercises – India with other countries
+* Joint military operations
+
+* Defence agreements and acquisitions
+* New military commands and organisations
+* Important appointments in defence forces
+* Defence corridors and manufacturing
+
+* Border infrastructure
+* Coast Guard and maritime security
+* New weapons and technologies developed by India
+
+
+*11. Infrastructure and Connectivity*
+* Expressways and national highways
+* Railway corridors and new railway lines
+* Vande Bharat and other train developments
+* Dedicated Freight Corridors
+
+* Bullet train projects
+* New airports and international airport status
+* Inland waterways and ports
+* Sagarmala and Bharatmala
+
+* UDAN scheme
+* Metro rail projects
+* Urban infrastructure and smart cities
+* High-speed rail and regional rapid transit
+
+* Power transmission projects
+* Renewable energy parks
+* New bridges and tunnels
+* Important infrastructure inaugurated or announced
+
+* National infrastructure pipeline developments
+
+
+*12. NITI Aayog and State-Level Initiatives*
+* NITI Aayog programmes and initiatives
+* Aspirational Districts Programme
+* Aspirational Blocks Programme
+* State Support Mission
+
+* SDG India Index
+* State Energy and Climate Index
+* Export Preparedness Index
+* Innovation and startup rankings
+
+* State-specific development programmes
+* NITI Aayog reports concerning Bihar
+* New initiatives launched by NITI Aayog for particular states
+
+
+*13. Industrial Corridors and Industrial Projects*
+* Delhi-Mumbai Industrial Corridor
+* Amritsar-Kolkata Industrial Corridor
+* Chennai-Bengaluru Industrial Corridor
+* Bengaluru-Mumbai Economic Corridor
+
+* East Coast Economic Corridor
+* Dedicated Freight Corridor-linked industrial zones
+* National Industrial Corridor Development Programme
+* New industrial parks and manufacturing hubs
+
+* Semiconductor manufacturing projects
+* Defence industrial corridors
+* Petroleum, refinery and fertiliser projects
+* Textile and leather parks
+
+* Mega food parks
+* Logistics parks
+* Major investments and MoUs
+
+
+*14. River Projects and Water Infrastructure*
+* River interlinking projects
+* National River Linking Project
+* Ken-Betwa Link Project
+* Dam and barrage projects
+
+* River rejuvenation programmes
+* Namami Gange
+* National Mission for Clean Ganga
+* River basin management
+
+* Flood-control projects
+* Irrigation projects
+* Hydroelectric projects
+* Inland waterways
+
+* Transboundary river agreements
+* New river bridges
+* Wetland and lake restoration projects
+
+*Bihar-specific focus:*
+* Ganga and its tributaries
+* Kosi, Gandak, Bagmati, Kamla, Mahananda and Son
+* Flood management and embankment projects
+* River-linking proposals involving Bihar
+
+* Irrigation and canal projects
+* Namami Gange projects in Bihar
+
+
+*15. Digital Portals, Apps and E-Governance*
+* New government portals and mobile applications
+* Digital India initiatives
+* State government digital portals
+* Online public service delivery
+
+* Digital land records and property registration
+* Digital health platforms
+* Education portals
+* Agricultural portals
+
+* Employment and skill-development portals
+* Women and child welfare portals
+* Police and judicial digital platforms
+* DBT and financial inclusion platforms
+
+* Cybersecurity initiatives
+* Digital public infrastructure
+* ONDC, DigiLocker, UMANG, Aadhaar-related developments
+
+*Bihar-specific focus:*
+* Bihar government portals
+* RTPS and public service delivery
+* Land record and mutation portals
+* Agriculture and farmer registration portals
+
+* Education and scholarship portals
+* Employment and skill portals
+* Panchayati Raj and municipal portals
+
+
+*16. Agriculture and Agricultural Exports*
+* Agricultural products exported by India
+* Major exporting states and districts
+* GI-tagged agricultural products
+* APEDA initiatives
+
+* Agricultural export policy
+* New export records and markets
+* Basmati and non-basmati rice
+* Wheat, sugar, spices, tea, coffee and cotton
+
+* Fruits, vegetables and processed food
+* Marine product exports
+* Organic products
+* Makhana and its export developments
+
+* Millets and millet exports
+* Agricultural export restrictions and policy changes
+* New crop varieties and agricultural technologies
+
+*Bihar-specific focus:*
+* Makhana
+* Shahi litchi
+* Jardalu mango
+* Katarni rice
+
+* Magahi paan
+* Mithila Makhana
+* Bhagalpuri Zardalu
+* Bihar's maize, honey, vegetables and other export-oriented products
+
+*17. Government Schemes and Policy Developments*
+* New Central Government schemes
+* New Bihar Government schemes
+* Major amendments to existing schemes
+* Scheme merger, renaming or discontinuation
+
+* New beneficiaries and eligibility criteria
+* Funding pattern – Centre/State sharing
+* Ministries responsible
+* Launch year and objectives
+
+* Major achievements and targets
+* Women, farmers, youth, education and health schemes
+* Employment, housing and poverty-alleviation schemes
+* Social security and pension schemes
+
+
+*18. Important National and International Developments*
+* New laws and major policy changes
+* Constitutional and judicial developments
+* Important Supreme Court judgments
+* New commissions and committees
+
+* Census and survey developments
+* Important appointments and resignations
+* Elections and changes in government
+* International treaties and agreements
+
+* Major conflicts and peace agreements
+* Countries in news
+* Capitals, currencies and heads of state/government
+* New countries or changes in political boundaries
+
+* Important national days and international days
+* UNESCO additions and new heritage recognitions
+* Important deaths and personalities in news
+
+
+*19. Bihar Current Affairs – Dedicated Section*
+* Bihar Budget and Economic Survey highlights
+* New state government schemes
+* Bihar-specific NITI Aayog initiatives
+* New infrastructure projects
+
+* Expressways, bridges, railways and airports
+* New industries and investment projects
+* Agricultural exports and GI products
+* Bihar's tourism projects
+
+* New universities, institutions and research centres
+* New medical colleges and hospitals
+* New sports facilities and achievements
+* State awards and Padma awardees from Bihar
+
+* New digital portals and mobile applications
+* Bihar's environmental and river projects
+* Flood management and irrigation
+* Important appointments
+
+* New districts, subdivisions, blocks or administrative changes, if any
+* Bihar-related national and international recognitions

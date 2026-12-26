@@ -4,27 +4,156 @@ Tags        : #noview #nomail
 Description : Important Topics - Geography
 =================================
 
-* Mountains 
-* Rivers - origin, mouth
-* Lakes
-* World Map - Countries
+*1. Physical Geography*
+* Mountain passes – India and World
+* Mountain ranges – location, highest peaks
+* Plateaus – location and characteristics
+* Plains – formation and location
 
-* Weathers
-* Volcanos
-* Wetlands
-* Ramsar Sites
+* Deserts – hot and cold deserts
+* Grasslands – types and distribution
+* Earthquakes – seismic zones, epicentres, magnitude scales
+* Types of rocks and rock cycle
 
-* National Park
-* Tiger Reserve
-* Wildlife Sanctuaries
-* Recent disaster
+* Volcano distribution – Ring of Fire
+* Earth interior – crust, mantle, core
+* Plate tectonics – major plates and boundaries
+* Ocean floor relief – trenches, ridges, continental shelf
 
-* Sea-country
-* Minerals
-* Industry-region
-* Tribe-region
+* Tides – types and causes
+* El Niño, La Niña and ENSO
+* Cyclones – tropical and temperate
+* Monsoon – mechanism, branches and withdrawal
 
-* GI Tags
-* Ocean current
-* Koppen climate classification
-* Coal field - state
+* Jet streams
+* Local winds – Loo, Chinook, Foehn, Mistral, etc.
+* Clouds and rainfall types
+* Atmospheric layers
+
+* Pressure belts and planetary winds
+* Humidity and precipitation
+
+
+*2. Indian Geography*
+* Indian physiographic divisions
+* Himalayan ranges and their divisions
+* Western Ghats and Eastern Ghats
+* Major river tributaries
+
+* River valley projects and multipurpose dams
+* Important dams – river and state
+* River linking projects
+* Inland waterways
+
+* Major ports – state and location
+* Important islands of India
+* Coastal plains – Eastern and Western
+* Soil types – distribution and characteristics
+
+* Soil erosion and conservation
+* Agricultural crops – producing states
+* Cropping seasons – Kharif, Rabi, Zaid
+* Major irrigation projects
+
+* Highest and lowest rainfall regions
+* Forest types and distribution
+* Population density – state-wise
+* Census-related geographical facts
+
+* Major thermal, hydroelectric, nuclear and solar power stations
+
+
+*3. Bihar Geography (Very Important)*
+* Physiographic divisions of Bihar
+* Major rivers of Bihar and their tributaries
+* River origin and confluence points
+* Flood-prone districts of Bihar
+
+* Drought-prone regions
+* Major dams and barrages
+* Canals and irrigation projects
+* Soil types and their distribution
+
+* Agricultural production – crops and leading districts
+* Mineral resources and their distribution
+* Major industries and industrial areas
+* National parks and wildlife sanctuaries
+
+* Wetlands and lakes of Bihar
+* Major geographical locations – latitude and longitude
+* District-wise geographical characteristics
+* Highest and lowest rainfall districts
+
+* Groundwater and water resources
+* Seismic zones of Bihar
+* Bihar's boundaries with neighbouring states and Nepal
+* Major bridges over the Ganga and other rivers
+
+
+*4. World Geography*
+* Important straits – connecting which water bodies
+* Important canals – Suez, Panama, Kiel, etc.
+* Gulfs and bays
+* Important islands and archipelagos
+
+* Important peninsulas
+* Major mountain passes
+* Important rivers and their drainage basins
+* Largest and deepest lakes
+
+* Major deserts and grasslands
+* Important waterfalls
+* Countries bordering important seas
+* Countries through which important latitudes and longitudes pass
+
+* Landlocked countries
+* Countries sharing international borders
+* Major ocean trenches
+* Major fishing grounds
+
+* Important mineral-producing countries
+
+
+*5. Economic and Human Geography*
+* Major agricultural regions of the world
+* Major food-producing countries
+* Important mineral-producing regions
+* Petroleum and natural gas fields
+
+* Important oil refineries
+* Iron and steel industries – location
+* Textile industry centres
+* Automobile industry centres
+
+* Major industrial corridors in India
+* Major transport corridors
+* Important trade routes
+* Population distribution and migration
+
+* Population growth and demographic transition
+* Major tribes – state/region
+* Major languages and their geographical distribution
+* Types of settlements – rural and urban
+
+
+*6. Environment and Current Geography*
+
+* Biosphere reserves – location and state
+* UNESCO World Heritage natural sites
+* Important biodiversity hotspots
+* Mangrove forests – distribution
+
+* Coral reefs – distribution
+* Major environmental conventions
+* Climate change and global warming
+* Greenhouse gases
+
+* Desertification
+* Land degradation
+* Glaciers – important glaciers of India and world
+* Glacial lakes and GLOF
+
+* Major environmental projects in India
+* Important geological parks and geoparks
+* Recent earthquakes, cyclones, floods and landslides
+

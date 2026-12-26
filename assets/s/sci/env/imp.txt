@@ -1,5 +1,173 @@
 ============================
-Title : Imp topics - Environment
-Tags  : #buddhism 
-Descr :
+Title : Important Topics - Sc. Tech
+Tags  : #nomail #noview
+Descr : 
 ============================
+
+
+*1. Space Technology and ISRO*
+* Important recent ISRO missions and their objectives
+* Chandrayaan, Aditya-L1, Gaganyaan and Mangalyaan
+* SpaDeX and space docking technology
+* PSLV, GSLV, LVM3 and SSLV – basic differences
+
+* Indian navigation system – NavIC
+* Indian communication, weather and remote-sensing satellites
+* India's firsts and important space achievements
+* NASA, ESA, JAXA and other agencies – major missions
+
+* Space stations, lunar missions and Mars missions
+* Important launch centres and space research centres
+
+
+*2. Indian Defence Technology*
+* Agni, Prithvi, Akash, BrahMos and Astra
+* Akashteer and other air-defence systems
+* Pinaka multi-barrel rocket launcher
+* Anti-tank guided missiles
+
+* Ballistic Missile Defence
+* Tejas fighter aircraft
+* INS Vikrant and indigenous submarines
+* Arjun tank
+
+* Drones and anti-drone systems
+* DRDO-developed technologies
+* Indigenous defence manufacturing and important firsts
+
+
+*3. Information Technology and Digital Technology*
+* Artificial Intelligence and Generative AI
+* Machine Learning – basic meaning and applications
+* Quantum computing – basic concept
+* Supercomputers – PARAM series
+
+* Semiconductor chips and fabrication
+* 5G and 6G
+* Internet of Things (IoT)
+* Blockchain and cryptocurrency – basic distinction
+
+* Cloud computing
+* Cybersecurity, ransomware and phishing
+* Quantum communication
+* India's digital public infrastructure
+
+
+*4. Biotechnology and Genetic Engineering*
+* DNA fingerprinting
+* Genome sequencing
+* Human Genome Project
+* CRISPR-Cas9 gene editing
+
+* Genetically Modified crops – Bt cotton, GM mustard
+* Stem cell technology
+* Cloning
+* Gene therapy
+
+* mRNA vaccines
+* DNA vaccines
+* CAR-T cell therapy
+* DNA and RNA-based diagnostic technologies
+
+* Biofertilisers and biopesticides
+* India's Genome India Project
+
+
+*5. Medical Science and Recent Discoveries*
+* Important vaccines developed in India
+* New indigenous medicines and diagnostic kits
+* New disease detection technologies
+* RT-PCR and rapid antigen tests
+
+* MRI, CT, PET and their applications
+* Robotic surgery
+* Organ transplantation developments
+* Artificial intelligence in medical diagnosis
+
+* Antimicrobial resistance
+* Important medical discoveries and Nobel-recognised research
+
+
+*6. Nuclear Science and Technology*
+* Nuclear fission and fusion – applications
+* India's three-stage nuclear power programme
+* Fast Breeder Reactor
+* Prototype Fast Breeder Reactor (PFBR)
+
+* Thorium-based nuclear technology
+* Nuclear power stations in India
+* Nuclear-powered submarines
+* BARC, NPCIL, DAE and AERB
+
+* Nuclear applications in medicine and agriculture
+* Important nuclear agreements and developments
+
+
+*7. Energy and Battery Technology*
+* Green hydrogen
+* Fuel cell technology
+* Lithium-ion batteries
+* Sodium-ion batteries
+
+* Solid-state batteries
+* Solar photovoltaic technology
+* Perovskite solar cells
+* Offshore wind energy
+
+* Ethanol blending and biofuels
+* Compressed biogas
+* Carbon capture technology
+* Nuclear fusion developments
+
+* Battery storage and recycling
+
+
+*8. Important Scientific Developments and Applications*
+* Nanotechnology and its applications
+* Graphene and carbon nanotubes
+* 3D printing
+* Robotics and automation
+
+* Drone technology
+* LiDAR technology
+* Quantum dots
+* Semiconductor materials
+
+* Fibre-optic communication
+* 3D bioprinting
+* Deep-sea exploration technology
+* Underwater vehicles and Samudrayaan
+
+* Weather forecasting and Doppler radar
+* Earth observation and remote sensing applications
+
+
+*9. Scientific Institutions and Important Programmes*
+
+*Institutions*
+* ISRO
+* DRDO
+* CSIR
+* BARC
+
+* ICMR
+* ICAR
+* DBT
+* DST
+
+* MeitY
+* IN-SPACe
+* Anusandhan National Research Foundation
+
+*Major Indian programmes and missions*
+* IndiaAI Mission
+* National Quantum Mission
+* National Supercomputing Mission
+* Genome India Project
+
+* National Green Hydrogen Mission
+* India Semiconductor Mission
+* Deep Ocean Mission
+* Mission Mausam
+
+* National Mission on Interdisciplinary Cyber-Physical Systems

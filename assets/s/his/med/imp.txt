@@ -4,23 +4,240 @@ Tags  : #buddhism
 Descr :
 ============================
 
-* Timeline
-* Dynasties
-  - Delhi Sultanate
-  - Mughal
-  - Vijayanagar
-  - Maratha
-* King - title
-* Battle / Invasions
+*1. Early Medieval India (c. 600–1200 CE)*
+* Tripartite struggle – Palas, Pratiharas and Rashtrakutas
+* Pala dynasty – rulers and contributions
+* Gurjara-Pratihara dynasty
+* Rashtrakuta dynasty
 
-* Officials - title - role (Shivajis' court)
-* Place - anc. & modern name
-* Ruler - scholar
-* Book - writer
+* Chalukya dynasties – Badami, Eastern and Western
+* Pallava dynasty
+* Chola dynasty – administration and achievements
+* Chola local self-government – Ur and Sabha
 
-* Educational centres
-* Ports
-* Trade routes
-* Bhakti movement
+* Rajendra Chola's naval expeditions
+* Paramara dynasty
+* Chandela dynasty
+* Gahadavala dynasty
 
-* Sufi movement
+* Sena dynasty of Bengal
+* Karkota dynasty of Kashmir
+* Ancient and early medieval kingdoms of Assam
+* Arab conquest of Sindh
+
+* Mahmud of Ghazni's invasions
+* Muhammad Ghori's invasions
+* Rajput kingdoms and their major rulers
+* Rajput administration and society
+
+
+*2. Delhi Sultanate – Additional Topics*
+* Sources of Delhi Sultanate history
+* Slave dynasty – Iltutmish, Razia Sultan, Balban
+* Iqta system
+* Chahalgani (Group of Forty)
+
+* Khalji dynasty – Alauddin Khalji's reforms
+* Market control and price regulation
+* Military reforms and Dagh-Chehra system
+* Malik Kafur's Deccan expeditions
+
+* Tughlaq dynasty – Muhammad bin Tughlaq's experiments
+* Token currency
+* Transfer of capital
+* Firoz Shah Tughlaq's reforms
+
+* Diwan-i-Khairat and Diwan-i-Bandagan
+* Sayyid and Lodi dynasties
+* Administration and revenue system
+* Nobility and Ulema
+
+* Mongol invasions and their impact
+* Vijayanagara–Bahmani conflicts
+* Decline of Delhi Sultanate
+
+
+*3. Mughal Empire – Additional Topics*
+* Sources of Mughal history
+* Baburnama and Tuzuk-i-Baburi
+* Humayun's exile and restoration
+* Sher Shah Suri – administration and reforms
+
+* Land revenue system – Sher Shah and Akbar
+* Mansabdari system
+* Jagirdari system
+* Zabt and Dahsala systems
+
+* Akbar's religious policy
+* Ibadat Khana
+* Din-i-Ilahi
+* Sulh-i-Kul
+
+* Rajput policy of Mughal rulers
+* Mughal administration – central and provincial
+* Mughal military organisation
+* Mughal nobility
+
+* Jahangir's justice system
+* Shah Jahan's architecture
+* Aurangzeb's religious and Deccan policies
+* Mughal succession wars
+
+* Mughal relations with the Marathas
+* Mughal painting and miniature art
+* Mughal decline – causes
+* Later Mughals
+
+* Rise of regional successor states
+
+
+*4. Regional Kingdoms and Independent States*
+* Bahmani Sultanate
+* Five Deccan Sultanates
+* Ahmadnagar, Bijapur, Golconda, Berar and Bidar
+* Bengal Sultanate
+
+* Gujarat Sultanate
+* Malwa Sultanate
+* Kashmir Sultanate
+* Jaunpur Sultanate
+
+* Mewar and Marwar kingdoms
+* Ahom kingdom of Assam
+* Koch kingdom
+* Kakatiya dynasty
+
+* Hoysala dynasty
+* Yadava dynasty of Devagiri
+* Kingdom of Odisha – Gajapati dynasty
+* Travancore kingdom
+
+* Mysore kingdom – Wodeyar dynasty and Haider Ali
+
+
+*5. Maratha Empire and Sikh History*
+
+*Marathas*
+* Shivaji's administration and Ashtapradhan
+* Chauth and Sardeshmukhi
+* Fort administration
+* Maratha military organisation
+
+* Peshwas and their contributions
+* Balaji Vishwanath
+* Baji Rao I
+* Balaji Baji Rao
+
+* Third Battle of Panipat and its consequences
+* Maratha Confederacy – Scindia, Holkar, Gaekwad and Bhonsle
+* Anglo-Maratha Wars
+* Treaty of Purandar
+
+* Treaty of Salbai
+* Treaty of Bassein
+
+*Sikh*
+* Ten Sikh Gurus – chronology and contributions
+* Guru Nanak and teachings
+* Guru Arjan Dev
+* Guru Tegh Bahadur
+
+* Guru Gobind Singh
+* Formation of Khalsa – 1699
+* Adi Granth and Guru Granth Sahib
+* Sikh Misls
+
+* Maharaja Ranjit Singh
+* Treaty of Amritsar (1809)
+* Sikh Empire and its administration
+
+
+*6. Art, Architecture, Literature and Culture*
+* Indo-Islamic architecture
+* Delhi Sultanate architecture
+* Mughal architecture
+* Provincial architectural styles
+
+* Mughal gardens
+* Important forts and monuments
+* Qutub Minar and its construction
+* Alai Darwaza
+
+* Tughlaqabad Fort
+* Fatehpur Sikri
+* Buland Darwaza
+* Humayun's Tomb
+
+* Taj Mahal
+* Red Fort
+* Jama Masjid
+* Gol Gumbaz
+
+* Charminar
+* Vijayanagara architecture – Hampi
+* Hoysala temple architecture
+* Chola temple architecture
+
+* Nagara, Dravida and Vesara architectural developments
+* Mughal miniature painting
+* Rajput painting schools
+* Pahari painting schools
+
+* Deccan painting
+* Persian influence on Indian culture
+* Urdu language and literature
+* Important Persian historians and their works
+
+* Medieval Indian languages and literary developments
+* Classical music and dance developments
+* Tansen and other prominent musicians
+
+
+*7. Administration, Economy and Society*
+* Land revenue systems
+* Agricultural production and crops
+* Irrigation and agricultural development
+* Trade and commerce
+
+* Inland and overseas trade
+* Guilds and merchant communities
+* Textile industries
+* Banking and indigenous financial institutions
+
+* Hundi system
+* Coinage – Tanka, Jital, Rupiya, Dam, Mohur
+* Important medieval markets
+* Crafts and handicrafts
+
+* Position of women
+* Slavery during medieval period
+* Caste system and social structure
+* Education and madrasas
+
+* Persian as an administrative language
+* Village administration
+* Zamindars and intermediaries
+
+
+8. Medieval Bihar – Special Focus for BPSC
+* Bihar under Delhi Sultanate
+* Bihar under Bengal Sultanate
+* Jaunpur Sultanate and its influence
+* Sher Shah Suri – birthplace, early life and administration
+
+* Sasaram – Sher Shah's tomb
+* Rohtasgarh Fort
+* Sher Shah's Grand Trunk Road
+* Bihar under Mughal administration
+
+* Mughal Subah of Bihar
+* Patna as a medieval commercial centre
+* Mughal governors of Bihar
+* Sufi centres of Bihar
+
+* Maner Sharif
+* Phulwari Sharif
+* Bihar's medieval educational centres
+* Medieval trade routes and river-based commerce
+
+* Important medieval monuments of Bihar

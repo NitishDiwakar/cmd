@@ -4,25 +4,249 @@ Tags        : #noview #nomail
 Description :
 =================================
 
-Budget
-  - Union
-  - State
+*1. Basic Concepts of Indian Economy*
+* Types of economy – Capitalist, Socialist, Mixed
+* Economic systems and their characteristics
+* Sectors of economy – Primary, Secondary, Tertiary
+* Organised and unorganised sectors
 
-Economy Survery
-  - Union
-  - State
+* Public, Private and Joint sectors
+* National Income – GDP, GNP, NNP, NDP
+* GDP at market price and factor cost
+* Nominal GDP and Real GDP
 
-Five Year Plans
+* GDP deflator
+* Methods of calculating national income
+* Per capita income
+* Base year in national income calculation
 
-Schemes
+* Economic growth vs Economic development
+* Inclusive growth
+* Sustainable development
+* Human Development Index (HDI)
 
-Key terms (Keywords)
+* Multidimensional Poverty Index (MPI)
+* Green GDP
+* Circular economy
 
-WB, IMF reports
+*2. Banking and Financial System*
+* RBI – Functions, structure and history
+* Monetary Policy Committee (MPC)
+* Commercial banks and their functions
+* Regional Rural Banks (RRBs)
 
-Agriculture
+* Cooperative banks
+* Small Finance Banks
+* Payments Banks
+* Scheduled and Non-Scheduled Banks
 
-Food security
+* Nationalisation of banks
+* Priority Sector Lending
+* Non-Performing Assets (NPA)
+* Bad Banks
 
-Fiscal & monetary Policy
+* Basel Norms
+* CRR, SLR, Repo Rate, Reverse Repo Rate
+* Bank Rate and MSF
+* Open Market Operations (OMO)
 
+* Liquidity Adjustment Facility (LAF)
+* Digital banking
+* UPI, NEFT, RTGS, IMPS
+* Financial inclusion
+
+* Jan Dhan Yojana
+* Microfinance and SHGs
+* Mudra loans
+* Deposit Insurance (DICGC)
+
+* NABARD, SIDBI, EXIM Bank, NHB
+* NPCI
+
+
+*3. Inflation, Taxation and Public Finance*
+* Inflation – Types, causes and effects
+* Demand-pull and Cost-push inflation
+* CPI and WPI
+* Core inflation
+
+* Deflation and Disinflation
+* Stagflation
+* Hyperinflation
+* Phillips Curve
+
+* Taxation – Direct and Indirect taxes
+* Income Tax and Corporate Tax
+* GST – Structure, Council and types
+* GST compensation
+
+* Customs duty and excise duty
+* Tax buoyancy and tax elasticity
+* Fiscal deficit
+* Revenue deficit
+
+* Primary deficit
+* Effective revenue deficit
+* Public debt and external debt
+* Government expenditure
+
+* Capital and Revenue expenditure
+* Capital and Revenue receipts
+* Subsidies – Types and reforms
+* Finance Commission
+
+* FRBM Act
+* Disinvestment and Privatisation
+* Public Sector Undertakings (PSUs)
+* Fiscal federalism
+
+* Centrally Sponsored Schemes vs Central Sector Schemes
+
+
+*4. Agriculture and Rural Economy*
+* Land reforms in India
+* Green Revolution
+* White Revolution
+* Blue Revolution
+
+* Yellow Revolution
+* Evergreen Revolution
+* Agricultural productivity
+* Cropping patterns
+
+* Agricultural marketing
+* APMC and e-NAM
+* Minimum Support Price (MSP)
+* Commission for Agricultural Costs and Prices (CACP)
+
+* Procurement and buffer stock
+* Public Distribution System (PDS)
+* Food Corporation of India (FCI)
+* Fertiliser subsidy
+
+* Agricultural credit
+* Kisan Credit Card (KCC)
+* Crop insurance – PMFBY
+* Organic and natural farming
+
+* Zero Budget Natural Farming
+* Agricultural exports
+* Horticulture and allied sectors
+* Animal husbandry and dairy
+
+* Fisheries and aquaculture
+* Agricultural Census
+* Farmer Producer Organisations (FPOs)
+* Rural development and rural employment
+
+* MGNREGA
+* SHGs and rural livelihoods
+
+
+*5. External Sector and International Economy*
+* Balance of Payments (BoP)
+* Current Account and Capital Account
+* Balance of Trade (BoT)
+* Current Account Deficit (CAD)
+
+* Foreign Exchange Reserves
+* Exchange Rate – Fixed and Floating
+* Appreciation and Depreciation of currency
+* Devaluation and Revaluation
+
+* Convertibility of Rupee
+* Foreign Direct Investment (FDI)
+* Foreign Portfolio Investment (FPI)
+* External Commercial Borrowings (ECB)
+
+* External Debt
+* Special Drawing Rights (SDR)
+* WTO – Structure and functions
+* TRIPS, TRIMS and GATS
+
+* World Bank Group – Institutions
+* IMF – Functions and lending facilities
+* Asian Development Bank (ADB)
+* Asian Infrastructure Investment Bank (AIIB)
+
+* New Development Bank (NDB)
+* OECD
+* UNCTAD
+* World Economic Forum (WEF)
+
+* G20 and BRICS – Economic initiatives
+* International trade agreements
+* India's major trade partners
+* Important export and import commodities
+
+
+*6. Poverty, Employment, Industry and Bihar Economy*
+
+*A. Poverty and Employment*
+* Poverty estimation in India
+* Tendulkar Committee
+* Rangarajan Committee
+* Poverty line
+
+* Unemployment – Types and measurement
+* PLFS
+* Labour Force Participation Rate (LFPR)
+* Worker Population Ratio (WPR)
+
+* Disguised unemployment
+* Seasonal and structural unemployment
+* Labour reforms and Labour Codes
+* Demographic dividend
+
+* Skill development
+
+*B. Industry and Infrastructure*
+* Industrial Policy of India
+* New Industrial Policy, 1991
+* Make in India
+* Production Linked Incentive (PLI)
+
+* MSME sector
+* Startup India
+* Special Economic Zones (SEZ)
+* Industrial corridors
+
+* Public-private partnership (PPP)
+* Infrastructure development
+* Logistics and supply chain
+* Energy economy – Coal, Petroleum, Natural Gas and Renewable Energy
+
+* Power sector reforms
+* Disinvestment and strategic sale
+
+*C. Bihar Economy – Particularly Important*
+
+* Economic history of Bihar
+* Bihar Economic Survey – district and sector-wise data
+* Bihar Budget – important allocations
+* GSDP and per capita income of Bihar
+
+* Sectoral contribution to Bihar's GSDP
+* Agriculture and cropping patterns of Bihar
+* Major agricultural production districts
+* Irrigation and agricultural infrastructure
+
+* Bihar's industrial development
+* Major industries and industrial areas
+* MSME development in Bihar
+* Bihar's mineral resources
+
+* Poverty and unemployment in Bihar
+* Migration and remittances
+* Rural development and livelihood programmes
+* Jeevika – SHG movement
+
+* Bihar's infrastructure development
+* Road, railway and bridge projects
+* Energy and power generation in Bihar
+* Human development indicators of Bihar
+
+* Regional economic disparities
+* Special assistance and central financial support to Bihar
+* Bihar's export potential
+* State-specific economic schemes
