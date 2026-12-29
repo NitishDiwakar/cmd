@@ -4,6 +4,11 @@ Tags  : #
 Descr :
 ============================
 
+Sport - Trophy
+  - Vijay Hazare: Cricket
+  - Sultan Azlan Shah Cup: Hockey
+  - Davis Cup: Tennis
+  - Durand Cup: Football
 
 World Snooker Championship 2025
   - Venue : England
