@@ -488,9 +488,12 @@ Art. 169
 Art. 194
   - Legislative privileges of a mem ber of House of State legislature
 
-Art. 213
+Art. 202
+  - State Budget
+
+*Art. 213*
   - Governor ordinance
-Art. 214
+*Art. 214*
   - High courts
 
 Art. 215

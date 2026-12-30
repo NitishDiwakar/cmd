@@ -7,6 +7,7 @@ Descr :
 TAG:top
 GOTO:divisions
 GOTO:soil
+GOTO:Minerals
 
 
 IMG:Geology-of-Bihar.png
@@ -116,10 +117,60 @@ H.P. of Ramnagar Dun
 Patna - Height from sea
   - 30 m
 
-Minerals
+TAG:Minerals
+*Minerals*
   Mica - Dharwar
   Gneiss, quartzite, schist - Munger
+
+  Rohtas: Pyrite, limestone, bauxite, dolomite, lead-zinc, glauconite
+
+  Kaimur (Bhabua): Limestone
+
+  Jamui: Gold, Magnetite, Feldspar, quartz/silica sand, granite, linestone, mica
+
+  Munger: alc/soapstone/steatite, limestone, quartz/silica sand, quartzite, bauxite, china clay, feldspar, asbestos, mica, manganese
+
+  Gaya: Feldspar, granite, magnetite, mica, manganese, beryllium, limestone, vanadium-bearing magnetite ilmenite (near Patalganga)
+
+  Nawada: Mica, limestone, quartz (plus reported pegmatite/uranium traces in study notes)
+
+  Bhagalpur: Quartz/silica sand, china clay, fireclay, granite, iron ore (hematite), limestone, glass stone
+
+  Banka: Lead-zinc, limestone, decorative stones
+
+  Nalanda: Quartz/silica sand, quartzite
+
+  Lakhisarai: Quartzite
+
+  Jehanabad: Granite, vanadium-bearing magnetite ilmenite (reported exploration belt)
+
+  Patna: Manganese
+
+  Purnea: Fireclay, petroleum/natural gas (reported in regional notes)
+
+  Katihar: Petroleum/natural gas (reported in regional notes)
+
 
 Bihar position in terms of area in India
   - 12th (2.86% geographical area)
 
+Total border districts of bihar
+  - 23
+
+Ganga's Bihar stretch
+  - 445 km
+  - 12 dists
+  - 7 divisions
+  - enters: Chausa (Buxar dist)
+
+State elevation
+  - 53 m above sea level
+
+Flood prone
+  - 28 out of 38 districts
+
+Highest point
+  - Someshwar hill (880 m)
+
+Tutla waterfall
+  - Sasaram

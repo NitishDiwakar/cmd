@@ -3,3 +3,5 @@ Title : SKC - June 2026
 Tags  : #ca
 Descr :
 ============================
+
+[Check in tablet: study/current/skc]
