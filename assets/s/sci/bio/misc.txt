@@ -313,3 +313,22 @@ Anthrax contain
 
 Part of human brain, responsible for thermoregulation
   - Hypothalamus
+
+Microscope, to study the living cells without staining
+  - Phase Contrast
+
+*Sphaerosome* associated with
+  - Fat digestion
+
+*Endocrine gland - Hormone secreted*
+  - Adenohypophysis: Prolactin
+  - Neurohypophysis: Oxytocin
+  - Pineal gland: Melatonin
+  - Corpus luteum: Progesterone
+
+*Animal - Class*
+  - Hippocampus: Pisces
+  - Ichthyophis: Amphibia
+  - Testudo: Reptilia
+  - Columba: Aves
+
