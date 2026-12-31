@@ -1,0 +1,68 @@
+============================
+Title : NASA
+Tags  : #nomail #noview
+Descr : 
+============================
+
+Human Spaceflight & Moon Missions (Artemis Program)
+
+Artemis II (Historic Crewed Lunar Flyby)
+  - Timeline: Launched 1 April 2026 (SLS rocket + Orion capsule "Integrity"); splashed down 10/11 April 2026
+  - Crew (4): Reid Wiseman, Victor Glover, Christina Koch (NASA), and Jeremy Hansen (CSA - first non-American beyond LEO)
+  - Milestone: First crewed mission beyond Low Earth Orbit since Apollo 17 (1972); set human distance record (252,756 miles from Earth)
+
+Artemis III (Rescoped Low Earth Orbit Docking Test)
+  - Status (Late 2026): SLS "short stack" rolled out to Launch Pad 39B on 28 Dec 2026 ahead of Jan 2027 tanking tests; launch targeted for 2027
+  - Mission Change (2026 Update): Rescoped from a Moon landing to an Earth-orbit rendezvous/docking test with commercial landers (SpaceX Starship HLS & Blue Origin Blue Moon); first Artemis lunar landing shifted to Artemis IV (2028)
+  - Crew Named (June 2026): Randy Bresnik (Commander), Luca Parmitano (ESA Pilot), Frank Rubio, and Andre Douglas
+
+Commercial Lunar Payload Services (CLPS) Landers
+
+Firefly Blue Ghost Mission 1
+  - Timeline: Launched Jan 2025; soft-landed upright on 2 March 2025 at Mare Crisium
+  - Milestone: First fully successful, upright commercial soft landing on the Moon; delivered 10 NASA payloads
+
+Intuitive Machines IM-2 (Athena)
+  - Timeline: Launched Feb 2025; landed near Lunar South Pole (Mons Mouton) in March 2025
+  - Objective: Carried PRIME-1 ice-mining drill; landed on its side, cutting surface operations short
+
+Earth Observation & Joint Missions
+
+NISAR (NASA-ISRO Synthetic Aperture Radar)
+  - Timeline: Launched 30 July 2025 aboard ISRO's GSLV Mk-II from Sriharikota (Satish Dhawan Space Centre)
+  - Key Specs: First dual-band radar imaging satellite (L-band by NASA + S-band by ISRO); maps Earth's land and ice every 12 days
+
+Heliophysics & Space Weather (Sun Missions)
+
+IMAP (Interstellar Mapping and Acceleration Probe)
+  - Timeline: Launched 24 September 2025 on SpaceX Falcon 9; arrived at Sun-Earth L1 Lagrange point in Jan 2026
+  - Objective: Maps the boundary of the heliosphere (protective solar bubble) and provides real-time solar wind warnings via I-ALiRT
+  - Rideshares: Launched alongside NASA's Carruthers Geocorona Observatory (UV Earth exosphere study) and NOAA's SWFO-L1
+
+PUNCH (Polarimeter to Unify the Corona and Heliosphere)
+  - Timeline: Launched 11/12 March 2025 (shared Falcon 9 ride with SPHEREx)
+  - Objective: Constellation of 4 suitcase-sized satellites capturing continuous 3D images of how the Sun's corona becomes solar wind
+
+Astrophysics & Aeronautics
+
+SPHEREx Space Telescope
+  - Timeline: Launched 11/12 March 2025 on SpaceX Falcon 9
+  - Objective: All-sky infrared survey observatory mapping over 450 million galaxies in 102 wavelengths to study Big Bang inflation and water/ices in the Milky Way
+
+X-59 QueSST (Quiet SuperSonic Technology)
+  - Timeline: Completed historic maiden flight on 28 October 2025
+  - Objective: Experimental supersonic aircraft designed to reduce sonic booms to a quiet "thump," enabling commercial supersonic flight over land
+
+Planetary Science & Legacy Milestones (2025-2026)
+
+ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers)
+  - Timeline: Launched 13 November 2025 aboard Blue Origin's New Glenn rocket
+  - Objective: Twin spacecraft (Blue and Gold) studying how solar wind strips away Mars' atmosphere; staged near Sun-Earth L2 before heading to Mars
+
+Psyche Asteroid Mission
+  - Milestone: Completed a gravity-assist flyby of Mars in May 2026 en route to metal-rich asteroid 16 Psyche
+
+Curiosity Mars Rover & Neil Gehrels Swift Observatory
+  - Curiosity: Became NASA's longest-operating planetary surface mission in late 2026 (surpassing Opportunity's record)
+  - Swift Observatory: Re-entered Earth's atmosphere in November 2026 after nearly 22 years of gamma-ray burst astronomy
+  - MAVEN Mars Orbiter: Lost contact in December 2025 after over a decade orbiting Mars

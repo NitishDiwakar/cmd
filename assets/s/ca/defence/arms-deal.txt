@@ -1,0 +1,62 @@
+============================
+Title : Arms deal
+Tags  : #
+Descr :
+============================
+
+Major Signed Foreign Defence Deals (2024-2026)
+
+26 Rafale-Marine (Rafale-M) Fighter Jets
+  - Country / OEM: France (Dassault Aviation) — Inter-Governmental Agreement signed April 2025 (~Rs. 63,000 crore)
+  - Service: Indian Navy (22 single-seaters + 4 twin-seat trainers for INS Vikrant and INS Vikramaditya)
+  - Note: Makes India the first international operator of the naval Rafale variant; includes fuselage & MRO setup in India
+
+31 MQ-9B Predator (SkyGuardian & SeaGuardian) Drones
+  - Country / OEM: United States (General Atomics) — Contract signed Oct 2024 (~$3.5-4 billion / ~Rs. 32,000 crore)
+  - Breakdown: 15 SeaGuardians (Indian Navy) + 16 SkyGuardians (8 Indian Army, 8 Indian Air Force)
+  - Update (Aug 2026): MoD also signed a separate ~Rs. 1,943 crore contract to lease 2 MQ-9B SeaGuardians for the Navy for 30 months
+
+C-295 Tactical Transport Aircraft (56 Aircraft)
+  - Country / OEM: Spain / Europe (Airbus Defence & Space + Tata Advanced Systems Limited)
+  - Breakdown: First 16 built in Seville, Spain (deliveries completed); remaining 40 manufactured at Tata-Airbus Final Assembly Line in Vadodara, Gujarat (inaugurated Oct 2024; first Make-in-India C-295 rollout targeted 2026)
+
+S-400 Triumf Air Defence Missile System & Replenishments
+  - Country / OEM: Russia (Almaz-Antey) — Original $5.43 billion deal for 5 squadrons (known as "Sudarshan Chakra" in IAF)
+  - 2026 Update: DAC cleared additional S-400 batteries and replenishment of ~288 surface-to-air missiles in Feb-March 2026
+
+Additional Scorpene (Kalvari-Class) Submarines & AIP
+  - Country / OEM: France (Naval Group + Mazagon Dock Shipbuilders Limited, Mumbai)
+  - Deal: 3 additional Scorpene-class diesel-electric submarines plus DRDO-developed Air Independent Propulsion (AIP) retrofit for existing Kalvari-class boats
+
+AK-203 Assault Rifles
+  - Country / OEM: Russia (Indo-Russian Rifles Private Limited - IRRPL, Korwa, Amethi, UP)
+  - Deal: Over 6 lakh 7.62x39mm AK-203 rifles to replace INSAS rifles in the Indian Army
+
+Major Indigenous Defence Contracts & DAC Approvals (2025-2026)
+
+97 LCA Tejas Mk-1A Fighter Jets
+  - OEM: Hindustan Aeronautics Limited (HAL)
+  - Milestone: Contract signed in FY 2025-26 for 97 additional Tejas Mk-1A jets (68 single-seaters + 29 twin-seat trainers; deliveries 2027-2033), taking total Mk-1A orders to 180
+
+156 Prachand Light Combat Helicopters (LCH)
+  - OEM: Hindustan Aeronautics Limited (HAL)
+  - Breakdown: 90 for Indian Army + 66 for Indian Air Force; India's first indigenous multi-role combat helicopter designed for high-altitude warfare (Siachen/Ladakh)
+
+307 ATAGS (Advanced Towed Artillery Gun System)
+  - Developer / OEM: DRDO + Tata Advanced Systems & Bharat Forge
+  - Service: Indian Army (155mm/52-calibre indigenous howitzer with >48 km strike range)
+
+Zorawar Light Tank
+  - Developer / OEM: DRDO + Larsen & Toubro (L&T)
+  - Service: Indian Army (25-tonne amphibious light tank built specifically for high-altitude deployment in Ladakh/LAC)
+
+Air Defence & Missile Systems (2025-2026 DAC Approvals)
+  - QRSAM (Quick Reaction Surface-to-Air Missile): DRDO-developed 30 km range mobile air defence cleared in July 2025
+  - MRSAM & VSHORADS: Medium-range and man-portable Very Short-Range Air Defence systems cleared in July & Oct 2026
+  - Akash Tarang & C-UAS: Indigenous anti-UAV electronic warfare and counter-drone systems cleared in 2026
+  - BrahMos Fire Control Systems & Launchers: Cleared for Indian Navy warships alongside upgraded Barak-1 point defence missiles
+
+Mega DAC Approval Packages (2026 Highlights)
+  - March 2026 (~Rs. 2.38 lakh crore): Cleared Medium Transport Aircraft (to replace AN-32/IL-76), S-400 systems, Dhanush guns, and Su-30 aero-engine overhauls
+  - September 2026 (~Rs. 1.10 lakh crore): Cleared CBRN Recce Vehicles, ALH helicopters, Sarvatra Bridge Systems, Arudhra Radars, and indigenous Marine Gas Turbines (MGT)
+  - October 2026 (~Rs. 2.12 lakh crore): Cleared Light Multi-Role Helicopters (LMRH), Self-Propelled Tracked Guns, Long-Range Kamikaze Drones, and Active Offboard Decoy Systems (AODS) for Navy

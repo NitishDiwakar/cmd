@@ -1,0 +1,76 @@
+============================
+Title : Reports by WEF
+Tags  : #
+Descr :
+============================
+
+World Economic Forum (WEF) - Overview
+
+Static Facts
+  - Founded: 1971 by Klaus Schwab
+  - Original Name: European Management Forum (renamed WEF in 1987)
+  - Headquarters: Cologny / Geneva, Switzerland
+  - Annual Meeting Venue: Davos, Switzerland (every January)
+
+Flagship Reports & Latest Rankings (2026-2027)
+
+1. Global Gender Gap Report (2026)
+  - Released: September 2026
+  - 4 Pillars: Economic Participation, Education, Health, Political Empowerment
+  - India's Rank: 131st out of 145 countries
+  - India's Score: 64.5% (Global average: 69.2%)
+  - Top 3: Iceland (#1 for 17th straight year), Finland, Norway
+  - Bottom Rank: Chad (145th)
+  - India High/Low: Highest in Education (96.6%), lowest in Economic Participation (41.2%)
+
+2. Energy Transition Index - ETI (2026)
+  - Released: June 2026
+  - Partner: Accenture
+  - Coverage: 120 countries
+  - India's Rank: 70th (improved from 72nd; score: 54.9/100)
+  - Top 3: Sweden (#1), Finland (#2), Denmark (#3)
+  - Major Economies: China (14th), USA (19th)
+
+3. Travel & Tourism Development Index - TTDI (2026)
+  - Released: September 2026
+  - Partner: Zurich Insurance Group
+  - Coverage: 110 economies
+  - India's Rank: 31st (jumped from 39th; highest in South Asia)
+  - Top 5: Japan (#1), USA (#2), Spain (#3), Australia (#4), France (#5)
+
+4. Global Risks Report (2026 - 21st Edition)
+  - Released: January 2026
+  - Partners: Marsh and Zurich Insurance Group
+  - Top Global Risks (2-Year):
+    -> #1: Geoeconomic confrontation
+    -> #2: Misinformation and disinformation
+    -> #3: Societal polarization
+    -> #4: Extreme weather events
+  - Top Global Risk (10-Year): Extreme weather events
+  - Top Risks for India:
+    -> #1: Cybersecurity
+    -> #2: Income and wealth inequality
+    -> #3: Insufficient public services
+
+5. Future of Jobs Report (2027 Edition)
+  - Released: December 2026
+  - Horizon: 2027 to 2032
+  - New Jobs Created: 217 million
+  - Jobs Displaced: 128 million
+  - Net Job Gain: 89 million
+  - Fastest-Growing Roles: AI/ML specialists, Process Automation, Security Management, Solar Engineers
+
+6. Global Cybersecurity Outlook (2026)
+  - Released: January 2026
+  - Focus: AI-driven cyberattacks, supply-chain risks, and cyber inequity
+
+7. Top 10 Emerging Technologies Report (2026)
+  - Released: June 2026
+  - Partner: Frontiers
+  - Focus: Breakthrough technologies with 3-to-5-year impact
+
+Classic WEF Reports (Match-the-Following)
+  - Global Competitiveness Report
+  - Global Social Mobility Report
+  - Global Cooperation Barometer
+  - Network Readiness Index (originally WEF & INSEAD; now Portulans Institute)

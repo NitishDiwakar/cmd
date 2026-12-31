@@ -1,0 +1,77 @@
+============================
+Title : DRDO
+Tags  : #
+Descr :
+============================
+
+DRDO (Defence Research and Development Organisation)
+
+Static Overview
+  - Formed: 1 January 1958
+  - Headquarters: DRDO Bhawan, New Delhi
+  - Motto: "Balasya Mulam Vigyanam" (Strength's Origin is in Science)
+  - Ministry: Ministry of Defence
+  - Test Ranges:
+    -> ITR Chandipur (Balasore, Odisha)
+    -> Dr. APJ Abdul Kalam Island / Wheeler Island (Odisha)
+    -> Pokhran Field Firing Range (Rajasthan)
+
+IGMDP (Integrated Guided Missile Development Programme)
+  - Father of IGMDP: Dr. A.P.J. Abdul Kalam
+  - Timeline: 1983 to 2008
+  - 5 Missiles (P-A-T-N-A):
+    -> Prithvi: Surface-to-surface short-range ballistic missile
+    -> Agni: Surface-to-surface intermediate/ICBM series
+    -> Trishul: Short-range surface-to-air missile
+    -> Nag: 3rd-gen anti-tank guided missile (air variant: Helina / Dhruvastra)
+    -> Akash: Medium-range surface-to-air missile
+
+Leadership Update (Dec 2026)
+
+New DRDO Chairman
+  - Name: Dr. Jagannath Nayak
+  - Date: Appointed 1 Dec 2026 (succeeded Dr. Samir V. Kamat)
+  - Previous Role: DG (Missiles & Strategic Systems), Hyderabad
+  - Key Work: Indigenous Fibre Optic Gyroscopes & Laser DEW
+  - Secretary, DDR&D: Rajesh Kumar Singh (additional charge)
+
+Major DRDO Tests & Milestones (2025-2026)
+
+Pinaka Long Range Guided Rocket (LRGR)
+  - Date: 29 December 2026
+  - Venue: ITR Chandipur, Odisha
+  - Range: 120+ km class
+  - Feature: Fired from in-service Pinaka launcher
+
+Pralay Missile
+  - Date: 5 November 2026
+  - Venue: Dr. APJ Abdul Kalam Island, Odisha
+  - Type: Quasi-ballistic surface-to-surface missile
+  - Range: 150 to 500 km (manoeuvres mid-flight)
+
+Agni-4 & MIRV Trials
+  - MIRV Agni Test: 8 May 2026 (Indian Ocean)
+  - Agni-4 Test: 6 August 2026
+  - Agni-4 Range: 4,000 km (nuclear-capable IRBM)
+
+Ballistic Missile Defence (BMD) - AD-1 & AD-2
+  - Date: June 2026
+  - Capability: Endo-atmospheric & exo-atmospheric interceptors
+  - Target Class: IRBM and ICBM threats
+
+LRLACM (Long Range Land Attack Cruise Missile)
+  - Date: June 2026
+  - Range: 1,000 to 1,500 km
+  - Feature: Tri-service subsonic low-altitude cruise missile
+
+Scramjet Combustor Ground Test (Hypersonic)
+  - Date: May 2026
+  - Venue: DRDL, Hyderabad
+  - Duration: Over 1,200 seconds (20+ minutes) at Mach 6+
+
+Tactical & Naval Trials (2026)
+  - VSHORADS (Feb 2026): Man-portable air defence trials at Chandipur
+  - NASM-MR & NASM-SR (April & June 2026): Naval anti-ship missiles (medium & short range)
+  - TARA (May 2026): First indigenous glide bomb kit trial
+  - ULPGM-V3 (May 2026): UAV-launched precision guided missile (Kurnool, AP)
+  - MPATGM (Jan 2026): Man-portable anti-tank missile top-attack trial (Maharashtra)

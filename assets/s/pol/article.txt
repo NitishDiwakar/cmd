@@ -547,6 +547,7 @@ TAG:Part-IX
 
    L Application to UT
    M Not apply to certain areas
+   N continuance of existing laws and Panchayats during the transition to the Panchayati Raj (72nd Amd. 1992)
    O Bar to court interference
 
 ____________________
@@ -682,15 +683,52 @@ ____________________
 GOTO:top
 TAG:Part-XVIII
 *PART XVIII (352-360) - Emergency Provisions*
+Part XVIII - Emergency Provisions (Articles 352 to 360)
+
 Art. 352
-  - Emergency
-  - Word *"Cabinet of Ministers"* used
+  - Proclamation of National Emergency (War, External Aggression, or Armed Rebellion)
+  - Word "Cabinet" (Council of Ministers with Cabinet rank) used here (added by 44th Amendment, 1978)
+  - Requires written recommendation of the Cabinet
+  - Parliamentary approval within 1 month by Special Majority
+
+Art. 353
+  - Effect of Proclamation of National Emergency
+  - Centre gets power to give executive directions to any State
+  - Parliament can make laws on State List subjects
+
+Art. 354
+  - Application of provisions relating to distribution of revenues while a Proclamation of Emergency is in operation
+  - President can modify financial/revenue distribution (Articles 268 to 279) between Centre and States
+
 Art. 355
-  - Duty of centre
+  - Duty of the *Union to protect States* against external aggression and internal disturbance
+  - Also mandates Centre to ensure State government runs in accordance with the Constitution (basis for Art. 356)
+
 Art. 356
-  - Failure of state machinery
+  - Provisions in case of *failure of constitutional machinery* in States (President's Rule / State Emergency)
+  - Parliamentary approval required within 2 months by Simple Majority; max duration 3 years (with conditions beyond 1 year)
+
+Art. 357
+  - Exercise of legislative powers under Proclamation issued under Article 356
+  - Parliament can delegate State law-making power to the President (or any authority specified by President)
+
+Art. 358
+  - Suspension of provisions of Article 19 during National Emergency
+  - Automatic suspension of Art. 19 ONLY when Emergency is declared on grounds of War or External Aggression (NOT Armed Rebellion - 44th Amendment)
+
+Art. 359
+  - Suspension of the enforcement of other Fundamental Rights (Part III) during National Emergency
+  - Requires a separate Presidential Order
+  - Articles 20 and 21 can NEVER be suspended (44th Amendment, 1978)
+
+Art. 359A
+  - Omitted (was temporarily inserted by 59th Amendment, 1988 for Punjab and repealed by 63rd Amendment, 1989)
+
 Art. 360
-  - Financial emergency
+  - Provisions as to Financial Emergency
+  - Parliamentary approval required within 2 months by Simple Majority
+  - Once approved, continues indefinitely until revoked (never imposed in India so far)
+
 
 GOTO:top
 TAG:Part-XIX

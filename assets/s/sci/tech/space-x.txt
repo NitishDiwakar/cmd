@@ -1,0 +1,57 @@
+============================
+Title : SPACE-X
+Tags  : #
+Descr : 
+============================
+
+SpaceX - Static Foundation & Vehicles
+
+Company Overview
+  - Founded: 14 March 2002 by Elon Musk
+  - Headquarters: Starbase, *Texas* (Boca Chica)
+  - Core Fleet:
+    - Falcon 9: Workhorse reusable two-stage orbital rocket
+    - Falcon Heavy: Heavy-lift rocket (three Falcon 9 cores strapped together)
+    - Dragon 2 (Crew & Cargo): Spacecraft for ISS astronaut/cargo transport and private missions
+    - Starship & Super Heavy: World's tallest and most powerful fully reusable launch system
+
+Starship Development Milestones (2025-2026)
+
+Flight 10 & Flight 11 (Aug & Oct 2025)
+  - Concluded Block 2 / Version 2 Starship flights from Starbase Pad 1
+  - Deployed Starlink simulator payloads and performed in-space Raptor engine relights
+
+Flight 13 (24 July 2026 - Starship V3 Debut)
+  - Debut of upgraded Version 3 Starship; deployed 20 Starlink V3 satellites on a suborbital test trajectory
+  - Upper stage softly splashed down intact in the Indian Ocean and was salvaged near Christmas Island
+
+Flight 14 (28 September 2026 - First Orbital Insertion)
+  - Placed Starship into Earth orbit for the very first time and deployed 26 operational Starlink V3 satellites
+  - Completed a controlled deorbit burn and splashdown in the Pacific Ocean
+
+Flight 15 (13-14 November 2026 - First Upper-Stage Catch)
+  - Starship upper stage (Ship 42) completed 18 orbits, deployed 26 Starlink V3 satellites, and was caught on return by the Starbase Mechazilla launch tower
+
+Flight 16 (21-22 December 2026 - Full Orbital Rocket Recovery)
+  - Historic breakthrough: Mechazilla caught the Super Heavy booster ~6.5 minutes after liftoff and caught the Ship upper stage a day later, achieving the first-ever full recovery of both stages of an orbital rocket
+
+Human Spaceflight & Commercial Missions (2025-2026)
+
+Fram2 Mission (31 March - 4 April 2025)
+  - Private Crew Dragon ("Resilience") mission commanded by Chun Wang (with crew from Norway, Germany, and Australia)
+  - Milestone: First human spaceflight in history to enter a 90-degree polar orbit and fly directly over Earth's North and South Poles; first Dragon crew splashdown in the Pacific Ocean
+
+ISS Crew & NASA Science Launches
+  - Maintained regular NASA Commercial Crew rotations to the ISS (including Crew-13 launched in late 2026)
+  - Launched major NASA missions on Falcon 9: SPHEREx & PUNCH (March 2025) and IMAP (September 2025)
+
+Starlink, Corporate & Historic 2026 Milestones
+
+Starlink Constellation Milestones
+  - Crossed 10,000 active Starlink satellites in orbit in March 2026 (reaching over 11,000 active satellites by late 2026)
+  - Began deploying next-generation Starlink V3 satellites via Starship (offering ~10x downlink and ~22x uplink capacity over V2)
+
+Record-Breaking IPO & AI Expansion (2026)
+  - xAI Acquisition (Feb 2026): SpaceX acquired Elon Musk's AI firm xAI in an all-stock deal (valuing the combined entity at $1.25 trillion; later branded SpaceX Super Intelligence / SpaceXSI) to pursue space-based AI data centers
+  - Historic Nasdaq IPO (12 June 2026): SpaceX went public on the Nasdaq (ticker: SPCX), raising ~$85.7 billion — surpassing Saudi Aramco to become the largest IPO in history
+  - Launch Cadence: Set an annual record of 165 orbital flights in 2025, followed by over 140 orbital launches in 2026

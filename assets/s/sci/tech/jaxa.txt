@@ -1,0 +1,45 @@
+============================
+Title : JAXA
+Tags  : #
+Descr : 
+============================
+
+JAXA (Japan Aerospace Exploration Agency) - Static Foundation
+
+Agency Overview
+  - Established: 1 October 2003 (merger of ISAS, NAL, and NASDA)
+  - Headquarters: Chofu, Tokyo, Japan
+  - Primary Launch Sites: Tanegashima Space Center (TNSC - main orbital pad) and Uchinoura Space Center (USC - solid rockets/scientific probes)
+  - Main Launch Vehicles: H3 (new flagship medium-to-heavy lift rocket), H-IIA (retired in June 2025), and Epsilon (solid-fuel small-satellite rocket)
+
+Landmark Past Missions (Static GK Favorites)
+  - Hayabusa (2003-2010): World's first spacecraft to bring asteroid samples (from asteroid Itokawa) back to Earth
+  - Hayabusa2 (2014-2020): Returned subsurface samples from carbon-rich asteroid Ryugu (now on extended mission to asteroid 1998 KY26)
+  - SLIM (Smart Lander for Investigating Moon - Jan 2024): Made Japan the 5th country to soft-land on the Moon; achieved pinpoint landing within 100 meters of target (Shioli crater)
+  - Kibo Module: Japan's largest laboratory module aboard the International Space Station (ISS)
+
+Flagship 2025-2026 Deep Space & Planetary Missions
+
+MMX (Martian Moons eXploration)
+  - Timeline: Launched 20 October 2026 aboard H3 Flight 10 (H3 F10) from Tanegashima; arrives in Mars orbit in Aug 2027; sample return to Earth scheduled for 2031
+  - Objective: World's first sample-return mission from the Martian system — will land on Mars' larger moon Phobos to collect ~10g of surface regolith, observe Deimos, and deploy the Franco-German rover "Idefix"
+
+BepiColombo (ESA-JAXA Joint Mercury Mission)
+  - Timeline: Launched in 2018; entered Mercury orbit and separated JAXA's Mercury Magnetospheric Orbiter ("Mio") from ESA's MPO in late 2026
+  - Objective: Studies Mercury's magnetic field, magnetosphere, and interior composition
+
+Launch Vehicle & Cargo Milestones (2025-2026)
+
+Retirement of H-IIA & Flagship H3 Rocket Flights
+  - H-IIA Final Flight (29 June 2025): Retired after 50th flight (H-IIA F50), launching greenhouse gas/water cycle satellite "IBUKI GW" (GOSAT-GW)
+  - H3 Rocket Milestones: Experienced a second-stage failure on Flight 8 (Dec 2025, losing QZS-5), bounced back with successful Flight 6 test (June 2026), Flight 9 launching Michibiki-7 / QZS-7 (Aug 2026), and Flight 10 launching MMX (Oct 2026)
+
+HTV-X1 (Next-Generation ISS Cargo Spacecraft)
+  - Timeline: Launched 26 October 2025 aboard H3 Flight 7; berthed with ISS on 30 Oct 2025; completed controlled atmospheric re-entry on 27 May 2026
+  - Role: Successor to "Kounotori" (HTV), designed to resupply both the ISS and the future lunar Gateway station
+
+Upcoming Joint Mission with India (ISRO-JAXA)
+
+LUPEX (Lunar Polar Exploration Mission / Chandrayaan-5)
+  - Partnership: Joint ISRO-JAXA mission (JAXA provides the H3 launch vehicle and autonomous rover; ISRO provides the lunar lander)
+  - Objective: Explore water-ice quantity and quality in permanently shadowed regions near the Moon's South Pole

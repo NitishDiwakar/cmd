@@ -1,0 +1,94 @@
+============================
+Title : Energy
+Tags  : #
+Descr :
+============================
+
+India's first Ocean Thermal Energy Conversion (developing)
+  - Kavaratti
+
+*India's Energy Milestones (2026 Snapshot)*
+Key Numbers
+  - Non-Fossil Capacity: Crossed 300 GW in July 2026 (318.48 GW by Nov 2026 = 55.9% of total capacity)
+  - Global Rank: 3rd in overall Renewable Energy capacity (surpassed Brazil in 2026)
+  - Solar Installed Capacity: 180.54 GW (Nov 2026)
+  - Wind Installed Capacity: ~59.20 GW (Oct 2026 - 4th globally)
+  - 2030 Target: 500 GW non-fossil capacity (900 GW by 2035)
+
+
+*Solar & Transmission Mega-Projects (2025-2026)*
+PM Surya Sarovar Yojana (PM-SSY)
+  - Approved: 31 July 2026
+  - Outlay: Rs. 5,070 crore (FY 2026-27 to 2030-31)
+  - Target: 5,000 MW (5 GW) Floating Solar PV + 10 GWh co-located storage
+
+Green Energy Corridor Phase-III
+  - Approved: 30 September 2026
+  - Outlay: Rs. 1,86,405 crore (till FY 2032-33)
+  - Target: Evacuate ~135 GW renewable energy + 50 GWh battery storage
+
+Khavda Renewable Energy Park (Kutch, Gujarat)
+  - Type: World's largest hybrid solar-wind energy park (30 GW planned capacity)
+  - Status: Rapid multi-GW phase commissioning across 2025-2026
+
+Rajnandgaon Solar + Battery Storage Project (Chhattisgarh)
+  - Capacity: 100 MW solar + 40 MW / 120 MWh BESS
+  - Status: India's largest grid-scale solar-plus-battery project
+
+PM Surya Ghar: Muft Bijli Yojana
+  - Milestone (2026): Benefitted ~72 lakh households nationwide
+
+
+*Green Hydrogen & Clean Mobility Projects (2026)*
+India's First Hydrogen-Powered Train
+  - Flagged Off: July 2026
+  - Route: Jind–Sonipat section (Haryana)
+  - Specs: 10-coach indigenous fuel-cell train (2,400 kW power)
+
+Numaligarh Refinery (NRL) Green Hydrogen Project (Assam)
+  - Capacity: 10,000 MTPA under SIGHT programme
+  - Milestone: Awarded at Rs. 279/kg (lowest green hydrogen tariff in India)
+
+Green Methanol Bunkering Facility (Tamil Nadu)
+  - Inaugurated: October 2026
+  - Venue: V.O. Chidambaranar Port (Tuticorin)
+
+JSW Green Hydrogen Plant (Karnataka)
+  - Capacity: 3,600 MTPA commissioned under *SIGHT programme*
+
+
+*Large Hydro & Pumped Storage Projects (2026)*
+Subansiri Lower Hydroelectric Project (Assam-Arunachal Border)
+  - Developer: NHPC (2,000 MW total capacity)
+  - Update (Nov 2026): 1,250 MW commissioned; remaining 750 MW phased
+
+New Arunachal Pradesh Hydro Approvals (April 2026)
+  - Kamala HEP: 1,720 MW (Rs. 26,069.50 crore)
+  - Kalai-II HEP: 1,200 MW (Rs. 14,105.83 crore)
+
+Tidong Hydroelectric Project (Himachal Pradesh)
+  - Capacity: 150 MW (commissioned in 2026)
+
+Pumped Storage Projects (PSP) Expansion
+  - Operational Capacity (Aug 2026): 7.43 GW across 10 projects (15.87 GW under construction)
+
+
+*Nuclear & Offshore Energy Initiatives (2026)*
+Nuclear Energy Mission
+  - 2047 Target: 100 GW nuclear capacity
+  - SMR Outlay: Rs. 20,000 crore for Small Modular Reactors (at least 5 indigenous SMRs by 2033)
+
+Samudra Manthan Scheme
+  - Approved: July 2026 (Outlay: Rs. 84,084 crore)
+  - Focus: Deepwater oil and gas exploration
+
+Bihar-Specific New Energy Updates (2026)
+
+Bihar Power Sector Roadmap (Aug 2026)
+  - Investment Plan: Rs. 1.40 lakh crore over 5 years (focus on RE, BESS, and Pumped Storage)
+
+Bihar Green Hydrogen Policy 2026
+  - 2031 Target: 0.10 MMTPA (1 lakh tonnes/year) Green Hydrogen/Ammonia + 1 GW electrolyzer capacity
+
+Bihar RE Policy (2025-2030)
+  - 2030 Target: 23,968 MW renewable energy + 6,100 MWh energy storage

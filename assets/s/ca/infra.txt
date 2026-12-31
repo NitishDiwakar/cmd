@@ -4,6 +4,114 @@ Tags  : #nomail #noview
 Descr :
 ============================
 
--> Kosi Mechi link project
+Major Tunnels
 
--> Tunnels
+Atal Tunnel (Rohtang Tunnel)
+  - State: Himachal Pradesh (connects Manali to Lahaul-Spiti Valley)
+  - Length: 9.02 km (above 10,000 ft / 3,000 m altitude)
+  - Record: World's longest highway single-tube tunnel above 10,000 feet
+  - Built by: Border Roads Organisation (BRO) under Pir Panjal Range (inaugurated Oct 2020)
+
+Z-Morh Tunnel (Sonamarg Tunnel)
+  - State: Jammu and Kashmir (Ganderbal district, on Srinagar-Leh NH-1)
+  - Length: 6.5 km bi-directional tunnel (inaugurated Jan 2025)
+  - Significance: Provides all-weather road connectivity to Sonamarg
+
+Zojila Tunnel (Under Construction)
+  - UT: Jammu and Kashmir to Ladakh (Drass/Kargil)
+  - Length: ~13.15 km (at ~11,578 ft altitude)
+  - Significance: Will be Asia's longest bi-directional high-altitude road tunnel
+
+Sela Tunnel
+  - State: Arunachal Pradesh (connects Tezpur/Dirang to Tawang)
+  - Altitude: 13,000 feet (inaugurated March 2024)
+  - Record: World's longest bi-lane road tunnel at an altitude above 13,000 feet
+
+Shinkun La Tunnel (Under Construction)
+  - UT/State: Himachal Pradesh to Zanskar Valley (Ladakh)
+  - Length: 4.1 km (at 15,800 ft altitude)
+  - Record: Will be the world's highest tunnel once completed
+
+Syama Prasad Mookerjee Tunnel (Chenani-Nashri Tunnel)
+  - UT: Jammu and Kashmir (on NH-44 between Udhampur and Ramban)
+  - Length: 9.28 km
+  - Record: India's longest highway tunnel (bi-directional)
+
+Pir Panjal Railway Tunnel (Banihal-Qazigund)
+  - UT: Jammu and Kashmir (part of USBRL project)
+  - Length: 11.215 km
+  - Record: India's longest transportation railway tunnel (T-49 tunnel on USBRL is 12.75 km)
+
+Major Bridges & Sea Links
+
+Chenab Rail Bridge
+  - UT: Jammu and Kashmir (Reasi district, across Chenab River; part of USBRL)
+  - Height & Length: 359 m above riverbed | 1,315 m long (inaugurated 6 June 2025)
+  - Record: World's highest railway arch bridge (35 m taller than the Eiffel Tower)
+
+Anji Khad Rail Bridge
+  - UT: Jammu and Kashmir (Reasi district, across Anji River; part of USBRL)
+  - Length & Height: 725 m long | 331 m above riverbed (inaugurated 6 June 2025)
+  - Record: India's first cable-stayed railway bridge
+
+Atal Setu (Mumbai Trans Harbour Link - MTHL)
+  - State: Maharashtra (connects Sewri in Mumbai to Nhava Sheva in Navi Mumbai)
+  - Length: 21.8 km (16.5 km over sea + 5.5 km on land; inaugurated Jan 2024)
+  - Record: India's longest bridge and longest sea bridge
+
+Bogibeel Bridge
+  - State: Assam (connects Dhemaji and Dibrugarh across Brahmaputra River)
+  - Length: 4.94 km
+  - Record: India's longest rail-cum-road bridge
+
+Bhupen Hazarika Setu (Dhola-Sadiya Bridge)
+  - State: Assam (across Lohit River, tributary of Brahmaputra)
+  - Length: 9.15 km
+  - Record: India's longest river bridge over water
+
+Sudarshan Setu (Okha-Beyt Dwarka Signature Bridge)
+  - State: Gujarat (connects Okha mainland to Beyt Dwarka island; inaugurated Feb 2024)
+  - Length: 2.32 km (with 900 m central double-span cable-stayed portion)
+  - Record: India's longest cable-stayed bridge
+
+New Pamban Rail Bridge
+  - State: Tamil Nadu (connects Mandapam to Rameswaram Island across Palk Strait)
+  - Length: 2.08 km (inaugurated 2025)
+  - Record: India's first vertical-lift railway sea bridge
+
+Aunta-Simaria Ganga Bridge (6-Lane Bridge on NH-31)
+  - State: Bihar (connects Mokama in Patna district to Begusarai across Ganga)
+  - Length: 1.86 km main bridge (8.15 km approach project; opened 2025)
+  - Significance: Cuts heavy-vehicle detour between North and South Bihar by over 100 km
+
+Kacchi Dargah-Bidupur 6-Lane Ganga Bridge (Under Construction)
+  - State: Bihar (connects Patna to Raghopur / Vaishali across Ganga)
+  - Length: 9.76 km main bridge (total project 22.76 km)
+  - Significance: Will be one of India's longest river bridges once fully completed
+
+Major Airports, Ports & Rail Corridors (2025-2026)
+
+Navi Mumbai International Airport (NMIA)
+  - State: Maharashtra (inaugurated 8 Oct 2025; commercial flights started 25 Dec 2025)
+  - Significance: Second international airport for Mumbai Metropolitan Region (connected via Atal Setu)
+
+Noida International Airport (Jewar Airport)
+  - State: Uttar Pradesh (Gautam Buddha Nagar; Phase-I inaugurated March 2026, opened June 2026)
+  - Significance: Second major international airport for Delhi-NCR
+
+Vizhinjam International Deepwater Seaport
+  - State: Kerala (Thiruvananthapuram; inaugurated 2 May 2025)
+  - Record: India's first dedicated deep-water container transshipment port
+
+Vadhavan Port (Under Construction)
+  - State: Maharashtra (Palghar district; foundation laid Aug 2024)
+  - Significance: Will be India's largest deep-draft mega-port (298 MTPA capacity; ranked among top 10 globally)
+
+Mumbai-Ahmedabad High-Speed Rail (Bullet Train)
+  - States: Maharashtra & Gujarat (508 km total length; design speed 350 kmph)
+  - Tech: Japanese Shinkansen E5 series tech; includes India's first 21 km undersea rail tunnel (Thane Creek)
+
+Delhi-Dehradun Economic Corridor
+  - States: Delhi, UP, Uttarakhand (213 km; opened 2026)
+  - Record: Features Asia's longest elevated wildlife corridor (12 km) near Rajaji National Park
+

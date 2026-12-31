@@ -4,6 +4,8 @@ Tags        : #noview #nomail
 Description :
 =================================
 
+* Mrunal notes 
+
 *1. Basic Concepts of Indian Economy*
 * Types of economy – Capitalist, Socialist, Mixed
 * Economic systems and their characteristics
@@ -28,6 +30,7 @@ Description :
 * Multidimensional Poverty Index (MPI)
 * Green GDP
 * Circular economy
+* Five-year plans
 
 *2. Banking and Financial System*
 * RBI – Functions, structure and history
