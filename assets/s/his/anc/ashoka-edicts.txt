@@ -6,22 +6,127 @@ Descr :
 
 IMG:ashoka-edicts.jpg
 
-Pillar I     
-  - Ashoka's Principle - Protection of People
-Pillar II
-  - Defines Dharma as min sins, many virtues
-Pillar III
-  - Abholishes sins - cruelty, anger etc
-Pillar IV
-  - Duties of Rajuka
-Pillar V
-  - List of animals not to kill
-Pillar VI
+Ashoka Edicts - Key Overview & Decipherment
+
+Decipherment & Language
+  - First deciphered in 1837 by James Prinsep (using Brahmi script)
+  - Ashoka refers to himself mostly as "Devanampiya Piyadasi" (Beloved of the Gods, of Gracious Mien)
+  - Name "Ashoka" appears explicitly only in 4 Minor Rock Edicts: Maski (Karnataka), Brahmagiri (Karnataka), Gujjara (MP), and Nettur (AP)
+  - Primary Language: Prakrit (written mainly in Brahmi script from left to right)
+  - North-Western Edicts (Shahbazgarhi & Mansehra in Pakistan): Written in Kharosthi script (right to left)
+  - Kandahar (Shar-i-Kuna, Afghanistan): Bilingual edict in Greek and Aramaic
+
+*14 Major Rock Edicts* (MRE) 
+
+MRE I
+  - Prohibits animal slaughter and bans festive gatherings (Samaja)
+
+MRE II
+  - Mentions medical treatment for humans and animals; lists South Indian kingdoms: Cholas, Pandyas, Satyaputras, Keralaputras, and Tamraparni (Sri Lanka)
+
+MRE III
+  - Orders Yuktas, Rajukas, and Pradesikas to tour every 5 years to spread Dhamma; mentions generosity to Brahmins and Shramanas
+
+MRE IV
+  - Declares Bherighosha (sound of war drums) replaced by Dhammaghosha (sound of Dhamma)
+
+MRE V
+  - Mentions appointment of Dhammamahamattas (special officers to spread Dhamma and welfare) in 14th regnal year; humane treatment of slaves
+
+MRE VI
+  - King's desire to be informed about people's welfare at all times and places
+
+MRE VII
+  - Plea for religious tolerance among all sects
+
+MRE VIII
+  - Describes Ashoka's first Dhammayatra (pilgrimage) to Bodh Gaya / Sambodhi in his 10th regnal year
+
+MRE IX
+  - Condemns meaningless rituals/ceremonies and stresses moral conduct (Dhamma Mangala)
+
+MRE X
+  - Condemns desire for fame and glory; stresses following Dhamma
+
+MRE XI
+  - Explains the policy of Dhamma (best gift is the gift of Dhamma / Dhammadana)
+
+MRE XII
+  - Strongest appeal for religious tolerance and respect for all sects; mentions Ithijhakha Mahamattas (women welfare officers)
+
+MRE XIII
+  - Longest and most important edict: describes Kalinga War (261 BC, 9th regnal year), Ashoka's remorse, and Dhamma-Vijaya over Greek kings (Antiochus II of Syria, Ptolemy II of Egypt, Antigonus of Macedonia, Magas of Cyrene, Alexander of Epirus)
+
+MRE XIV
+  - Explains engraving of edicts across the empire in different sizes (abridged, medium, full)
+
+8 Major *Rock Edict Locations*
+  - Kalsi (Uttarakhand)
+  - Girnar (Junagadh, Gujarat)
+  - Sopara (Palghar, Maharashtra)
+  - Dhauli & Jaugada (Odisha - known as Separate Kalinga Edicts; MRE XI, XII, XIII replaced by 2 separate edicts)
+  - Yerragudi (Kurnool, Andhra Pradesh - written in Boustrophedon style)
+  - Shahbazgarhi & Mansehra (Pakistan - Kharosthi script)
+
+
+*7 Major Pillar Edicts* (MPE) - Highlights
+
+MPE I
+  - States Ashoka's core principle of protecting the people through Dhamma
+  - Mentions Dhamma is achieved through love of Dhamma, self-examination, obedience, fear of sin, and enthusiasm
+
+MPE II
+  - Defines Dhamma explicitly: minimum of sins, many good deeds, compassion, liberality (charity), truthfulness, and purity
+  - Mentions Ashoka bestowed the "gift of spiritual insight" (Chakshu-dana) upon humans and animals
+
+MPE III
+  - Distinguishes between good deeds and evil deeds (Asinava / sins)
+  - Lists 5 passions/sins to avoid: fierceness (cruelty), anger, pride, jealousy, and envy; urges self-examination
+
+MPE IV
+  - Deals exclusively with the duties and judicial powers of Rajukas (rural/district officers)
+  - Grants Rajukas independent authority over rewards and punishments, and orders a 3-day respite (grace period) for prisoners condemned to death
+
+MPE V
+  - Lists specific animals, birds, and fish protected from slaughter (e.g., parrots, mainas, geese, bats, tortoises, boneless fish)
+  - Prohibits burning forests unnecessarily and bans castration/branding of animals on certain auspicious days (Tishya, Punarvasu, Chaturmasya)
+
+MPE VI
   - Dhamma policy
-Pillar VII
-  - Works done by Ashoka for Dhamma policy
+  - Explains that Ashoka began issuing Dhamma edicts 12 years after his coronation for the welfare and happiness of the world
+  - Emphasizes honoring all religious sects equally and personally visiting/caring for all classes of people
+
+MPE VII
+  - Longest Pillar Edict (engraved only on the Delhi-Topra Pillar)
+  - Reviews all measures taken by Ashoka to spread Dhamma (planting banyan trees, digging wells every 8 kos, building rest houses, and appointing Dhammamahamattas)
+
+
+Important Pillar Edict Sites (Including Bihar)
+  - Delhi-Topra & Delhi-Meerut: Shifted to Delhi by Firoz Shah Tughlaq
+  - Allahabad-Kosam (Prayagraj): Also contains Queen's Edict (Karuvaki), Samudragupta's Prayag Prashasti (Harisena), and Jahangir's inscription
+  - Lauriya Areraj (East Champaran, Bihar): Major Pillar Edicts I-VI
+  - Lauriya Nandangarh (West Champaran, Bihar): Major Pillar Edicts I-VI (lion capital intact)
+  - Rampurva (West Champaran, Bihar): Two pillars — Bull Capital (now at Rashtrapati Bhavan) with edicts, and Lion Capital (without edicts)
+
+Important Minor Edicts & Cave Inscriptions
+
+Rummindei Pillar Inscription (Lumbini, Nepal)
+  - Commemorates Ashoka's visit to Buddha's birthplace (20th regnal year); exempted Lumbini from Bali tax and reduced Bhaga (land tax) to 1/8th
+
+Nigali Sagar Pillar Inscription (Nepal)
+  - Records Ashoka enlarging the stupa of Buddha Konakamana to double its size
+
+Bhabru / Bairat Edict (Rajasthan)
+  - Ashoka expresses explicit faith in Buddhist Triratna (Buddha, Dhamma, Sangha) and recommends 7 Buddhist texts
+
+Sarnath, Sanchi & Kaushambi Minor Pillars
+  - Schism Edict: Warns monks and nuns against causing division (schism) in the Buddhist Sangha
+
+Barabar Cave Inscriptions (Jehanabad, Bihar)
+  - Records Ashoka donating rock-cut caves (Sudama, Karna Chaupar, Vishvakarma) to the Ajivika sect (Lomas Rishi cave has no Ashokan inscription)
+
+Sasaram Minor Rock Edict (Rohtas, Bihar)
+  - Located on Chandan Pir Hill in Sasaram (Bihar)
 
 
 
-Edict 13
-  - Kalinga War mentioned
