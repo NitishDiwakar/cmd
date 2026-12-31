@@ -26,3 +26,250 @@ Narmada
 
 Tapti 
   - Purna
+
+
+
+*State-wise*
+
+*Jammu and Kashmir & Ladakh*
+
+Indus
+  - Origin: Bokhar Chu glacier near Lake Mansarovar (Tibet)
+  - Mouth: Arabian Sea (near Karachi, Pakistan)
+  - Enters India at Demchok (Ladakh) and flows between Ladakh and Zanskar ranges
+  - Left-bank tributaries (Panjnad): Jhelum, Chenab, Ravi, Beas, Sutlej
+
+Jhelum
+  - Origin: Verinag Spring (foot of Pir Panjal, Kashmir Valley)
+  - Mouth: Chenab River (at Trimmu, Pakistan)
+  - Flows through Srinagar and Wular Lake (largest freshwater lake in India)
+  - Forms the India-Pakistan border for ~170 km; ancient name: Vitasta
+
+*Himachal Pradesh*
+
+Chenab
+  - Origin: Bara Lacha La pass (formed by Chandra & Bhaga rivers at Tandi, HP)
+  - Mouth: Sutlej River (forms Panjnad in Pakistan)
+  - Largest tributary of the Indus; ancient name: Askini
+  - Major projects: Salal, Baglihar, Dul Hasti
+
+Ravi
+  - Origin: Near Rohtang Pass (Kullu Hills, HP)
+  - Mouth: Chenab River (Pakistan)
+  - Flows through Chamba Valley; ancient name: Parushni
+  - Ranjit Sagar (Thein) Dam is built on it
+
+Beas
+  - Origin: Beas Kund near Rohtang Pass (HP)
+  - Mouth: Sutlej River (at Harike, Punjab)
+  - Only Indus tributary that flows entirely within India; ancient name: Vipasha
+  - Indira Gandhi Canal starts from Harike Barrage
+
+Sutlej
+  - Origin: Rakas Lake near Mansarovar (Tibet)
+  - Mouth: Chenab River (Pakistan)
+  - Enters India through Shipki La pass (HP); ancient name: Shutudri
+  - Bhakra Nangal Dam (Gobind Sagar reservoir) is built on it
+
+*Uttarakhand*
+
+Ganga
+  - Origin: Gangotri Glacier (as Bhagirathi); meets Alaknanda at Devprayag to become Ganga
+  - Mouth: Bay of Bengal (forms Sundarbans Delta)
+  - Longest river of India (2,525 km); declared National River in 2008
+  - Enters the plains at Haridwar
+
+Yamuna
+  - Origin: Yamunotri Glacier (Bandarpunch peak, Uttarakhand)
+  - Mouth: Ganga River (at Triveni Sangam, Prayagraj)
+  - Longest tributary of the Ganga (1,376 km)
+  - Major right-bank tributaries: Chambal, Sind, Betwa, Ken
+
+*Bihar*
+
+Bihar - Main Stem
+
+Ganga
+  - Origin: Gangotri Glacier (Uttarakhand)
+  - Mouth: Bay of Bengal
+  - Enters Bihar at Chausa (Buxar) and exits near Katihar/Sahibganj border (flows 445 km in Bihar across 12 districts)
+  - Divides Bihar into North Bihar (alluvial/flood-prone) and South Bihar (plateau-fed/drought-prone)
+
+North Bihar Rivers (West to East)
+
+Ghaghara (Saryu / Karnali)
+  - Origin: Mapchachungo Glacier near Mansarovar (Tibet)
+  - Mouth: Ganga River (at Revelganj / Chhapra, Saran)
+  - Forms boundary between UP and Bihar (Gopalganj, Siwan, Saran)
+  - Second-largest tributary of Ganga by volume; major tributaries in Bihar: Little Gandaki, Daha, Jharahi
+
+Gandak (Narayani)
+  - Origin: Nhubine Himal Glacier / north of Dhaulagiri (Nepal-Tibet border)
+  - Mouth: Ganga River (at Sonpur/Hajipur, opposite Patna)
+  - Enters Bihar at Valmikinagar/Triveni (West Champaran); forms UP-Bihar border
+  - Famous for Saligram stones; feeds Triveni and Saran canals
+
+Burhi Gandak
+  - Origin: Chautarwa Chaur near Bisambharpur, Someshwar Hills (West Champaran, Bihar)
+  - Mouth: Ganga River (near Khagaria)
+  - Known as Sikrahana in upper reaches; flows parallel to Gandak in an old channel
+  - Only major North Bihar river originating entirely within Bihar; flows through Muzaffarpur, Samastipur, Begusarai
+
+Bagmati
+  - Origin: Shivapuri Hills north of Kathmandu (Nepal)
+  - Mouth: Kosi River (at Badlaghat, Khagaria)
+  - Enters Bihar at Shorwatia village near Dheng (Sitamarhi); sacred river in Nepal (Pashupatinath)
+  - Major tributaries: Lakhandei, Lalbakeya, Darbhanga-Bagmati, and Adhwara group
+
+Adhwara Group of Rivers
+  - Origin: Foothills of Nepal (Terai)
+  - Mouth: Darbhanga-Bagmati / Bagmati system (near Ekmighat, Darbhanga)
+  - Network of ~12 small streams (Khiroi, Dhaus, Singhi, Marha, etc.) draining Sitamarhi, Madhubani, Darbhanga
+  - Frequently causes flash floods and waterlogging in Mithila plains
+
+Kamla (Kamla-Balan)
+  - Origin: Mahabharat Range near Sindhuliagarhi (Nepal)
+  - Mouth: Kosi / Bagmati system (near Badlaghat, Khagaria)
+  - Enters Bihar near Jainagar (Madhubani); known as lifeline of Mithila
+  - Main tributaries: Balan, Soni, Dhauri, Bhutahi Balan (notorious for sudden flash floods)
+
+Kosi
+  - Origin: Gosainthan / Saptakoshi (Tibet/Nepal Himalayas)
+  - Mouth: Ganga River (near Kursela, Katihar)
+  - Known as "Sorrow of Bihar" due to extreme course shifting and silt load
+  - Formed by 7 streams (Saptakoshi), main stream being Arun
+
+Mahananda
+  - Origin: Mahaldiram Hills, Darjeeling (West Bengal)
+  - Mouth: Ganga River (at Godagari Ghat, Bangladesh; exits Bihar near Manihari, Katihar)
+  - Easternmost tributary of the Ganga in Bihar; drains Kishanganj, Purnia, Katihar
+  - Major tributaries: Mechi, Balason, Kankai, Parman, Panar
+
+South Bihar Rivers (West to East)
+
+Karmnasa
+  - Origin: Sarodag, Kaimur Range (Kaimur district, Bihar / Mirzapur border)
+  - Mouth: Ganga River (near Chausa, Buxar)
+  - Forms boundary between UP and Bihar; considered traditionally "inauspicious" in mythology
+  - Main tributaries: Durgavati (Durgawati Reservoir/Karamchat Dam), Chandraprabha, Kudra
+
+Son
+  - Origin: Amarkantak Plateau, Maikal Range (Madhya Pradesh)
+  - Mouth: Ganga River (near Maner / Danapur, Patna)
+  - Largest south-bank tributary of Ganga in Bihar; forms boundary between Bhojpur/Patna and Arwal/Aurangabad/Rohtas
+  - Major tributaries: Rihand, North Koel; Indrapuri Barrage (Dehri-on-Sone) is built on it
+
+Punpun
+  - Origin: Chotanagpur Plateau (Palamu district, Jharkhand)
+  - Mouth: Ganga River (at Fatuha, Patna)
+  - Flows through Aurangabad, Gaya, Jehanabad, Patna; sacred in Hindu Puranas (Gaya Mahatmya)
+  - Main tributaries: Morhar, Dardha, Batane, Madar
+
+Phalgu (Niranjana / Lilajan)
+  - Origin: Formed by confluence of Lilajan (Niranjana) and Mohana rivers ~3 km south of Bodh Gaya
+  - Mouth: Punpun / Tal area branches (eventually merges into Ganga system)
+  - Known as Niranjana in upper course (Lilajan originates in Chatra, Jharkhand); Gautama Buddha attained enlightenment on its banks at Bodh Gaya
+  - Known as "Antahsalila" (subterranean flow beneath dry sand); famous for Pitru Paksha Pind Daan at Vishnupad Temple (Gaya) and Gayaji Dam (India's largest rubber dam)
+
+Sakri
+  - Origin: North Chotanagpur Plateau (Hazaribagh/Koderma, Jharkhand)
+  - Mouth: Kiul-Harohar / Tal area (Lakhisarai/Sheikhpura)
+  - Drains Nawada, Nalanda, Sheikhpura, Lakhisarai; known for shifting course (also called Sumagadhi)
+  - Tributaries: Panchane, Khuri, Tilaiya (Kakolat Waterfall in Nawada is fed by its stream)
+
+Kiul (Kiul-Harohar)
+  - Origin: Khajuri / Tisri Hills, Giridih (Jharkhand)
+  - Mouth: Ganga River (near Surajgarha, Lakhisarai, after joining Harohar)
+  - Enters Bihar near Satpahari hill (Jamui); drains Jamui, Sheikhpura, Lakhisarai
+  - Main tributaries: Barnar, Anjan, Harohar (formed by Sakri, Panchane, Phalgu spills in Mokama Tal)
+
+Ajay
+  - Origin: Chakai / Batpar hills (Jamui district, Bihar)
+  - Mouth: Bhagirathi-Hooghly River (at Katwa, West Bengal)
+  - Only notable river originating in South Bihar that flows southeast into West Bengal instead of directly meeting Ganga in Bihar
+  - Flows through Deoghar/Jamtara (Jharkhand) and Birbhum/Bardhaman (WB)
+
+Badua
+  - Origin: Chakia Plateau / Banka hills (Banka district, Bihar)
+  - Mouth: Ganga River (near Bhagalpur / Sultanganj)
+  - Seasonal hill river draining Banka and Bhagalpur; Badua Dam is built on it
+
+Chandan
+  - Origin: Digaria / Deoghar hills (Jharkhand)
+  - Mouth: Ganga River (near Champanagar, Bhagalpur)
+  - Easternmost south-bank river of Bihar; identified with ancient Champa River (boundary between Anga and Magadha)
+
+
+*Assam & Arunachal Pradesh*
+
+Brahmaputra
+  - Origin: Chemayungdung Glacier near Mansarovar (Tibet - known as Yarlung Tsangpo)
+  - Mouth: Bay of Bengal (joins Ganga/Padma as Jamuna/Meghna in Bangladesh)
+  - Enters India in Arunachal Pradesh as Siang/Dihang; called Brahmaputra in Assam after joining Dibang & Lohit
+  - Houses Majuli (world's largest inhabited river island) in Assam
+
+*Madhya Pradesh & Gujarat*
+
+Narmada
+  - Origin: Amarkantak Plateau (Madhya Pradesh)
+  - Mouth: Gulf of Khambhat, Arabian Sea (forms an estuary near Bharuch, Gujarat)
+  - Largest west-flowing peninsular river; flows in a rift valley between Vindhya and Satpura ranges
+  - Famous waterfalls/dams: Dhuandhar Falls (Jabalpur), Sardar Sarovar Dam
+
+Tapti (Tapi)
+  - Origin: Multai (Betul district, Satpura Range, MP)
+  - Mouth: Gulf of Khambhat, Arabian Sea (near Surat, Gujarat)
+  - Second-largest west-flowing peninsular river; flows in a rift valley parallel to Narmada
+  - Major projects: Ukai Dam and Kakrapar Project
+
+Chambal
+  - Origin: Janapav Hills (Mhow, Vindhya Range, MP)
+  - Mouth: Yamuna River (near Etawah, UP)
+  - Famous for badland topography (Chambal ravines) and gharial conservation
+  - Major dams: Gandhi Sagar (MP), Rana Pratap Sagar & Jawahar Sagar (Rajasthan)
+
+*Rajasthan*
+
+Luni
+  - Origin: Naga Hills (Pushkar Valley, Aravalli Range near Ajmer)
+  - Mouth: Rann of Kutch (marshy land - inland drainage, does not reach the sea)
+  - Largest river of the Thar Desert
+  - Water is sweet up to Balotra and turns salty downstream
+
+*Maharashtra*
+
+Godavari
+  - Origin: Trimbakeshwar (Nashik, Western Ghats)
+  - Mouth: Bay of Bengal (forms delta in Andhra Pradesh)
+  - Longest river of Peninsular India (1,465 km); called "Dakshin Ganga" or "Vridha Ganga"
+  - Major tributaries: Pranhita, Indravati, Manjira, Sabari
+
+Krishna
+  - Origin: Mahabaleshwar (Western Ghats, Maharashtra)
+  - Mouth: Bay of Bengal (Hamsaladeevi, Andhra Pradesh)
+  - Second-longest east-flowing peninsular river (1,400 km)
+  - Major tributaries: Tungabhadra, Bhima, Koyna, Musi (Hyderabad sits on Musi)
+
+*Karnataka & Tamil Nadu*
+
+Kaveri (Cauvery)
+  - Origin: Talakaveri (Brahmagiri Hills, Kodagu, Karnataka)
+  - Mouth: Bay of Bengal (Poompuhar, Tamil Nadu)
+  - Known as "Ganga of the South" (perennial peninsular river fed by both SW and NE monsoons)
+  - Forms Sivasamudram Falls and Srirangam river island
+
+*Odisha & Chhattisgarh*
+
+Mahanadi
+  - Origin: Sihawa Mountain (Dhamtari, Chhattisgarh)
+  - Mouth: Bay of Bengal (Paradip, Odisha)
+  - Hirakud Dam (longest earthen dam in the world) is built on it near Sambalpur
+  - Historically called "Sorrow of Odisha" before Hirakud Dam
+
+*Jharkhand & West Bengal*
+
+Damodar
+  - Origin: Chotanagpur Plateau (Tori, Latehar district, Jharkhand)
+  - Mouth: Hooghly River (West Bengal)
+  - Known as "Sorrow of Bengal"; flows through a coal-rich rift valley
+  - Damodar Valley Corporation (DVC, 1948) was India's first multipurpose river valley project

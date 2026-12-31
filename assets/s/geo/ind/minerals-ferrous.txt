@@ -1,9 +1,113 @@
 ============================
 Title : Minerals in India - Ferrous
-Tags  : #nomail #noview
+Tags  : #
 Descr :
 ============================
 
 IMG:minerals-ferrous.jpg
 
 
+*Odisha*
+
+Iron Ore
+  - status: 1st in production (~55% share) and 1st in Hematite reserves [1.3.3, 1.3.5]
+  - key belts/mines: Keonjhar (Barbil-Koira), Sundargarh, Mayurbhanj (Badampahar, Gurumahisani) [1.3.5, 1.3.6, 1.3.7]
+
+*Chromite*
+  - status: Virtual monopoly (~100% of India's production and >95% of reserves) [1.3.3, 1.3.5, 1.3.6]
+  - key belts/mines: Sukinda Valley (Jajpur), Baula-Nausahi (Keonjhar) [1.3.8]
+
+*Manganese*
+  - status: 1st in reserves (~44%) and 3rd in production [1.3.3, 1.3.5]
+  - key belts/mines: Keonjhar, Sundargarh, Koraput, Kalahandi, Bolangir [1.3.6]
+
+Nickel
+  - status: Holds >90% of India's nickel ore resources
+  - key belts/mines: Sukinda Valley (Jajpur) [1.3.7]
+
+
+*Chhattisgarh*
+
+Iron Ore
+  - status: 2nd in production (~18-20% share); high-grade Hematite [1.3.2, 1.3.3]
+  - key belts/mines: Bailadila (Dantewada), Dalli-Rajhara (Balod/Durg), Rowghat (Kanker) [1.3.2, 1.3.6]
+
+
+*Karnataka*
+
+Iron Ore
+  - status: 3rd in production and 1st in Magnetite reserves (~72% of India's Magnetite) [1.3.3, 1.3.10]
+  - key belts/mines: Ballari-Hospet-Sandur, Kudremukh (Chikkamagaluru), Baba Budan Hills [1.3.5, 1.3.6]
+
+*Manganese*
+  - status: 2nd in reserves (~22%) and major producer [1.3.3, 1.3.6]
+  - key belts/mines: Ballari, Shivamogga, Uttara Kannada, Chitradurga [1.3.6]
+
+*Chromite*
+  - status: 2nd largest reserves (small share compared to Odisha) [1.3.7]
+  - key belts/mines: Hassan district [1.3.7]
+
+
+*Madhya Pradesh*
+
+Manganese
+  - status: 1st in production (~31-33% of India's output) [1.3.3, 1.3.8]
+  - key belts/mines: Balaghat (Bharweli mine - Asia's deepest underground manganese mine), Chhindwara [1.3.7, 1.3.8]
+
+
+*Maharashtra*
+
+Manganese
+  - status: 2nd in production (~25-30% of India's output) [1.3.3, 1.3.8]
+  - key belts/mines: Nagpur (Mansar, Kandri) and Bhandara belt [1.3.7, 1.3.8]
+
+Iron Ore
+  - status: Minor producer (eastern Vidarbha belt)
+  - key belts/mines: Chandrapur, Gadchiroli, Ratnagiri
+
+
+*Jharkhand*
+
+Iron Ore
+  - status: 2nd in Hematite reserves (~20-26% share) and 4th in production 
+  - key belts/mines: West Singhbhum (Noamundi, Gua, Chiria, Kiriburu) 
+
+Manganese
+  - status: Moderate deposits associated with iron ore 
+  - key belts/mines: West Singhbhum (Chaibasa) 
+
+
+*Goa*
+
+Iron Ore
+  - status: Major export-oriented low-to-medium grade deposits 
+  - key belts/mines: Bicholim, Sanguem, Satari 
+
+Manganese
+  - status: Found alongside iron ore belts 
+  - key belts/mines: Sanguem, Quepem 
+
+
+*Andhra Pradesh & Telangana*
+
+Iron Ore
+  - status: 2nd in Magnetite reserves (~13%) 
+  - key belts/mines: Anantapur, Kadapa, Kurnool (AP); Karimnagar, Warangal (Telangana)
+
+Manganese
+  - status: Moderate producer 
+  - key belts/mines: Srikakulam, Vizianagaram (AP)
+
+
+Quick Exam Traps (Ferrous Minerals)
+
+Production vs. Reserves (Manganese)
+  - Production leader: Madhya Pradesh (1st), Maharashtra (2nd), Odisha (3rd) 
+  - Reserves leader: Odisha (1st) 
+
+Hematite vs. Magnetite (Iron Ore)
+  - Hematite reserves leader: Odisha
+  - Magnetite reserves leader: Karnataka
+
+Near-Monopoly States
+  - Chromite & Nickel: Odisha (~95-100%) 

@@ -1,9 +1,120 @@
 ============================
 Title : Minerals in India - Non ferrous
-Tags  : #nomail #noview
+Tags  : #
 Descr :
 ============================
 
 IMG:minerals-non-ferrous.jpg
 
+*Odisha*
 
+Bauxite
+  - status: 1st in production (~73-74% share) and 1st in resources (~41% share) 
+  - key belts/mines: Panchpatmali (Koraput), Gandhamardan (Bargarh/Bolangir), Kalahandi, Rayagada
+
+
+*Rajasthan*
+
+Lead & Zinc
+  - status: Near-monopoly (~99-100% of India's primary production) and 1st in resources (~89% share)
+  - key belts/mines: Rampura Agucha (Bhilwara), Zawar (Udaipur), Rajpura Dariba & Sindesar Khurd (Rajsamand)
+
+Silver
+  - status: 1st in production (~99% of primary silver; recovered mostly as by-product of Lead-Zinc) and 1st in resources
+  - key belts/mines: Zawar & Sindesar Khurd belts (Udaipur/Rajsamand); Chanderiya smelter (Chittorgarh)
+
+Copper
+  - status: 1st in ore resources (~52-54% share) and 2nd in production (~39% share) 
+  - key belts/mines: Khetri, Kolihan, Chandmari (Jhunjhunu), Kho-Dariba (Alwar) 
+
+Gold
+  - status: 2nd in primary gold ore resources (~25% share) 
+  - key belts/mines: Bhukia-Jagpura (Banswara)
+
+
+*Madhya Pradesh*
+
+Copper
+  - status: 1st in production (~55-60% of India's copper concentrate) and 2nd in resources (~23% share) 
+  - key belts/mines: Malanjkhand (Balaghat - India's largest open-pit/underground copper mine) 
+
+Bauxite
+  - status: Historic Amarkantak plateau deposits (6th in production, ~2-3% share) 
+  - key belts/mines: Amarkantak (Anuppur), Shahdol, Katni, Mandla
+
+
+*Karnataka*
+
+Gold
+  - status: 1st in primary gold production (~99% share) and 1st in gold metal reserves (~20% of ore resources)
+  - key belts/mines: Hutti Gold Mines (Raichur - currently active), Kolar Gold Fields (Kolar - closed/historic)
+
+
+*Jharkhand*
+
+Copper
+  - status: 3rd in resources (~15-19% share) and 3rd in production 
+  - key belts/mines: East Singhbhum (Ghatsila, Mosabani, Surda, Rakha) 
+
+Bauxite
+  - status: 2nd/3rd in production (~8-9% share) and ~6% of resources 
+  - key belts/mines: Lohardaga, Gumla, Latehar 
+
+Gold
+  - status: Minor producer (~1% share; alluvial/placer & primary)
+  - key belts/mines: Lawa & Parasi (Ranchi/Saraikela), Subarnarekha river sands 
+
+
+*Chhattisgarh*
+
+Tin
+  - status: Sole producing state in India (~100% of domestic tin concentrate production & major reserves) 
+  - key belts/mines: Dantewada (Bastar region - Govindpal, Tongpal)
+
+Bauxite
+  - status: 2nd in resources (~20% share) and ~4% in production 
+  - key belts/mines: Mainpat (Surguja), Korba, Kabirdham, Bastar
+
+
+*Gujarat*
+
+Bauxite
+  - status: 2nd in production (~7-9% share) and 4th in resources (~8% share) 
+  - key belts/mines: Jamnagar, Devbhumi Dwarka, Kutch, Junagadh 
+
+
+*Andhra Pradesh*
+
+Bauxite
+  - status: 3rd in resources (~12% share; part of East Coast Bauxite belt) 
+  - key belts/mines: Visakhapatnam, East Godavari
+
+Gold
+  - status: Notable historic & exploration belt (~3% of ore resources) 
+  - key belts/mines: Ramagiri (Anantapur), Chigargunta (Chittoor) 
+
+
+*Bihar*
+
+Gold
+  - status: 1st in primary gold ore resources (~43-44% of India's total ore resources, mostly inferred/reconnaissance; zero active production) 
+  - key belts/mines: Sono block (Jamui district)
+
+
+Quick Exam Traps (Non-Ferrous Minerals)
+
+Copper: Production vs. Reserves
+  - Production leader: Madhya Pradesh (Malanjkhand) 
+  - Reserves/Resources leader: Rajasthan (Khetri) 
+
+Gold: Production vs. Ore Resources
+  - Production leader: Karnataka (Hutti mine - ~99%) 
+  - Ore Resources leader: Bihar (Jamui - ~43-44% ore resources, though lower metal grade) 
+
+Bauxite: Production & Resources Order
+  - Production: Odisha (1st, ~74%) > Jharkhand / Gujarat 
+  - Resources: Odisha (1st, 41%) > Chhattisgarh (2nd, 20%) > Andhra Pradesh (3rd, 12%) 
+
+Single-State Near-Monopolies
+  - Lead, Zinc & Primary Silver: Rajasthan 
+  - Tin: Chhattisgarh (Dantewada) 

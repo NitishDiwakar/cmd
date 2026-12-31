@@ -3,3 +3,95 @@ Title : Bihar - Census 2011
 Tags  : #
 Descr :
 ============================
+
+Bihar Census 2011 - State Snapshot
+
+Total Population
+  - value: 10,40,99,452 (~10.41 crore)
+  - rank: 3rd most populous state in India (after UP and Maharashtra)
+  - share: 8.60% of India's total population
+
+Area
+  - value: 94,163 sq. km
+  - rank: 12th largest state by area (13th before J&K reorganization)
+  - share: 2.86% of India's total land area
+
+Population Density
+  - value: 1,106 persons/sq. km
+  - rank: 1st (highest) among all Indian states (National avg: 382)
+
+Decadal Growth Rate (2001-2011)
+  - value: 25.42%
+  - rank: 6th highest among states/UTs (National avg: 17.7%)
+
+Literacy Rate
+  - overall: 61.80% (Lowest among all Indian states; National avg: 74.04%)
+  - male: 71.20% (Lowest among states)
+  - female: 51.50% (Lowest among states)
+
+Sex Ratio
+  - overall: 918 females per 1,000 males (National avg: 943)
+  - child (0-6 years): 935 (Higher than National avg of 919)
+
+Rural vs. Urban Population
+  - rural: 88.71%
+  - urban: 11.29% (2nd lowest urbanization rate in India after Himachal Pradesh)
+
+Social Categories (Share of State Population)
+  - Scheduled Castes (SC): 15.9%
+  - Scheduled Tribes (ST): 1.3%
+
+
+Bihar Census 2011 - District Extremes
+
+Population
+  - highest: Patna (58.38 lakh)
+  - lowest: Sheikhpura (6.36 lakh)
+  - top 3 order: Patna > East Champaran > Muzaffarpur
+
+Area
+  - largest: West Champaran (5,228 sq. km)
+  - smallest: Sheohar (443 sq. km)
+
+Population Density
+  - highest: Sheohar (1,880 persons/sq. km)
+  - lowest: Kaimur (488 persons/sq. km)
+
+Decadal Growth Rate
+  - highest: Madhepura (31.12%)
+  - lowest: Gopalganj (19.02%)
+
+Overall Literacy
+  - highest: Rohtas (73.37%)
+  - lowest: Purnia (51.08%)
+
+Male Literacy
+  - highest: Rohtas (82.88%)
+  - lowest: Purnia (59.06%)
+
+Female Literacy
+  - highest: Rohtas (62.97%)
+  - lowest: Saharsa (41.68%)
+
+Sex Ratio
+  - highest: Gopalganj (1,021 - only district above 1,000)
+  - lowest: Munger (876)
+
+Child Sex Ratio (0-6 years)
+  - highest: Kishanganj (971)
+  - lowest: Vaishali (904)
+
+Urbanization (%)
+  - highest: Patna (43.07%)
+  - lowest: Samastipur (3.47%)
+
+
+Quick Exam Traps
+
+Smallest Population vs. Smallest Area
+  - Sheikhpura = lowest population
+  - Sheohar = smallest area (and highest density)
+
+Lowest Overall Literacy vs. Lowest Female Literacy
+  - Purnia = lowest overall and male literacy
+  - Saharsa = lowest female literacy
