@@ -1,13 +1,11 @@
 ============================
 Title : King-Title
 Tags  : #
-Descr :
+Descr : Ancient Indian Kings & Their Famous Titles
 ============================
 
-Ancient Indian Kings & Their Famous Titles
 
-Haryanka & Nanda Dynasties (Magadha)
-
+*Haryanka & Nanda Dynasties (Magadha)*
 Bimbisara
   - Seniya / Shrenika (meaning "possessing an army" in Jain texts)
 
@@ -20,8 +18,8 @@ Mahapadma Nanda
 Dhana Nanda
   - Agrammes / Xandrames (in Greek accounts)
 
-Mauryan Empire
 
+*Mauryan Empire*
 Chandragupta Maurya
   - Sandrokottos / Androkottos (in Greek texts), Liberator of India
 
@@ -48,8 +46,8 @@ Vima Kadphises (Kushan)
 Kanishka I (Kushan)
   - Devaputra (Son of God), Shaonanoshao (King of Kings), Kaiser / Caesar (Ara inscription), Second Ashoka
 
-Satavahanas & Kalinga
 
+*Satavahanas & Kalinga*
 Gautamiputra Satakarni (Satavahana)
   - Ekabrahmana (Unique Brahmana), Kshatriyadarpa-manamardana (Destroyer of pride of Kshatriyas), Tri-samudra-toya-pitavahana (whose horses drank water of three seas), Agamanilaya
 
@@ -59,8 +57,8 @@ Vashishthiputra Pulumavi (Satavahana)
 Kharavela (Chedi Dynasty of Kalinga)
   - Kalingadhipati, Mahameghavahana, Bhikshuraja (Monk-King)
 
-Gupta Empire
 
+*Gupta Empire*
 Sri Gupta & Ghatotkacha
   - Maharaja
 
@@ -90,8 +88,8 @@ Harshavardhana
 Bhaskaravarman (Kamarupa / Assam)
   - Kumara (Bachelor King)
 
-Southern & Deccan Dynasties
 
+*Southern & Deccan Dynasties*
 Pulakeshin II (Badami Chalukya)
   - Parameshvara (assumed after defeating Harsha), Dakshinapatheshvara, Satyashraya, Prithvivallabha
 
@@ -122,7 +120,7 @@ Kulottunga Chola I (Chola)
 Early Medieval North India (Palas, Pratiharas, Paramaras)
 
 Dharmapala (Pala Dynasty)
-  - Uttarapathaswamin (Lord of North India - given by Gujarati poet Soddhala), Paramasaugata
+  - *Uttarapathaswamin* (Lord of North India - given by Gujarati poet Soddhala), Paramasaugata
 
 Mihira Bhoja (Gurjara-Pratihara)
   - Adivaraha (devotee of Vishnu), Prabhasa

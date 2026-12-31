@@ -7,7 +7,7 @@ Descr :
 Major Signed Foreign Defence Deals (2024-2026)
 
 26 Rafale-Marine (Rafale-M) Fighter Jets
-  - Country / OEM: France (Dassault Aviation) — Inter-Governmental Agreement signed April 2025 (~Rs. 63,000 crore)
+  - Country / OEM: France (*Dassault Aviation*) — Inter-Governmental Agreement signed April 2025 (~Rs. 63,000 crore)
   - Service: Indian Navy (22 single-seaters + 4 twin-seat trainers for INS Vikrant and INS Vikramaditya)
   - Note: Makes India the first international operator of the naval Rafale variant; includes fuselage & MRO setup in India
 
@@ -16,7 +16,7 @@ Major Signed Foreign Defence Deals (2024-2026)
   - Breakdown: 15 SeaGuardians (Indian Navy) + 16 SkyGuardians (8 Indian Army, 8 Indian Air Force)
   - Update (Aug 2026): MoD also signed a separate ~Rs. 1,943 crore contract to lease 2 MQ-9B SeaGuardians for the Navy for 30 months
 
-C-295 Tactical Transport Aircraft (56 Aircraft)
+*C-295 Tactical Transport Aircraft* (56 Aircraft)
   - Country / OEM: Spain / Europe (Airbus Defence & Space + Tata Advanced Systems Limited)
   - Breakdown: First 16 built in Seville, Spain (deliveries completed); remaining 40 manufactured at Tata-Airbus Final Assembly Line in Vadodara, Gujarat (inaugurated Oct 2024; first Make-in-India C-295 rollout targeted 2026)
 
